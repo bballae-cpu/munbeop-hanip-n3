@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "n3-target-001",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜について",
+    "meaning": "~에 대하여, ~에 관해",
+    "connection": "명사 + について / 명사 + についての + 명사",
+    "nuance": "말하거나 생각하거나 조사하는 '구체적인 주제·내용'을 가리킬 때 가장 널리 쓰는 기본 표현이에요. 일상 수다부터 발표·리포트까지 어디에나 자연스럽게 어울립니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜に関して",
+        "difference": "〜について보다 격식 있는 문어·비즈니스 표현으로, 주제 자체뿐 아니라 관련된 주변 사항 전반을 폭넓게 포함합니다."
+      },
+      {
+        "expression": "〜に対して",
+        "difference": "이야기의 주제가 아니라 태도·감정·행동이 향하는 '상대·대상'을 나타낼 때 씁니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-001-c1",
+        "sentenceWithBlank": "[日本|にほん]の[食文化|しょくぶんか]___レポートを[書|か]こうと[思|おも]ってるんだ。",
+        "fullSentence": "[日本|にほん]の[食文化|しょくぶんか]についてレポートを[書|か]こうと[思|おも]ってるんだ。",
+        "ttsText": "日本の食文化についてレポートを書こうと思ってるんだ。",
+        "translation": "일본의 식문화에 대해 리포트를 쓸까 생각 중이야.",
+        "acceptedAnswers": [
+          "について",
+          "に就いて"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-target-001-c2",
+        "sentenceWithBlank": "[来週|らいしゅう]の[旅行|りょこう]の[計画|けいかく]___、みんなで[話|はな]し[合|あ]おうよ。",
+        "fullSentence": "[来週|らいしゅう]の[旅行|りょこう]の[計画|けいかく]について、みんなで[話|はな]し[合|あ]おうよ。",
+        "ttsText": "来週の旅行の計画について、みんなで話し合おうよ。",
+        "translation": "다음 주 여행 계획에 대해서 다 같이 이야기해 보자.",
+        "acceptedAnswers": [
+          "について",
+          "に就いて"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-001-m1",
+        "sentenceWithBlank": "[将来|しょうらい]の[進路|しんろ]___、そろそろ[真剣|しんけん]に[考|かんが]えなきゃな。",
+        "translation": "장래 진로에 대해 슬슬 진지하게 생각해 봐야겠네.",
+        "choices": [
+          "にとって",
+          "について",
+          "につれて",
+          "によって"
+        ],
+        "correctIndex": 1,
+        "explanation": "'생각하다(考える)'의 구체적인 주제를 나타내므로 '〜について(~에 대하여)'가 정답입니다. '〜にとって'는 입장(~에게 있어서), '〜につれて'는 비례 변화(~함에 따라), '〜によって'는 수단·차이(~에 따라)를 뜻합니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "食文化",
+        "baseForm": "食文化",
+        "reading": "しょくぶんか",
+        "kanjiNote": "食(먹을 식)·文(글월 문)·化(될 화)",
+        "pos": "명사",
+        "meaning": "식문화"
+      },
+      {
+        "surface": "計画",
+        "baseForm": "計画",
+        "reading": "けいかく",
+        "kanjiNote": "計(셈할 계)·画(그을 획)",
+        "pos": "명사",
+        "meaning": "계획"
+      },
+      {
+        "surface": "話し合おう",
+        "baseForm": "話し合う",
+        "reading": "はなしあう",
+        "kanjiNote": "話(말씀 화)·合(합할 합)",
+        "pos": "5단동사(1류)",
+        "meaning": "서로 이야기하다, 의논하다"
+      },
+      {
+        "surface": "将来",
+        "baseForm": "将来",
+        "reading": "しょうらい",
+        "kanjiNote": "将(장차 장)·来(올 래)",
+        "pos": "명사",
+        "meaning": "장래, 미래"
+      },
+      {
+        "surface": "進路",
+        "baseForm": "進路",
+        "reading": "しんろ",
+        "kanjiNote": "進(나아갈 진)·路(길 로)",
+        "pos": "명사",
+        "meaning": "진로"
+      },
+      {
+        "surface": "真剣",
+        "baseForm": "真剣",
+        "reading": "しんけん",
+        "kanjiNote": "真(참 진)·剣(칼 검)",
+        "pos": "な형용사",
+        "meaning": "진지함"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-002",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜に関して",
+    "meaning": "~에 관하여, ~와 관련하여",
+    "connection": "명사 + に関して / 명사 + に関する + 명사",
+    "nuance": "〜について보다 격식 있고 단정한 느낌을 주어 공지문·비즈니스 대화·뉴스에서 자주 쓰입니다. 뒤의 명사를 꾸밀 때는 '〜に関する + 명사' 형태를 꼭 기억해 두세요!",
+    "similarGrammars": [
+      {
+        "expression": "〜について",
+        "difference": "일상 회화에서 더 친근하게 쓰이며, 주변 사항보다 해당 주제 자체에 초점을 맞춥니다."
+      },
+      {
+        "expression": "〜に対して",
+        "difference": "정보나 주제가 아니라 행동·감정을 쏟는 상대나 대조 대상을 가리킵니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-002-c1",
+        "sentenceWithBlank": "この[事件|じけん]___、[何|なに]か[知|し]っていることがあれば[教|おし]えてください。",
+        "fullSentence": "この[事件|じけん]に[関|かん]して、[何|なに]か[知|し]っていることがあれば[教|おし]えてください。",
+        "ttsText": "この事件に関して、何か知っていることがあれば教えてください。",
+        "translation": "이 사건에 관하여 뭔가 알고 있는 것이 있다면 알려 주세요.",
+        "acceptedAnswers": [
+          "にかんして",
+          "に関して"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-target-002-c2",
+        "sentenceWithBlank": "[新入社員|しんにゅうしゃいん]の[研修|けんしゅう]___は、[人事部|じんじぶ]の[佐藤|さとう]さんに[聞|き]いてみてね。",
+        "fullSentence": "[新入社員|しんにゅうしゃいん]の[研修|けんしゅう]に[関|かん]しては、[人事部|じんじぶ]の[佐藤|さとう]さんに[聞|き]いてみてね。",
+        "ttsText": "新入社員の研修に関しては、人事部の佐藤さんに聞いてみてね。",
+        "translation": "신입사원 연수에 관해서는 인사부 사토 씨에게 물어봐 줘.",
+        "acceptedAnswers": [
+          "にかんして",
+          "に関して"
+        ],
+        "connectionHint": "명사 + ___ (+ は)",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-002-m1",
+        "sentenceWithBlank": "[個人情報|こじんじょうほう]の[取|と]り[扱|あつか]い___ご[質問|しつもん]は、こちらの[窓口|まどぐち]までどうぞ。",
+        "translation": "개인정보 취급에 관한 질문은 이쪽 창구로 부탁드립니다.",
+        "choices": [
+          "に連れる",
+          "にとる",
+          "に関する",
+          "をはじめ"
+        ],
+        "correctIndex": 2,
+        "explanation": "뒤의 명사 'ご質問(질문)'을 수식해 '~에 관한 질문'이라는 뜻을 만드는 연체형 '〜に関する'가 정답입니다. '〜をはじめ'는 '~을 비롯하여'라는 예시 대표 표현입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "事件",
+        "baseForm": "事件",
+        "reading": "じけん",
+        "kanjiNote": "事(일 사)·件(사건 건)",
+        "pos": "명사",
+        "meaning": "사건"
+      },
+      {
+        "surface": "新入社員",
+        "baseForm": "新入社員",
+        "reading": "しんにゅうしゃいん",
+        "kanjiNote": "新(새 신)·入(들 입)·社(모일 사)·員(인원 원)",
+        "pos": "명사",
+        "meaning": "신입사원"
+      },
+      {
+        "surface": "研修",
+        "baseForm": "研修",
+        "reading": "けんしゅう",
+        "kanjiNote": "研(갈 연)·修(닦을 수)",
+        "pos": "명사",
+        "meaning": "연수"
+      },
+      {
+        "surface": "人事部",
+        "baseForm": "人事部",
+        "reading": "じんじぶ",
+        "kanjiNote": "人(사람 인)·事(일 사)·部(떼 부)",
+        "pos": "명사",
+        "meaning": "인사부"
+      },
+      {
+        "surface": "個人情報",
+        "baseForm": "個人情報",
+        "reading": "こじんじょうほう",
+        "kanjiNote": "個(낱 개)·人(사람 인)·情(뜻 정)·報(알릴 보)",
+        "pos": "명사",
+        "meaning": "개인정보"
+      },
+      {
+        "surface": "窓口",
+        "baseForm": "窓口",
+        "reading": "まどぐち",
+        "kanjiNote": "窓(창 창)·口(입 구)",
+        "pos": "명사",
+        "meaning": "창구"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-003",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜に対して",
+    "meaning": "~에 대하여 (대상·태도), ~당 (비율)",
+    "connection": "명사 + に対して / 명사 + に対する + 명사",
+    "nuance": "누군가를 향한 '태도·감정·행동'의 대상을 나타낼 때 핵심적으로 쓰여요. 또한 '학생 1명당(学生一人に対して)'처럼 수량·비율의 기준을 나타낼 때도 자주 출제됩니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜について",
+        "difference": "조사·대화의 '내용·주제'에는 〜について를 쓰고, 친절·불만·예의 같은 '태도의 대상'에는 〜に対して를 씁니다."
+      },
+      {
+        "expression": "〜にとって",
+        "difference": "행동이 향하는 대상이 아니라 가치 판단·평가를 내리는 주체의 '입장'을 나타냅니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-003-c1",
+        "sentenceWithBlank": "お[客|きゃく]さん___そんな[失礼|しつれい]な[態度|たいど]をとっちゃだめだよ。",
+        "fullSentence": "お[客|きゃく]さんに[対|たい]してそんな[失礼|しつれい]な[態度|たいど]をとっちゃだめだよ。",
+        "ttsText": "お客さんに対してそんな失礼な態度をとっちゃだめだよ。",
+        "translation": "손님에 대해 그런 실례되는 태도를 취하면 안 되지.",
+        "acceptedAnswers": [
+          "にたいして",
+          "に対して"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-target-003-c2",
+        "sentenceWithBlank": "[参加者|さんかしゃ][一人|ひとり]___、[資料|しりょう]を[二部|にぶ]ずつ[配|くば]っておいてね。",
+        "fullSentence": "[参加者|さんかしゃ][一人|ひとり]に[対|たい]して、[資料|しりょう]を[二部|にぶ]ずつ[配|くば]っておいてね。",
+        "ttsText": "参加者一人に対して、資料を二部ずつ配っておいてね。",
+        "translation": "참가자 한 사람당 자료를 두 부씩 나눠 줘.",
+        "acceptedAnswers": [
+          "にたいして",
+          "に対して"
+        ],
+        "connectionHint": "수량 명사 + ___ (~당, 비율)",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-003-m1",
+        "sentenceWithBlank": "[彼|かれ]は[誰|だれ]___もいつも[優|やさ]しくて、[本当|ほんとう]にすごいよね。",
+        "translation": "그는 누구에게나 늘 다정해서 정말 대단하지.",
+        "choices": [
+          "に対して",
+          "について",
+          "によって",
+          "をもとに"
+        ],
+        "correctIndex": 0,
+        "explanation": "'다정하다(優しい)'라는 태도가 향하는 상대·대상을 나타내므로 '〜に対して'가 정답입니다. '〜について'는 대화나 연구의 주제이므로 사람에게 친절하다는 문맥에는 쓸 수 없습니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "失礼",
+        "baseForm": "失礼",
+        "reading": "しつれい",
+        "kanjiNote": "失(잃을 실)·礼(예도 례)",
+        "pos": "な형용사",
+        "meaning": "실례, 무례함"
+      },
+      {
+        "surface": "態度",
+        "baseForm": "態度",
+        "reading": "たいど",
+        "kanjiNote": "態(모양 태)·度(법도 도)",
+        "pos": "명사",
+        "meaning": "태도"
+      },
+      {
+        "surface": "参加者",
+        "baseForm": "参加者",
+        "reading": "さんかしゃ",
+        "kanjiNote": "参(참여할 참)·加(더할 가)·者(사람 자)",
+        "pos": "명사",
+        "meaning": "참가자"
+      },
+      {
+        "surface": "資料",
+        "baseForm": "資料",
+        "reading": "しりょう",
+        "kanjiNote": "資(재물 자)·料(헤아릴 료)",
+        "pos": "명사",
+        "meaning": "자료"
+      },
+      {
+        "surface": "配って",
+        "baseForm": "配る",
+        "reading": "くばる",
+        "kanjiNote": "配(나눌 배)",
+        "pos": "5단동사(1류)",
+        "meaning": "배부하다, 나눠 주다"
+      },
+      {
+        "surface": "優しくて",
+        "baseForm": "優しい",
+        "reading": "やさしい",
+        "kanjiNote": "優(넉넉할 우)",
+        "pos": "い형용사",
+        "meaning": "다정하다, 상냥하다"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-004",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜にとって",
+    "meaning": "~에게 있어서, ~의 입장에서는",
+    "connection": "명사 + にとって / 명사 + にとっての + 명사",
+    "nuance": "어떤 사람이나 집단의 '입장·관점'에서 볼 때 어떠하다는 평가나 가치 판단(大切だ, 難しい, 嬉しい, 必要だ 등)이 뒤에 오는 것이 핵심 포인트예요!",
+    "similarGrammars": [
+      {
+        "expression": "〜に対して",
+        "difference": "〜に対して는 행동이 향하는 상대이고, 〜にとって는 중요성·난이도를 평가하는 기준 주체의 입장입니다."
+      },
+      {
+        "expression": "〜として",
+        "difference": "〜として는 직업·역할 같은 '자격·신분(~로서)'을 나타냅니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-004-c1",
+        "sentenceWithBlank": "[私|わたし]___、ペットのポチは[大切|たいせつ]な[家族|かぞく]の[一員|いちいん]なんだ。",
+        "fullSentence": "[私|わたし]にとって、ペットのポチは[大切|たいせつ]な[家族|かぞく]の[一員|いちいん]なんだ。",
+        "ttsText": "私にとって、ペットのポチは大切な家族の一員なんだ。",
+        "translation": "나에게 있어서 반려견 포치는 소중한 가족의 일원이야.",
+        "acceptedAnswers": [
+          "にとって"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-target-004-c2",
+        "sentenceWithBlank": "[外国人|がいこくじん]___、カタカナの[外来語|がいらいご]ってけっこう[難|むずか]しいよね。",
+        "fullSentence": "[外国人|がいこくじん]にとって、カタカナの[外来語|がいらいご]ってけっこう[難|むずか]しいよね。",
+        "ttsText": "外国人にとって、カタカナの外来語ってけっこう難しいよね。",
+        "translation": "외국인에게 있어서 가타카나 외래어는 꽤 어렵지.",
+        "acceptedAnswers": [
+          "にとって"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-004-m1",
+        "sentenceWithBlank": "[毎日|まいにち][忙|いそが]しい[現代人|げんだいじん]___、[睡眠不足|すいみんぶそく]は[深刻|しんこく]な[問題|もんだい]だ。",
+        "translation": "매일 바쁜 현대인에게 있어서 수면 부족은 심각한 문제다.",
+        "choices": [
+          "をはじめ",
+          "について",
+          "によると",
+          "にとって"
+        ],
+        "correctIndex": 3,
+        "explanation": "뒤에 '심각한 문제다(深刻な問題だ)'라는 가치 판단·평가가 오므로 현대인의 입장·관점을 나타내는 '〜にとって'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "大切",
+        "baseForm": "大切",
+        "reading": "たいせつ",
+        "kanjiNote": "大(큰 대)·切(간절할 절)",
+        "pos": "な형용사",
+        "meaning": "소중함, 중요함"
+      },
+      {
+        "surface": "一員",
+        "baseForm": "一員",
+        "reading": "いちいん",
+        "kanjiNote": "一(한 일)·員(인원 원)",
+        "pos": "명사",
+        "meaning": "일원, 구성원"
+      },
+      {
+        "surface": "外来語",
+        "baseForm": "外来語",
+        "reading": "がいらいご",
+        "kanjiNote": "外(바깥 외)·来(올 래)·語(말씀 어)",
+        "pos": "명사",
+        "meaning": "외래어"
+      },
+      {
+        "surface": "けっこう",
+        "baseForm": "けっこう",
+        "reading": "けっこう",
+        "pos": "부사",
+        "meaning": "꽤, 제법"
+      },
+      {
+        "surface": "睡眠不足",
+        "baseForm": "睡眠不足",
+        "reading": "すいみんぶそく",
+        "kanjiNote": "睡(졸 수)·眠(잠잘 면)·不(아닐 불)·足(발 족)",
+        "pos": "명사",
+        "meaning": "수면 부족"
+      },
+      {
+        "surface": "深刻",
+        "baseForm": "深刻",
+        "reading": "しんこく",
+        "kanjiNote": "深(깊을 심)·刻(새길 각)",
+        "pos": "な형용사",
+        "meaning": "심각함"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-005",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜として",
+    "meaning": "~로서 (자격·입장·명목)",
+    "connection": "명사 + として / 명사 + としての + 명사",
+    "nuance": "직업, 신분, 역할, 용도, 분류 등 명확한 '자격이나 지위'를 나타낼 때 씁니다. '취미로서(趣味として)', '전문가로서(専門家として)'처럼 널리 활용돼요.",
+    "similarGrammars": [
+      {
+        "expression": "〜にとって",
+        "difference": "〜にとって는 평가하는 사람의 관점(~에게 있어서)이고, 〜として는 그 대상이 가진 자격·신분(~로서)입니다."
+      },
+      {
+        "expression": "〜向けに",
+        "difference": "〜向けに는 특정 대상을 겨냥해 만든 용도(~용으로)를 뜻합니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-005-c1",
+        "sentenceWithBlank": "[彼|かれ]は[交換留学生|こうかんりゅうがくせい]___、[来月|らいげつ][東京|とうきょう]へ[行|い]くんだって。",
+        "fullSentence": "[彼|かれ]は[交換留学生|こうかんりゅうがくせい]として、[来月|らいげつ][東京|とうきょう]へ[行|い]くんだって。",
+        "ttsText": "彼は交換留学生として、来月東京へ行くんだって。",
+        "translation": "그는 교환유학생으로서 다음 달에 도쿄에 간대.",
+        "acceptedAnswers": [
+          "として"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "と〇〇"
+      },
+      {
+        "id": "n3-target-005-c2",
+        "sentenceWithBlank": "[京都|きょうと]は[歴史|れきし]のある[観光地|かんこうち]___[世界中|せかいじゅう]で[人気|にんき]があるよね。",
+        "fullSentence": "[京都|きょうと]は[歴史|れきし]のある[観光地|かんこうち]として[世界中|せかいじゅう]で[人気|にんき]があるよね。",
+        "ttsText": "京都は歴史のある観光地として世界中で人気があるよね。",
+        "translation": "교토는 역사 깊은 관광지로서 전 세계에서 인기가 많지.",
+        "acceptedAnswers": [
+          "として"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "と〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-005-m1",
+        "sentenceWithBlank": "[卒業|そつぎょう]の[記念|きねん]___、みんなで[時計|とけい]をお[揃|そろ]いで[買|か]ったよ。",
+        "translation": "졸업 기념으로서 다 같이 시계를 커플템으로 맞춰 샀어.",
+        "choices": [
+          "について",
+          "にとって",
+          "として",
+          "につれて"
+        ],
+        "correctIndex": 2,
+        "explanation": "'졸업 기념'이라는 명목·자격으로 시계를 샀다는 뜻이므로 '〜として(~로서)'가 자연스럽습니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "交換留学生",
+        "baseForm": "交換留学生",
+        "reading": "こうかんりゅうがくせい",
+        "kanjiNote": "交(사귈 교)·換(바꿀 환)·留(머무를 류)·学(배울 학)·生(날 생)",
+        "pos": "명사",
+        "meaning": "교환유학생"
+      },
+      {
+        "surface": "歴史",
+        "baseForm": "歴史",
+        "reading": "れきし",
+        "kanjiNote": "歴(지낼 력)·史(역사 사)",
+        "pos": "명사",
+        "meaning": "역사"
+      },
+      {
+        "surface": "観光地",
+        "baseForm": "観光地",
+        "reading": "かんこうち",
+        "kanjiNote": "観(볼 관)·光(빛 광)·地(땅 지)",
+        "pos": "명사",
+        "meaning": "관광지"
+      },
+      {
+        "surface": "世界中",
+        "baseForm": "世界中",
+        "reading": "せかいじゅう",
+        "kanjiNote": "世(인간 세)·界(지경 계)·中(가운데 중)",
+        "pos": "명사",
+        "meaning": "전 세계, 세계 곳곳"
+      },
+      {
+        "surface": "記念",
+        "baseForm": "記念",
+        "reading": "きねん",
+        "kanjiNote": "記(기록할 기)·念(생각 념)",
+        "pos": "명사",
+        "meaning": "기념"
+      },
+      {
+        "surface": "お揃い",
+        "baseForm": "お揃い",
+        "reading": "おそろい",
+        "kanjiNote": "揃(갖출 전)",
+        "pos": "명사",
+        "meaning": "같은 것으로 맞춤, 세트"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-006",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜によって（違う）",
+    "meaning": "~에 따라 (다르다), ~에 의해서 (수단·방법)",
+    "connection": "명사 + によって / 명사 + によっては / 명사 + による + 명사",
+    "nuance": "'사람에 따라 다르다(人によって違う)'처럼 조건·경우마다 결과가 달라짐을 나타낼 때와, 문제 해결의 '수단·방법'을 나타낼 때 모두 핵심적으로 쓰입니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜に応じて",
+        "difference": "〜によって는 경우마다 제각각 다름에 초점이 있고, 〜に応じて는 조건·요구에 알맞게 대응하여 맞춘다는 뉘앙스가 강합니다."
+      },
+      {
+        "expression": "〜によると",
+        "difference": "형태는 비슷하지만 〜によると는 뉴스·소문 같은 정보의 출처(~에 의하면)만 나타냅니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-006-c1",
+        "sentenceWithBlank": "[感|かん]じ[方|かた]は[人|ひと]___[違|ちが]うから、[正解|せいかい]なんてないさ。",
+        "fullSentence": "[感|かん]じ[方|かた]は[人|ひと]によって[違|ちが]うから、[正解|せいかい]なんてないさ。",
+        "ttsText": "感じ方は人によって違うから、正解なんてないさ。",
+        "translation": "느끼는 방식은 사람에 따라 다르니까 정답 같은 건 없어.",
+        "acceptedAnswers": [
+          "によって",
+          "に依って"
+        ],
+        "connectionHint": "명사 + ___ (+ 違う)",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-target-006-c2",
+        "sentenceWithBlank": "[季節|きせつ]___メニューが[変|か]わるから、いつ[行|い]っても[楽|たの]しいお[店|みせ]だよ。",
+        "fullSentence": "[季節|きせつ]によってメニューが[変|か]わるから、いつ[行|い]っても[楽|たの]しいお[店|みせ]だよ。",
+        "ttsText": "季節によってメニューが変わるから、いつ行っても楽しいお店だよ。",
+        "translation": "계절에 따라 메뉴가 바뀌어서 언제 가도 즐거운 가게야.",
+        "acceptedAnswers": [
+          "によって",
+          "に依って"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-006-m1",
+        "sentenceWithBlank": "[国|くに]や[地域|ちいき]___、[結婚式|けっこんしき]のマナーはさまざまだね。",
+        "translation": "나라나 지역에 따라 결혼식 예절은 참 다양하네.",
+        "choices": [
+          "によると",
+          "によって",
+          "について",
+          "にとって"
+        ],
+        "correctIndex": 1,
+        "explanation": "뒤에 '다양하다(さまざまだ)'가 이어져 기준마다 차이가 있음을 나타내므로 '〜によって'가 정답입니다. '〜によると' 뒤에는 반드시 '~라고 한다(〜そうだ/〜ということだ)' 같은 전문 표현이 와야 합니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "感じ方",
+        "baseForm": "感じ方",
+        "reading": "かんじかた",
+        "kanjiNote": "感(느낄 감)·方(방법 방)",
+        "pos": "명사",
+        "meaning": "느끼는 방식"
+      },
+      {
+        "surface": "正解",
+        "baseForm": "正解",
+        "reading": "せいかい",
+        "kanjiNote": "正(바를 정)·解(풀 해)",
+        "pos": "명사",
+        "meaning": "정답"
+      },
+      {
+        "surface": "季節",
+        "baseForm": "季節",
+        "reading": "きせつ",
+        "kanjiNote": "季(계절 계)·節(마디 절)",
+        "pos": "명사",
+        "meaning": "계절"
+      },
+      {
+        "surface": "地域",
+        "baseForm": "地域",
+        "reading": "ちいき",
+        "kanjiNote": "地(땅 지)·域(지경 역)",
+        "pos": "명사",
+        "meaning": "지역"
+      },
+      {
+        "surface": "結婚式",
+        "baseForm": "結婚式",
+        "reading": "けっこんしき",
+        "kanjiNote": "結(맺을 결)·婚(혼인 혼)·式(법 식)",
+        "pos": "명사",
+        "meaning": "결혼식"
+      },
+      {
+        "surface": "さまざま",
+        "baseForm": "さまざま",
+        "reading": "さまざま",
+        "pos": "な형용사",
+        "meaning": "여러 가지, 다양함"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-007",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜によると",
+    "meaning": "~에 의하면, ~에 따르면",
+    "connection": "명사 + によると（〜そうだ / 〜らしい / 〜ということだ / 〜って）",
+    "nuance": "들었거나 읽은 정보의 '출처'를 밝힐 때 씁니다. 문장 끝에는 반드시 '〜そうだ', '〜らしい', '〜んだって' 같은 전문(전해 들음) 표현이 호응한다는 점이 시험 단골 포인트예요!",
+    "similarGrammars": [
+      {
+        "expression": "〜によれば",
+        "difference": "〜によると와 거의 같은 뜻으로 쓰이며, 약간 더 문어적인 어감을 줍니다."
+      },
+      {
+        "expression": "〜によって",
+        "difference": "정보 출처가 아니라 원인, 수단, 또는 대상에 따른 차이를 나타냅니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-007-c1",
+        "sentenceWithBlank": "[今朝|けさ]の[天気予報|てんきよほう]___、[午後|ごご]から[急|きゅう]に[寒|さむ]くなるらしいよ。",
+        "fullSentence": "[今朝|けさ]の[天気予報|てんきよほう]によると、[午後|ごご]から[急|きゅう]に[寒|さむ]くなるらしいよ。",
+        "ttsText": "今朝の天気予報によると、午後から急に寒くなるらしいよ。",
+        "translation": "오늘 아침 일기예보에 의하면 오후부터 갑자기 추워진대.",
+        "acceptedAnswers": [
+          "によると",
+          "に拠ると"
+        ],
+        "connectionHint": "명사(정보 출처) + ___",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-target-007-c2",
+        "sentenceWithBlank": "[噂|うわさ]___、あの[二人|ふたり]、[来月|らいげつ][結婚|けっこん]するんだって！",
+        "fullSentence": "[噂|うわさ]によると、あの[二人|ふたり]、[来月|らいげつ][結婚|けっこん]するんだって！",
+        "ttsText": "噂によると、あの二人、来月結婚するんだって！",
+        "translation": "소문에 의하면 저 두 사람, 다음 달에 결혼한대!",
+        "acceptedAnswers": [
+          "によると",
+          "に拠ると"
+        ],
+        "connectionHint": "명사(정보 출처) + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-007-m1",
+        "sentenceWithBlank": "ニュース___、[今年|ことし]の[桜|さくら]は[例年|れいねん]より[早|はや]く[咲|さ]くそうだ。",
+        "translation": "뉴스에 따르면 올해 벚꽃은 예년보다 일찍 핀다고 한다.",
+        "choices": [
+          "に対して",
+          "によって",
+          "にとって",
+          "によると"
+        ],
+        "correctIndex": 3,
+        "explanation": "문장 끝에 전문 표현 '〜そうだ(~라고 한다)'가 호응하고 앞에는 정보의 출처인 'ニュース'가 있으므로 '〜によると'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "天気予報",
+        "baseForm": "天気予報",
+        "reading": "てんきよほう",
+        "kanjiNote": "天(하늘 천)·気(기운 기)·予(미리 예)·報(알릴 보)",
+        "pos": "명사",
+        "meaning": "일기예보"
+      },
+      {
+        "surface": "急に",
+        "baseForm": "急",
+        "reading": "きゅう",
+        "kanjiNote": "急(급할 급)",
+        "pos": "な형용사",
+        "meaning": "갑작스러움 (急に: 갑자기)"
+      },
+      {
+        "surface": "噂",
+        "baseForm": "噂",
+        "reading": "うわさ",
+        "kanjiNote": "噂(소문 존)",
+        "pos": "명사",
+        "meaning": "소문"
+      },
+      {
+        "surface": "結婚",
+        "baseForm": "結婚",
+        "reading": "けっこん",
+        "kanjiNote": "結(맺을 결)·婚(혼인 혼)",
+        "pos": "명사",
+        "meaning": "결혼"
+      },
+      {
+        "surface": "例年",
+        "baseForm": "例年",
+        "reading": "れいねん",
+        "kanjiNote": "例(법식 례)·年(해 년)",
+        "pos": "명사",
+        "meaning": "예년, 평년"
+      },
+      {
+        "surface": "咲く",
+        "baseForm": "咲く",
+        "reading": "さく",
+        "kanjiNote": "咲(피어날 소)",
+        "pos": "5단동사(1류)",
+        "meaning": "(꽃이) 피다"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-008",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜向けに",
+    "meaning": "~용으로, ~을 겨냥하여",
+    "connection": "명사 + 向けに / 명사 + 向けの + 명사 / 명사 + 向けだ",
+    "nuance": "처음부터 특정 대상을 타깃으로 삼아 '의도적으로 기획·제작'했을 때 씁니다. 뒤에 '만들다(作る), 쓰다(書く), 개발하다(開発する)' 같은 제작 동사가 자주 와요.",
+    "similarGrammars": [
+      {
+        "expression": "〜向きだ",
+        "difference": "〜向けに는 처음부터 그 대상을 겨냥해 '의도적으로 만든 것'이고, 〜向きだ는 결과적으로 성질상 그 대상에게 '잘 맞고 적합하다'는 뜻입니다."
+      },
+      {
+        "expression": "〜のために",
+        "difference": "특정 타깃층 용도라기보다 누군가의 이익·목적을 위한다는 넓은 의미입니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-008-c1",
+        "sentenceWithBlank": "このマンションは[一人暮|ひとりぐ]らしの[学生|がくせい]___[作|つく]られているから、[家賃|やちん]も[手頃|てごろ]だね。",
+        "fullSentence": "このマンションは[一人暮|ひとりぐ]らしの[学生|がくせい][向|む]けに[作|つく]られているから、[家賃|やちん]も[手頃|てごろ]だね。",
+        "ttsText": "このマンションは一人暮らしの学生向けに作られているから、家賃も手頃だね。",
+        "translation": "이 맨션은 자취하는 학생용으로 지어져서 월세도 적당하네.",
+        "acceptedAnswers": [
+          "むけに",
+          "向けに"
+        ],
+        "connectionHint": "명사 + ___ (+ 作られている)",
+        "firstCharHint": "む〇〇"
+      },
+      {
+        "id": "n3-target-008-c2",
+        "sentenceWithBlank": "[初心者|しょしんしゃ]___[書|か]かれた[入門書|にゅうもんしょ]だから、すごく[読|よ]みやすいよ。",
+        "fullSentence": "[初心者|しょしんしゃ][向|む]けに[書|か]かれた[入門書|にゅうもんしょ]だから、すごく[読|よ]みやすいよ。",
+        "ttsText": "初心者向けに書かれた入門書だから、すごく読みやすいよ。",
+        "translation": "초보자용으로 쓰인 입문서라서 엄청 읽기 편해.",
+        "acceptedAnswers": [
+          "むけに",
+          "向けに"
+        ],
+        "connectionHint": "명사 + ___ (+ 書かれた)",
+        "firstCharHint": "む〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-008-m1",
+        "sentenceWithBlank": "[最近|さいきん]は[外国人観光客|がいこくじんかんこうきゃく]___のサービスがどんどん[増|ふ]えているね。",
+        "translation": "요즘은 외국인 관광객용 서비스가 점점 늘어나고 있네.",
+        "choices": [
+          "向け",
+          "向き",
+          "きり",
+          "がち"
+        ],
+        "correctIndex": 0,
+        "explanation": "외국인 관광객을 타깃으로 기획한 서비스라는 뜻이므로 '〜向けの(~용의)'가 정답입니다. '〜向き'는 의도적 제작보다 성질상 적합함을 나타낼 때 주로 씁니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "一人暮らし",
+        "baseForm": "一人暮らし",
+        "reading": "ひとりぐらし",
+        "kanjiNote": "一(한 일)·人(사람 인)·暮(저물 모)",
+        "pos": "명사",
+        "meaning": "혼자 삶, 자취"
+      },
+      {
+        "surface": "家賃",
+        "baseForm": "家賃",
+        "reading": "やちん",
+        "kanjiNote": "家(집 가)·賃(품삯 임)",
+        "pos": "명사",
+        "meaning": "집세, 월세"
+      },
+      {
+        "surface": "手頃",
+        "baseForm": "手頃",
+        "reading": "てごろ",
+        "kanjiNote": "手(손 수)·頃(즈음 경)",
+        "pos": "な형용사",
+        "meaning": "(가격·크기 등이) 적당함, 알맞음"
+      },
+      {
+        "surface": "初心者",
+        "baseForm": "初心者",
+        "reading": "しょしんしゃ",
+        "kanjiNote": "初(처음 초)·心(마음 심)·者(사람 자)",
+        "pos": "명사",
+        "meaning": "초보자, 입문자"
+      },
+      {
+        "surface": "入門書",
+        "baseForm": "入門書",
+        "reading": "にゅうもんしょ",
+        "kanjiNote": "入(들 입)·門(문 문)·書(글 서)",
+        "pos": "명사",
+        "meaning": "입문서"
+      },
+      {
+        "surface": "観光客",
+        "baseForm": "観光客",
+        "reading": "かんこうきゃく",
+        "kanjiNote": "観(볼 관)·光(빛 광)·客(손 객)",
+        "pos": "명사",
+        "meaning": "관광객"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-009",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜向きだ",
+    "meaning": "~에 적합하다, ~에 알맞다",
+    "connection": "명사 + 向きだ / 명사 + 向きの + 명사 / 명사 + 向きに",
+    "nuance": "누구를 겨냥해 만들었다기보다, 그 사물이나 일의 특징을 보니 결과적으로 '~에게 딱 맞다, 적성에 어울린다'고 평가할 때 쓰는 표현입니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜向けに",
+        "difference": "〜向けに는 처음부터 특정 대상을 겨냥해 만든 기획 의도(~용으로)를 강조하고, 〜向きだ는 성질상의 적합성(~에 알맞다)을 나타냅니다."
+      },
+      {
+        "expression": "〜にぴったりだ",
+        "difference": "일상 회화에서 '~에 딱 맞다'라고 할 때 비슷하게 바꿔 쓸 수 있는 구어 표현입니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-009-c1",
+        "sentenceWithBlank": "この[仕事|しごと]は、[細|こま]かい[作業|さぎょう]が[好|す]きな[人|ひと]___ね。",
+        "fullSentence": "この[仕事|しごと]は、[細|こま]かい[作業|さぎょう]が[好|す]きな[人|ひと][向|む]きだね。",
+        "ttsText": "この仕事は、細かい作業が好きな人向きだね。",
+        "translation": "이 일은 꼼꼼한 작업을 좋아하는 사람에게 딱 맞네.",
+        "acceptedAnswers": [
+          "むきだ",
+          "向きだ"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "む〇〇"
+      },
+      {
+        "id": "n3-target-009-c2",
+        "sentenceWithBlank": "ここのスキー[場|じょう]はコースが[緩|ゆる]やかだから、[家族連|かぞくづ]れ___よ。",
+        "fullSentence": "ここのスキー[場|じょう]はコースが[緩|ゆる]やかだから、[家族連|かぞくづ]れ[向|む]きだよ。",
+        "ttsText": "ここのスキー場はコースが緩やかだから、家族連れ向きだよ。",
+        "translation": "여기 스키장은 코스가 완만해서 가족 단위 손님에게 알맞아.",
+        "acceptedAnswers": [
+          "むきだ",
+          "向きだ"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "む〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-009-m1",
+        "sentenceWithBlank": "このカフェは[静|しず]かで[落|お]ち[着|つ]いているから、[読書|どくしょ]___のお[店|みせ]だね。",
+        "translation": "이 카페는 조용하고 차분해서 독서하기에 적합한 가게네.",
+        "choices": [
+          "次第",
+          "向け",
+          "向き",
+          "通り"
+        ],
+        "correctIndex": 2,
+        "explanation": "'독서를 타깃으로 제작한 가게'가 아니라 조용한 분위기 덕분에 결과적으로 '독서하기에 알맞은 가게'라는 뜻이므로 '〜向き'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "細かい",
+        "baseForm": "細かい",
+        "reading": "こまかい",
+        "kanjiNote": "細(가늘 세)",
+        "pos": "い형용사",
+        "meaning": "세밀하다, 꼼꼼하다, 작다"
+      },
+      {
+        "surface": "作業",
+        "baseForm": "作業",
+        "reading": "さぎょう",
+        "kanjiNote": "作(지을 작)·業(업 업)",
+        "pos": "명사",
+        "meaning": "작업"
+      },
+      {
+        "surface": "緩やか",
+        "baseForm": "緩やか",
+        "reading": "ゆるやか",
+        "kanjiNote": "緩(느슨할 완)",
+        "pos": "な형용사",
+        "meaning": "(경사·속도가) 완만함, 느슨함"
+      },
+      {
+        "surface": "家族連れ",
+        "baseForm": "家族連れ",
+        "reading": "かぞくづれ",
+        "kanjiNote": "家(집 가)·族(겨레 족)·連(잇닿을 련)",
+        "pos": "명사",
+        "meaning": "가족 동반, 가족 단위"
+      },
+      {
+        "surface": "落ち着いて",
+        "baseForm": "落ち着く",
+        "reading": "おちつく",
+        "kanjiNote": "落(떨어질 락)·着(붙을 착)",
+        "pos": "5단동사(1류)",
+        "meaning": "차분하다, 안정되다"
+      },
+      {
+        "surface": "読書",
+        "baseForm": "読書",
+        "reading": "どくしょ",
+        "kanjiNote": "読(읽을 독)·書(글 서)",
+        "pos": "명사",
+        "meaning": "독서"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-010",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜を中心に",
+    "meaning": "~을 중심으로",
+    "connection": "명사 + を中心に（して） / 명사 + を中心とした + 명사",
+    "nuance": "시간대, 지역, 인물, 주제 등에서 '가장 핵심이 되는 축'을 짚어 줄 때 씁니다. 일상 소개부터 뉴스 기사까지 아주 자주 등장하는 알짜 표현이에요.",
+    "similarGrammars": [
+      {
+        "expression": "〜をはじめ",
+        "difference": "〜をはじめ는 여러 사례 중 대표적인 첫 번째 예시(~을 비롯하여)를 들 때 쓰고, 〜を中心に는 활동·범위의 핵심 축을 가리킵니다."
+      },
+      {
+        "expression": "〜をもとに",
+        "difference": "중심축이 아니라 작품이나 계획의 바탕이 된 원재료·근거(~을 바탕으로)를 뜻합니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-010-c1",
+        "sentenceWithBlank": "このサークルは[週末|しゅうまつ]___[活動|かつどう]しているから、[平日|へいじつ]が[忙|いそが]しくても[大丈夫|だいじょうぶ]だよ。",
+        "fullSentence": "このサークルは[週末|しゅうまつ]を[中心|ちゅうしん]に[活動|かつどう]しているから、[平日|へいじつ]が[忙|いそが]しくても[大丈夫|だいじょうぶ]だよ。",
+        "ttsText": "このサークルは週末を中心に活動しているから、平日が忙しくても大丈夫だよ。",
+        "translation": "이 동아리는 주말을 중심으로 활동하고 있어서 평일이 바빠도 괜찮아.",
+        "acceptedAnswers": [
+          "をちゅうしんに",
+          "を中心に"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "を〇〇〇〇〇〇"
+      },
+      {
+        "id": "n3-target-010-c2",
+        "sentenceWithBlank": "[駅|えき]の[周辺|しゅうへん]___、[新|あたら]しいカフェや[雑貨屋|ざっかや]がどんどん[増|ふ]えているね。",
+        "fullSentence": "[駅|えき]の[周辺|しゅうへん]を[中心|ちゅうしん]に、[新|あたら]しいカフェや[雑貨屋|ざっかや]がどんどん[増|ふ]えているね。",
+        "ttsText": "駅の周辺を中心に、新しいカフェや雑貨屋がどんどん増えているね。",
+        "translation": "역 주변을 중심으로 새로운 카페나 잡화점이 점점 늘고 있네.",
+        "acceptedAnswers": [
+          "をちゅうしんに",
+          "を中心に"
+        ],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "を〇〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-010-m1",
+        "sentenceWithBlank": "このアニメは[十代|じゅうだい]の[若者|わかもの]___、[幅広|はばひろ]い[世代|せだい]から[支持|しじ]されている。",
+        "translation": "이 애니메이션은 10대 젊은 층을 중심으로 폭넓은 세대로부터 지지받고 있다.",
+        "choices": [
+          "につれて",
+          "をもとに",
+          "に応じて",
+          "を中心に"
+        ],
+        "correctIndex": 3,
+        "explanation": "인기나 지지가 모여 있는 핵심 계층(10대 젊은이)을 나타내므로 '〜を中心に(~을 중심으로)'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "活動",
+        "baseForm": "活動",
+        "reading": "かつどう",
+        "kanjiNote": "活(살 활)·動(움직일 동)",
+        "pos": "명사",
+        "meaning": "활동"
+      },
+      {
+        "surface": "平日",
+        "baseForm": "平日",
+        "reading": "へいじつ",
+        "kanjiNote": "平(평평할 평)·日(날 일)",
+        "pos": "명사",
+        "meaning": "평일"
+      },
+      {
+        "surface": "周辺",
+        "baseForm": "周辺",
+        "reading": "しゅうへん",
+        "kanjiNote": "周(두루 주)·辺(가 변)",
+        "pos": "명사",
+        "meaning": "주변"
+      },
+      {
+        "surface": "雑貨屋",
+        "baseForm": "雑貨屋",
+        "reading": "ざっかや",
+        "kanjiNote": "雑(섞일 잡)·貨(재화 화)·屋(집 옥)",
+        "pos": "명사",
+        "meaning": "잡화점, 소품샵"
+      },
+      {
+        "surface": "幅広い",
+        "baseForm": "幅広い",
+        "reading": "はばひろい",
+        "kanjiNote": "幅(폭 폭)·広(넓을 광)",
+        "pos": "い형용사",
+        "meaning": "폭넓다"
+      },
+      {
+        "surface": "世代",
+        "baseForm": "世代",
+        "reading": "せだい",
+        "kanjiNote": "世(인간 세)·代(대신할 대)",
+        "pos": "명사",
+        "meaning": "세대"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-011",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜をはじめ",
+    "meaning": "~을 비롯하여",
+    "connection": "명사 + をはじめ（として）",
+    "nuance": "여러 가지 항목 가운데 '가장 대표적인 것 하나'를 맨 앞에 예시로 들고, 뒤에는 그 밖의 같은 부류가 여럿 있음을 덧붙일 때 씁니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜を中心に",
+        "difference": "〜を中心に는 활동의 핵심 축을 말하고, 〜をはじめ는 대표 예시 하나를 먼저 꼽고 나머지를 나열할 때 씁니다."
+      },
+      {
+        "expression": "〜など",
+        "difference": "〜など는 예시 뒤에 붙여 '~등'으로 마무리하고, 〜をはじめ는 가장 대표적인 예시 바로 뒤에 붙여 문장을 열어 줍니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-011-c1",
+        "sentenceWithBlank": "うちの[家族|かぞく]は[父|ちち]___、みんな[野球|やきゅう]を[見|み]るのが[大好|だいす]きなんだ。",
+        "fullSentence": "うちの[家族|かぞく]は[父|ちち]をはじめ、みんな[野球|やきゅう]を[見|み]るのが[大好|だいす]きなんだ。",
+        "ttsText": "うちの家族は父をはじめ、みんな野球を見るのが大好きなんだ。",
+        "translation": "우리 가족은 아버지를 비롯해서 모두 야구 보는 걸 정말 좋아해.",
+        "acceptedAnswers": [
+          "をはじめ",
+          "を始め"
+        ],
+        "connectionHint": "대표 예시 명사 + ___",
+        "firstCharHint": "を〇〇〇"
+      },
+      {
+        "id": "n3-target-011-c2",
+        "sentenceWithBlank": "[日本|にほん]には、[富士山|ふじさん]___、[美|うつく]しい[山|やま]がたくさんあります。",
+        "fullSentence": "[日本|にほん]には、[富士山|ふじさん]をはじめ、[美|うつく]しい[山|やま]がたくさんあります。",
+        "ttsText": "日本には、富士山をはじめ、美しい山がたくさんあります。",
+        "translation": "일본에는 후지산을 비롯하여 아름다운 산이 많이 있습니다.",
+        "acceptedAnswers": [
+          "をはじめ",
+          "を始め"
+        ],
+        "connectionHint": "대표 예시 명사 + ___",
+        "firstCharHint": "を〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-011-m1",
+        "sentenceWithBlank": "[会場|かいじょう]には[校長先生|こうちょうせんせい]___、[多|おお]くの[来賓|らいひん]が[集|あつ]まった。",
+        "translation": "회장에는 교장 선생님을 비롯하여 많은 내빈이 모였다.",
+        "choices": [
+          "をもとに",
+          "をはじめ",
+          "にとって",
+          "によって"
+        ],
+        "correctIndex": 1,
+        "explanation": "많은 내빈 가운데 가장 대표적인 인물인 '교장 선생님'을 먼저 예시로 들고 있으므로 '〜をはじめ(~을 비롯하여)'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "野球",
+        "baseForm": "野球",
+        "reading": "やきゅう",
+        "kanjiNote": "野(들 야)·球(공 구)",
+        "pos": "명사",
+        "meaning": "야구"
+      },
+      {
+        "surface": "美しい",
+        "baseForm": "美しい",
+        "reading": "うつくしい",
+        "kanjiNote": "美(아름다울 미)",
+        "pos": "い형용사",
+        "meaning": "아름답다"
+      },
+      {
+        "surface": "会場",
+        "baseForm": "会場",
+        "reading": "かいじょう",
+        "kanjiNote": "会(모일 회)·場(마당 장)",
+        "pos": "명사",
+        "meaning": "회장, 행사장"
+      },
+      {
+        "surface": "校長",
+        "baseForm": "校長",
+        "reading": "こうちょう",
+        "kanjiNote": "校(학교 교)·長(긴 장)",
+        "pos": "명사",
+        "meaning": "교장"
+      },
+      {
+        "surface": "来賓",
+        "baseForm": "来賓",
+        "reading": "らいひん",
+        "kanjiNote": "来(올 래)·賓(손 빈)",
+        "pos": "명사",
+        "meaning": "내빈, 귀한 손님"
+      },
+      {
+        "surface": "集まった",
+        "baseForm": "集まる",
+        "reading": "あつまる",
+        "kanjiNote": "集(모을 집)",
+        "pos": "5단동사(1류)",
+        "meaning": "모이다"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-012",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜をもとに",
+    "meaning": "~을 바탕으로, ~에 기초하여",
+    "connection": "명사 + をもとに（して） / 명사 + をもとにした + 명사",
+    "nuance": "실화, 데이터, 경험, 아이디어 등을 '재료·토대'로 삼아 새로운 작품이나 계획을 만들어 낼 때 씁니다. 물리적 원료(쌀로 술을 빚다 등)보다는 정보·소재에 주로 써요.",
+    "similarGrammars": [
+      {
+        "expression": "〜に基づいて",
+        "difference": "법률, 규칙, 과학적 통계처럼 훨씬 객관적이고 단단한 근거에 입각할 때 쓰는 격식 표현입니다."
+      },
+      {
+        "expression": "〜を中心に",
+        "difference": "창작·판단의 재료가 아니라 범위나 활동의 중심축을 나타냅니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-012-c1",
+        "sentenceWithBlank": "この[映画|えいが]は、[実際|じっさい]にあった[事件|じけん]___[作|つく]られたんだって。",
+        "fullSentence": "この[映画|えいが]は、[実際|じっさい]にあった[事件|じけん]をもとに[作|つく]られたんだって。",
+        "ttsText": "この映画は、実際にあった事件をもとに作られたんだって。",
+        "translation": "이 영화는 실제로 있었던 사건을 바탕으로 만들어졌대.",
+        "acceptedAnswers": [
+          "をもとに",
+          "を元に",
+          "を基に"
+        ],
+        "connectionHint": "명사(소재·근거) + ___",
+        "firstCharHint": "を〇〇〇"
+      },
+      {
+        "id": "n3-target-012-c2",
+        "sentenceWithBlank": "アンケートの[結果|けっか]___、[来月|らいげつ]のイベント[内容|ないよう]を[決|き]めようか。",
+        "fullSentence": "アンケートの[結果|けっか]をもとに、[来月|らいげつ]のイベント[内容|ないよう]を[決|き]めようか。",
+        "ttsText": "アンケートの結果をもとに、来月のイベント内容を決めようか。",
+        "translation": "설문조사 결과를 바탕으로 다음 달 이벤트 내용을 정할까?",
+        "acceptedAnswers": [
+          "をもとに",
+          "を元に",
+          "を基に"
+        ],
+        "connectionHint": "명사(소재·근거) + ___",
+        "firstCharHint": "を〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-012-m1",
+        "sentenceWithBlank": "[失敗|しっぱい]した[経験|けいけん]___、もっと[良|よ]いプランを[考|かんが]えてみようよ。",
+        "translation": "실패한 경험을 바탕으로 더 좋은 플랜을 생각해 보자.",
+        "choices": [
+          "をもとに",
+          "をはじめ",
+          "につれて",
+          "によると"
+        ],
+        "correctIndex": 0,
+        "explanation": "'실패한 경험'을 밑거름·토대로 삼아 새 플랜을 구상한다는 문맥이므로 '〜をもとに(~을 바탕으로)'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "実際に",
+        "baseForm": "実際",
+        "reading": "じっさい",
+        "kanjiNote": "実(열매 실)·際(즈음 제)",
+        "pos": "명사",
+        "meaning": "실제 (実際に: 실제로)"
+      },
+      {
+        "surface": "結果",
+        "baseForm": "結果",
+        "reading": "けっか",
+        "kanjiNote": "結(맺을 결)·果(열매 과)",
+        "pos": "명사",
+        "meaning": "결과"
+      },
+      {
+        "surface": "内容",
+        "baseForm": "内容",
+        "reading": "ないよう",
+        "kanjiNote": "内(안 내)·容(얼굴 용)",
+        "pos": "명사",
+        "meaning": "내용"
+      },
+      {
+        "surface": "決めよう",
+        "baseForm": "決める",
+        "reading": "きめる",
+        "kanjiNote": "決(결단할 결)",
+        "pos": "1단동사(2류)",
+        "meaning": "정하다, 결정하다"
+      },
+      {
+        "surface": "失敗",
+        "baseForm": "失敗",
+        "reading": "しっぱい",
+        "kanjiNote": "失(잃을 실)·敗(패할 패)",
+        "pos": "명사",
+        "meaning": "실패"
+      },
+      {
+        "surface": "経験",
+        "baseForm": "経験",
+        "reading": "けいけん",
+        "kanjiNote": "経(지날 경)·験(시험 험)",
+        "pos": "명사",
+        "meaning": "경험"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-013",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜に応じて",
+    "meaning": "~에 응하여, ~에 맞춰서",
+    "connection": "명사 + に応じて / 명사 + に応じた + 명사",
+    "nuance": "상황, 능력, 예산, 희망 사항 등의 변화나 차이에 '유연하게 맞추어 대응한다'는 뜻이에요. 조건별로 알맞게 조절·제공할 때 딱 어울립니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜によって",
+        "difference": "〜によって는 단순히 기준마다 다르다는 사실을 말하고, 〜に応じて는 그 기준에 맞게 적절히 조정·대응한다는 뜻이 담겨 있습니다."
+      },
+      {
+        "expression": "〜にしたがって",
+        "difference": "명령·규칙을 그대로 따른다거나 한쪽이 변할 때 다른 쪽도 함께 변하는 비례 관계를 나타냅니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-013-c1",
+        "sentenceWithBlank": "[自分|じぶん]の[体力|たいりょく]___、ムリのないコースを[選|えら]んで[登|のぼ]ろうね。",
+        "fullSentence": "[自分|じぶん]の[体力|たいりょく]に[応|おう]じて、ムリのないコースを[選|えら]んで[登|のぼ]ろうね。",
+        "ttsText": "自分の体力に応じて、ムリのないコースを選んで登ろうね。",
+        "translation": "자신의 체력에 맞춰서 무리 없는 코스를 골라 오르자.",
+        "acceptedAnswers": [
+          "におうじて",
+          "に応じて"
+        ],
+        "connectionHint": "명사(조건·기준) + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-target-013-c2",
+        "sentenceWithBlank": "この[塾|じゅく]では、[生徒|せいと]のレベル___クラスが[分|わ]かれているんだよ。",
+        "fullSentence": "この[塾|じゅく]では、[生徒|せいと]のレベルに[応|おう]じてクラスが[分|わ]かれているんだよ。",
+        "ttsText": "この塾では、生徒のレベルに応じてクラスが分かれているんだよ。",
+        "translation": "이 학원에서는 학생 레벨에 맞춰 반이 나뉘어 있어.",
+        "acceptedAnswers": [
+          "におうじて",
+          "に応じて"
+        ],
+        "connectionHint": "명사(조건·기준) + ___",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-013-m1",
+        "sentenceWithBlank": "ご[予算|よさん]___、ぴったりのお[料理|りょうり]をご[用意|ようい]いたします。",
+        "translation": "예산에 맞추어 딱 알맞은 요리를 준비해 드리겠습니다.",
+        "choices": [
+          "によると",
+          "につれて",
+          "について",
+          "に応じて"
+        ],
+        "correctIndex": 3,
+        "explanation": "손님의 예산이라는 조건에 맞추어 알맞게 대응·제공한다는 뜻이므로 '〜に応じて(~에 맞춰서)'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "体力",
+        "baseForm": "体力",
+        "reading": "たいりょく",
+        "kanjiNote": "体(몸 체)·力(힘 력)",
+        "pos": "명사",
+        "meaning": "체력"
+      },
+      {
+        "surface": "登ろう",
+        "baseForm": "登る",
+        "reading": "のぼる",
+        "kanjiNote": "登(오를 등)",
+        "pos": "5단동사(1류)",
+        "meaning": "(산 등에) 오르다"
+      },
+      {
+        "surface": "塾",
+        "baseForm": "塾",
+        "reading": "じゅく",
+        "kanjiNote": "塾(글방 숙)",
+        "pos": "명사",
+        "meaning": "학원"
+      },
+      {
+        "surface": "生徒",
+        "baseForm": "生徒",
+        "reading": "せいと",
+        "kanjiNote": "生(날 생)·徒(무리 도)",
+        "pos": "명사",
+        "meaning": "학생, 원생"
+      },
+      {
+        "surface": "予算",
+        "baseForm": "予算",
+        "reading": "よさん",
+        "kanjiNote": "予(미리 예)·算(셈 산)",
+        "pos": "명사",
+        "meaning": "예산"
+      },
+      {
+        "surface": "用意",
+        "baseForm": "用意",
+        "reading": "ようい",
+        "kanjiNote": "用(쓸 용)·意(뜻 의)",
+        "pos": "명사",
+        "meaning": "준비, 마련"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-014",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜につれて",
+    "meaning": "~함에 따라 (함께 변하다)",
+    "connection": "동사 사전형(변화 동사) / 변화성 명사 + につれて",
+    "nuance": "한쪽이 점점 변함에 따라 다른 한쪽도 '자연스럽게 비례해서 함께 변하는 모습'을 나타냅니다. 뒤에는 의지·명령 표현이 올 수 없고 자연스러운 변화만 와요!",
+    "similarGrammars": [
+      {
+        "expression": "〜にしたがって",
+        "difference": "비례 변화에서는 거의 같게 쓰이지만, 〜にしたがって는 '규칙·지시에 따라서'라는 뜻으로도 쓰이고 조금 더 문어적입니다."
+      },
+      {
+        "expression": "〜ば〜ほど",
+        "difference": "'~하면 할수록'이라는 비례 조건을 강조하며, 뒤에 화자의 주관적 평가나 의지도 올 수 있습니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-014-c1",
+        "sentenceWithBlank": "[台風|たいふう]が[近|ちか]づく___、[風|かぜ]も[雨|あめ]もだんだん[強|つよ]くなってきたね。",
+        "fullSentence": "[台風|たいふう]が[近|ちか]づくにつれて、[風|かぜ]も[雨|あめ]もだんだん[強|つよ]くなってきたね。",
+        "ttsText": "台風が近づくにつれて、風も雨もだんだん強くなってきたね。",
+        "translation": "태풍이 가까워짐에 따라 바람도 비도 점점 강해지고 있네.",
+        "acceptedAnswers": [
+          "につれて",
+          "に連れて"
+        ],
+        "connectionHint": "동사 사전형 + ___",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-target-014-c2",
+        "sentenceWithBlank": "[年|とし]をとる___、[朝|あさ][早|はや]く[目|め]が[覚|さ]めるようになったなあ。",
+        "fullSentence": "[年|とし]をとるにつれて、[朝|あさ][早|はや]く[目|め]が[覚|さ]めるようになったなあ。",
+        "ttsText": "年をとるにつれて、朝早く目が覚めるようになったなあ。",
+        "translation": "나이가 듦에 따라 아침 일찍 눈이 떠지게 되었구나.",
+        "acceptedAnswers": [
+          "につれて",
+          "に連れて"
+        ],
+        "connectionHint": "동사 사전형 + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-014-m1",
+        "sentenceWithBlank": "[試験|しけん]の[日|ひ]が[近|ちか]づく___、だんだん[緊張|きんちょう]してきたよ。",
+        "translation": "시험 날이 다가옴에 따라 점점 긴장되기 시작했어.",
+        "choices": [
+          "について",
+          "につれて",
+          "にとって",
+          "をはじめ"
+        ],
+        "correctIndex": 1,
+        "explanation": "시험일이 다가오는 변화와 함께 긴장감도 비례하여 커지는 자연스러운 변화를 나타내므로 '〜につれて'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "台風",
+        "baseForm": "台風",
+        "reading": "たいふう",
+        "kanjiNote": "台(별 태)·風(바람 풍)",
+        "pos": "명사",
+        "meaning": "태풍"
+      },
+      {
+        "surface": "近づく",
+        "baseForm": "近づく",
+        "reading": "ちかづく",
+        "kanjiNote": "近(가까울 근)",
+        "pos": "5단동사(1류)",
+        "meaning": "가까워지다, 다가오다"
+      },
+      {
+        "surface": "だんだん",
+        "baseForm": "だんだん",
+        "reading": "だんだん",
+        "pos": "부사",
+        "meaning": "점점, 차차"
+      },
+      {
+        "surface": "覚める",
+        "baseForm": "覚める",
+        "reading": "さめる",
+        "kanjiNote": "覚(깨달을 각)",
+        "pos": "1단동사(2류)",
+        "meaning": "(잠·꿈에서) 깨다"
+      },
+      {
+        "surface": "試験",
+        "baseForm": "試験",
+        "reading": "しけん",
+        "kanjiNote": "試(시험 시)·験(시험 험)",
+        "pos": "명사",
+        "meaning": "시험"
+      },
+      {
+        "surface": "緊張",
+        "baseForm": "緊張",
+        "reading": "きんちょう",
+        "kanjiNote": "緊(팽팽할 긴)·張(베풀 장)",
+        "pos": "명사",
+        "meaning": "긴장"
+      }
+    ]
+  },
+  {
+    "id": "n3-target-015",
+    "level": "N3",
+    "categoryId": "target",
+    "expression": "〜にしたがって",
+    "meaning": "~에 따라서 (규칙·지시 준수 / 비례 변화)",
+    "connection": "명사 / 동사 사전형 + にしたがって",
+    "nuance": "두 가지 핵심 용법이 있어요! ① 지시·규칙·안내 명사 뒤에서는 '그대로 순응하여 따른다'는 뜻, ② 변화 동사 뒤에서는 '〜につれて'처럼 비례해 함께 변한다는 뜻입니다.",
+    "similarGrammars": [
+      {
+        "expression": "〜につれて",
+        "difference": "비례 변화일 때는 바꿔 쓸 수 있지만, '지시·규칙을 따라서 행동하라'는 문장에는 〜にしたがって만 쓸 수 있습니다!"
+      },
+      {
+        "expression": "〜どおりに",
+        "difference": "설명서·예정과 똑같은 방식 그대로 행동한다는 일치성에 초점을 둡니다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-target-015-c1",
+        "sentenceWithBlank": "[画面|がめん]の[案内|あんない]___、パスワードを[入力|にゅうりょく]してみて。",
+        "fullSentence": "[画面|がめん]の[案内|あんない]にしたがって、パスワードを[入力|にゅうりょく]してみて。",
+        "ttsText": "画面の案内にしたがって、パスワードを入力してみて。",
+        "translation": "화면의 안내에 따라서 비밀번호를 입력해 봐.",
+        "acceptedAnswers": [
+          "にしたがって",
+          "に従って"
+        ],
+        "connectionHint": "명사(안내·지시) + ___",
+        "firstCharHint": "に〇〇〇〇〇"
+      },
+      {
+        "id": "n3-target-015-c2",
+        "sentenceWithBlank": "[山|やま]を[高|たか]く[登|のぼ]る___、[空気|くうき]がひんやりしてきたぞ。",
+        "fullSentence": "[山|やま]を[高|たか]く[登|のぼ]るにしたがって、[空気|くうき]がひんやりしてきたぞ。",
+        "ttsText": "山を高く登るにしたがって、空気がひんやりしてきたぞ。",
+        "translation": "산을 높이 올라감에 따라서 공기가 서늘해졌어.",
+        "acceptedAnswers": [
+          "にしたがって",
+          "に従って"
+        ],
+        "connectionHint": "동사 사전형 + ___",
+        "firstCharHint": "に〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-target-015-m1",
+        "sentenceWithBlank": "[避難|ひなん]するときは、[係員|かかりいん]の[指示|しじ]___[落|お]ち[着|つ]いて[行動|こうどう]してください。",
+        "translation": "대피할 때는 담당 직원의 지시에 따라서 침착하게 행동해 주십시오.",
+        "choices": [
+          "にとって",
+          "につれて",
+          "にしたがって",
+          "をはじめ"
+        ],
+        "correctIndex": 2,
+        "explanation": "'직원의 지시를 준수하여 행동해 달라'는 의지·요청 문장이므로 규칙·지시 준수를 나타내는 '〜にしたがって'만 쓸 수 있습니다. '〜につれて'는 지시 준수나 명령문에 쓸 수 없습니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "画面",
+        "baseForm": "画面",
+        "reading": "がめん",
+        "kanjiNote": "画(그림 화)·面(낯 면)",
+        "pos": "명사",
+        "meaning": "화면"
+      },
+      {
+        "surface": "入力",
+        "baseForm": "入力",
+        "reading": "にゅうりょく",
+        "kanjiNote": "入(들 입)·力(힘 력)",
+        "pos": "명사",
+        "meaning": "입력"
+      },
+      {
+        "surface": "ひんやり",
+        "baseForm": "ひんやり",
+        "reading": "ひんやり",
+        "pos": "부사",
+        "meaning": "서늘하게, 싸늘하게"
+      },
+      {
+        "surface": "避難",
+        "baseForm": "避難",
+        "reading": "ひなん",
+        "kanjiNote": "避(피할 피)·難(어려울 난)",
+        "pos": "명사",
+        "meaning": "피난, 대피"
+      },
+      {
+        "surface": "係員",
+        "baseForm": "係員",
+        "reading": "かかりいん",
+        "kanjiNote": "係(매일 계)·員(인원 원)",
+        "pos": "명사",
+        "meaning": "담당 직원, 관계자"
+      },
+      {
+        "surface": "指示",
+        "baseForm": "指示",
+        "reading": "しじ",
+        "kanjiNote": "指(손가락 지)·示(보일 시)",
+        "pos": "명사",
+        "meaning": "지시"
+      }
+    ]
+  }
+]

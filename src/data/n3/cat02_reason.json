@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "n3-reason-001",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜おかげで",
+    "meaning": "~덕분에 (긍정적인 결과의 원인)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사+の + おかげで",
+    "nuance": "누군가의 도움이나 좋은 상황 덕분에 바람직한 결과가 생겼을 때 감사·다행의 마음을 담아 써요. 반어법으로 비꼬는 경우가 아니라면 나쁜 결과에는 쓰지 않아요!",
+    "similarGrammars": [
+      {
+        "expression": "〜せいで",
+        "difference": "〜おかげで는 고맙고 좋은 결과의 원인을 나타내고, 〜せいで는 원망스럽고 부정적인 결과의 원인을 나타내요."
+      },
+      {
+        "expression": "〜ために",
+        "difference": "〜ために는 화자의 감정(감사·원망) 없이 객관적인 원인과 결과를 담담하게 설명할 때 써요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-001-c1",
+        "sentenceWithBlank": "[雨|あめ]が[早|はや]く[止|や]んだ___、[無事|ぶじ]に[試合|しあい]ができたよ。",
+        "fullSentence": "[雨|あめ]が[早|はや]く[止|や]んだおかげで、[無事|ぶじ]に[試合|しあい]ができたよ。",
+        "ttsText": "雨が早く止んだおかげで、無事に試合ができたよ。",
+        "translation": "비가 일찍 그친 덕분에 무사히 시합을 할 수 있었어.",
+        "acceptedAnswers": ["おかげで", "お陰で"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "お〇〇〇"
+      },
+      {
+        "id": "n3-reason-001-c2",
+        "sentenceWithBlank": "[先生|せんせい]の[丁寧|ていねい]な[説明|せつめい]の___、やっと[理解|りかい]できました。",
+        "fullSentence": "[先生|せんせい]の[丁寧|ていねい]な[説明|せつめい]のおかげで、やっと[理解|りかい]できました。",
+        "ttsText": "先生の丁寧な説明のおかげで、やっと理解できました。",
+        "translation": "선생님의 친절한 설명 덕분에 겨우 이해할 수 있었어요.",
+        "acceptedAnswers": ["おかげで", "お陰で"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "お〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-001-m1",
+        "sentenceWithBlank": "[駅|えき]から[近|ちか]い___、[毎朝|まいあさ]の[通勤|つうきん]がすごく[楽|らく]なんだよね。",
+        "translation": "역에서 가까운 덕분에 매일 아침 출근이 엄청 편하거든.",
+        "choices": ["せいで", "おかげで", "ばかりに", "あまり"],
+        "correctIndex": 1,
+        "explanation": "출근이 편하다는 긍정적이고 만족스러운 결과의 이유를 말하고 있으므로 'おかげで'가 정답입니다. せいで와 ばかりに는 부정적인 결과에 쓰입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "止んだ",
+        "baseForm": "止む",
+        "reading": "やむ",
+        "kanjiNote": "止(그칠 지)",
+        "pos": "5단동사(1류)",
+        "meaning": "(비·바람 등이) 그치다, 멎다"
+      },
+      {
+        "surface": "試合",
+        "baseForm": "試合",
+        "reading": "しあい",
+        "kanjiNote": "試(시험 시)·合(합할 합)",
+        "pos": "명사",
+        "meaning": "시합, 경기"
+      },
+      {
+        "surface": "丁寧",
+        "baseForm": "丁寧",
+        "reading": "ていねい",
+        "kanjiNote": "丁(고무래 정)·寧(편안할 녕)",
+        "pos": "な형용사",
+        "meaning": "정중함, 친절함, 꼼꼼함"
+      },
+      {
+        "surface": "やっと",
+        "baseForm": "やっと",
+        "reading": "やっと",
+        "pos": "부사",
+        "meaning": "겨우, 간신히, 드디어"
+      },
+      {
+        "surface": "理解",
+        "baseForm": "理解",
+        "reading": "りかい",
+        "kanjiNote": "理(다스릴 리)·解(풀 해)",
+        "pos": "명사",
+        "meaning": "이해"
+      },
+      {
+        "surface": "通勤",
+        "baseForm": "通勤",
+        "reading": "つうきん",
+        "kanjiNote": "通(통할 통)·勤(부지런할 근)",
+        "pos": "명사",
+        "meaning": "통근, 출퇴근"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-002",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜せいで",
+    "meaning": "~탓에, ~때문에 (부정적인 결과의 원인)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사+の + せいで",
+    "nuance": "좋지 않은 결과가 생겼을 때 그 원인에 대해 불만, 후회, 원망하는 감정을 담아 쓰는 표현이에요. 문장 끝을 '〜せいだ(~탓이다)'로 맺기도 해요.",
+    "similarGrammars": [
+      {
+        "expression": "〜おかげで",
+        "difference": "접속 형태는 완전히 같지만, 〜おかげで는 긍정적인 결과에, 〜せいで는 부정적인 결과에 써요."
+      },
+      {
+        "expression": "〜ばかりに",
+        "difference": "〜ばかりに는 '단지 그 한 가지 일을 했기 때문에'라는 화자의 깊은 후회와 안타까움이 훨씬 강하게 담겨요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-002-c1",
+        "sentenceWithBlank": "[夜遅|よるおそ]くにコーヒーを[飲|の]んだ___、[全然|ぜんぜん][眠|ねむ]れなかったよ。",
+        "fullSentence": "[夜遅|よるおそ]くにコーヒーを[飲|の]んだせいで、[全然|ぜんぜん][眠|ねむ]れなかったよ。",
+        "ttsText": "夜遅くにコーヒーを飲んだせいで、全然眠れなかったよ。",
+        "translation": "밤늦게 커피를 마신 탓에 전혀 잠을 못 잤어.",
+        "acceptedAnswers": ["せいで", "所為で"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "せ〇〇"
+      },
+      {
+        "id": "n3-reason-002-c2",
+        "sentenceWithBlank": "[電車|でんしゃ]の[遅|おく]れの___、[約束|やくそく]の[時間|じかん]に[遅刻|ちこく]しちゃった。",
+        "fullSentence": "[電車|でんしゃ]の[遅|おく]れのせいで、[約束|やくそく]の[時間|じかん]に[遅刻|ちこく]しちゃった。",
+        "ttsText": "電車の遅れのせいで、約束の時間に遅刻しちゃった。",
+        "translation": "전철 지연 탓에 약속 시간에 지각해 버렸어.",
+        "acceptedAnswers": ["せいで", "所為で"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "せ〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-002-m1",
+        "sentenceWithBlank": "[昨日|きのう]から[風|かぜ]が[強|つよ]い___、[洗濯物|せんたくもの]が[外|そと]に[干|ほ]せないなあ。",
+        "translation": "어제부터 바람이 센 탓에 빨래를 밖에 널 수가 없네.",
+        "choices": ["おかげで", "につき", "せいで", "上で"],
+        "correctIndex": 2,
+        "explanation": "빨래를 널 수 없다는 곤란하고 부정적인 상황의 원인을 불만스럽게 말하고 있으므로 'せいで'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "全然",
+        "baseForm": "全然",
+        "reading": "ぜんぜん",
+        "kanjiNote": "全(온전할 전)·然(그러할 연)",
+        "pos": "부사",
+        "meaning": "(부정어와 함께) 전혀, 도무지"
+      },
+      {
+        "surface": "眠れなかった",
+        "baseForm": "眠る",
+        "reading": "ねむる",
+        "kanjiNote": "眠(잠잘 면)",
+        "pos": "5단동사(1류)",
+        "meaning": "잠자다, 잠들다"
+      },
+      {
+        "surface": "遅れ",
+        "baseForm": "遅れ",
+        "reading": "おくれ",
+        "kanjiNote": "遅(늦을 지)",
+        "pos": "명사",
+        "meaning": "지연, 늦음"
+      },
+      {
+        "surface": "遅刻",
+        "baseForm": "遅刻",
+        "reading": "ちこく",
+        "kanjiNote": "遅(늦을 지)·刻(새길 각)",
+        "pos": "명사",
+        "meaning": "지각"
+      },
+      {
+        "surface": "洗濯物",
+        "baseForm": "洗濯物",
+        "reading": "せんたくもの",
+        "kanjiNote": "洗(씻을 세)·濯(씻을 탁)·物(물건 물)",
+        "pos": "명사",
+        "meaning": "세탁물, 빨래"
+      },
+      {
+        "surface": "干せない",
+        "baseForm": "干す",
+        "reading": "ほす",
+        "kanjiNote": "干(방패 간·말릴 간)",
+        "pos": "5단동사(1류)",
+        "meaning": "말리다, (빨래 등을) 널다"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-003",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜ために",
+    "meaning": "~때문에 (객관적인 원인·이유)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사+の + ために",
+    "nuance": "뉴스, 안내, 설명문처럼 감정을 섞지 않고 객관적인 원인을 차분히 밝힐 때 써요. 목적(~하기 위해서)의 '〜ために'와 달리 과거형·형용사·상태동사 뒤에도 붙으며, 뒤절에 명령·의지·권유 표현은 잘 쓰지 않아요!",
+    "similarGrammars": [
+      {
+        "expression": "〜から / 〜ので",
+        "difference": "〜から·〜ので는 일상 회화에서 주관적인 이유나 부탁·권유와 함께 자유롭게 쓰이지만, 원인·이유의 〜ために는 조금 더 격식 있고 객관적인 사실 관계에 쓰여요."
+      },
+      {
+        "expression": "〜せいで",
+        "difference": "〜せいで에는 화자의 원망이나 불만이 담기지만, 〜ために는 좋은 일·나쁜 일 가리지 않고 중립적으로 원인을 설명해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-003-c1",
+        "sentenceWithBlank": "[大雪|おおゆき]が[降|ふ]った___、[高速道路|こうそくどうろ]が[通行止|つうこうど]めになっています。",
+        "fullSentence": "[大雪|おおゆき]が[降|ふ]ったために、[高速道路|こうそくどうろ]が[通行止|つうこうど]めになっています。",
+        "ttsText": "大雪が降ったために、高速道路が通行止めになっています。",
+        "translation": "폭설이 내렸기 때문에 고속도로가 통행 금지 상태입니다.",
+        "acceptedAnswers": ["ために", "ため", "為に", "為"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "た〇〇"
+      },
+      {
+        "id": "n3-reason-003-c2",
+        "sentenceWithBlank": "[人手|ひとで]が[足|た]りない___、[営業|えいぎょう][時間|じかん]が[短|みじか]くなったらしいよ。",
+        "fullSentence": "[人手|ひとで]が[足|た]りないために、[営業|えいぎょう][時間|じかん]が[短|みじか]くなったらしいよ。",
+        "ttsText": "人手が足りないために、営業時間が短くなったらしいよ。",
+        "translation": "일손이 부족하기 때문에 영업시간이 짧아졌대.",
+        "acceptedAnswers": ["ために", "ため", "為に", "為"],
+        "connectionHint": "동사 ない형 + ___",
+        "firstCharHint": "た〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-003-m1",
+        "sentenceWithBlank": "アクセスが[集中|しゅうちゅう]した___、サイトに[繋|つな]がりにくくなっております。",
+        "translation": "접속이 집중되었기 때문에 사이트 연결이 원활하지 않습니다.",
+        "choices": ["おかげで", "んだもん", "からには", "ために"],
+        "correctIndex": 3,
+        "explanation": "공식적인 안내 어조로 사이트 지연의 객관적인 원인을 설명하고 있으므로 'ために'가 가장 알맞습니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "大雪",
+        "baseForm": "大雪",
+        "reading": "おおゆき",
+        "kanjiNote": "大(클 대)·雪(눈 설)",
+        "pos": "명사",
+        "meaning": "폭설, 큰눈"
+      },
+      {
+        "surface": "高速道路",
+        "baseForm": "高速道路",
+        "reading": "こうそくどうろ",
+        "kanjiNote": "高(높을 고)·速(빠를 속)·道(길 도)·路(길 로)",
+        "pos": "명사",
+        "meaning": "고속도로"
+      },
+      {
+        "surface": "通行止め",
+        "baseForm": "通行止め",
+        "reading": "つうこうどめ",
+        "kanjiNote": "通(통할 통)·行(갈 행)·止(그칠 지)",
+        "pos": "명사",
+        "meaning": "통행 금지, 도로 통제"
+      },
+      {
+        "surface": "人手",
+        "baseForm": "人手",
+        "reading": "ひとで",
+        "kanjiNote": "人(사람 인)·手(손 수)",
+        "pos": "명사",
+        "meaning": "일손, 인력"
+      },
+      {
+        "surface": "足りない",
+        "baseForm": "足りる",
+        "reading": "たりる",
+        "kanjiNote": "足(발 족·충분할 족)",
+        "pos": "1단동사(2류)",
+        "meaning": "충분하다, 모자라지 않다"
+      },
+      {
+        "surface": "集中",
+        "baseForm": "集中",
+        "reading": "しゅうちゅう",
+        "kanjiNote": "集(모을 집)·中(가운데 중)",
+        "pos": "명사",
+        "meaning": "집중"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-004",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜によって",
+    "meaning": "~로 인하여, ~에 의해 (원인·수단·행위자)",
+    "connection": "명사 + によって（명사 수식 시 〜による + 명사）",
+    "nuance": "사고, 재해, 부주의 등 어떤 사건의 직접적인 원인을 밝힐 때 자주 쓰여요. 그 밖에도 수동태의 행위자(~에 의해 만들어지다)나 수단(~을 통해 해결하다)을 나타낼 때도 핵심적으로 쓰여요!",
+    "similarGrammars": [
+      {
+        "expression": "〜のために",
+        "difference": "명사+のために도 객관적 원인을 나타내지만, 〜によって는 재해·사고·변화를 일으킨 직접적인 작용 요인을 딱 집어 말할 때 더 자주 쓰여요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-004-c1",
+        "sentenceWithBlank": "[台風|たいふう]___、[各地|かくち]で[大|おお]きな[被害|ひがい]が[出|で]ました。",
+        "fullSentence": "[台風|たいふう]によって、[各地|かくち]で[大|おお]きな[被害|ひがい]が[出|で]ました。",
+        "ttsText": "台風によって、各地で大きな被害が出ました。",
+        "translation": "태풍으로 인하여 각지에서 큰 피해가 발생했습니다.",
+        "acceptedAnswers": ["によって", "により"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-reason-004-c2",
+        "sentenceWithBlank": "ちょっとした[不注意|ふちゅうい]___、[大|おお]きな[事故|じこ]が[起|お]きることもあるんだよ。",
+        "fullSentence": "ちょっとした[不注意|ふちゅうい]によって、[大|おお]きな[事故|じこ]が[起|お]きることもあるんだよ。",
+        "ttsText": "ちょっとした不注意によって、大きな事故が起きることもあるんだよ。",
+        "translation": "사소한 부주의로 인하여 큰 사고가 일어나는 일도 있는 거야.",
+        "acceptedAnswers": ["によって", "により"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-004-m1",
+        "sentenceWithBlank": "インターネットの[普及|ふきゅう]___、[私|わたし]たちの[暮|く]らしは[大|おお]きく[変|か]わったね。",
+        "translation": "인터넷의 보급으로 인하여 우리의 생활은 크게 바뀌었네.",
+        "choices": ["ばかりに", "によって", "ものだから", "からには"],
+        "correctIndex": 1,
+        "explanation": "명사(普及) 뒤에 바로 붙어 생활 변화를 일으킨 원인·요인을 나타내는 'によって'가 정답입니다. ばかりに, ものだから, からには는 명사 뒤에 바로 붙을 수 없습니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "各地",
+        "baseForm": "各地",
+        "reading": "かくち",
+        "kanjiNote": "各(각각 각)·地(땅 지)",
+        "pos": "명사",
+        "meaning": "각지, 여러 지역"
+      },
+      {
+        "surface": "被害",
+        "baseForm": "被害",
+        "reading": "ひがい",
+        "kanjiNote": "被(입을 피)·害(해할 해)",
+        "pos": "명사",
+        "meaning": "피해"
+      },
+      {
+        "surface": "不注意",
+        "baseForm": "不注意",
+        "reading": "ふちゅうい",
+        "kanjiNote": "不(아닐 부)·注(부을 주)·意(뜻 의)",
+        "pos": "명사",
+        "meaning": "부주의"
+      },
+      {
+        "surface": "事故",
+        "baseForm": "事故",
+        "reading": "じこ",
+        "kanjiNote": "事(일 사)·故(연고 고)",
+        "pos": "명사",
+        "meaning": "사고"
+      },
+      {
+        "surface": "普及",
+        "baseForm": "普及",
+        "reading": "ふきゅう",
+        "kanjiNote": "普(널리 보)·及(미칠 급)",
+        "pos": "명사",
+        "meaning": "보급"
+      },
+      {
+        "surface": "暮らし",
+        "baseForm": "暮らし",
+        "reading": "くらし",
+        "kanjiNote": "暮(저물 모·살 모)",
+        "pos": "명사",
+        "meaning": "생활, 살림"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-005",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜あまり",
+    "meaning": "너무 ~한 나머지",
+    "connection": "감정·상태 동사 보통형 / な형용사+な / 감정 명사+の + あまり（い형용사는 명사화 〜さのあまり 형태 선호）",
+    "nuance": "기쁨, 긴장, 놀람, 걱정 같은 감정이나 상태가 도를 넘어 평소 같으면 하지 않을 행동이나 뜻밖의 결과가 나왔을 때 써요. '嬉しさのあまり(너무 기쁜 나머지)' 같은 명사+の 형태도 시험에 정말 자주 나와요!",
+    "similarGrammars": [
+      {
+        "expression": "〜すぎて",
+        "difference": "〜すぎて는 단순히 정도가 지나침(너무 많이 먹어서 등)에 폭넓게 쓰이고, 〜あまり는 주로 심리적 감정이 벅차올라 무심코 어떤 결과로 이어졌을 때 써요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-005-c1",
+        "sentenceWithBlank": "[嬉|うれ]しさの___、[思|おも]わず[涙|なみだ]がこぼれちゃったよ。",
+        "fullSentence": "[嬉|うれ]しさのあまり、[思|おも]わず[涙|なみだ]がこぼれちゃったよ。",
+        "ttsText": "嬉しさのあまり、思わず涙がこぼれちゃったよ。",
+        "translation": "너무 기쁜 나머지 나도 모르게 눈물이 흘러넘쳐 버렸어.",
+        "acceptedAnswers": ["あまり", "余り", "あまりに", "余りに"],
+        "connectionHint": "감정 명사 + の + ___",
+        "firstCharHint": "あ〇〇"
+      },
+      {
+        "id": "n3-reason-005-c2",
+        "sentenceWithBlank": "[緊張|きんちょう]する___、[自分|じぶん]の[名前|なまえ]さえ[噛|か]んじゃったんだ。",
+        "fullSentence": "[緊張|きんちょう]するあまり、[自分|じぶん]の[名前|なまえ]さえ[噛|か]んじゃったんだ。",
+        "ttsText": "緊張するあまり、自分の名前さえ噛んじゃったんだ。",
+        "translation": "너무 긴장한 나머지 자기 이름조차 발음이 꼬여 버렸지 뭐야.",
+        "acceptedAnswers": ["あまり", "余り", "あまりに", "余りに"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "あ〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-005-m1",
+        "sentenceWithBlank": "[驚|おどろ]きの___、[声|こえ]も[出|で]ないでその[場|ば]に[立|た]ちつくしてしまった。",
+        "translation": "너무 놀란 나머지 소리도 내지 못하고 그 자리에 우두커니 서 버렸다.",
+        "choices": ["につき", "だけに", "あまり", "上で"],
+        "correctIndex": 2,
+        "explanation": "'驚きの(놀람의)'라는 감정 명사 뒤에 붙어 감정이 지나쳐 목소리조차 나오지 않았다는 결과를 이끌므로 'あまり'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "嬉しさ",
+        "baseForm": "嬉しさ",
+        "reading": "うれしさ",
+        "kanjiNote": "嬉(기쁠 희)",
+        "pos": "명사",
+        "meaning": "기쁨"
+      },
+      {
+        "surface": "思わず",
+        "baseForm": "思わず",
+        "reading": "おもわず",
+        "kanjiNote": "思(생각 사)",
+        "pos": "부사",
+        "meaning": "무심코, 나도 모르게"
+      },
+      {
+        "surface": "涙",
+        "baseForm": "涙",
+        "reading": "なみだ",
+        "kanjiNote": "涙(눈물 루)",
+        "pos": "명사",
+        "meaning": "눈물"
+      },
+      {
+        "surface": "噛んじゃった",
+        "baseForm": "噛む",
+        "reading": "かむ",
+        "kanjiNote": "噛(물 교)",
+        "pos": "5단동사(1류)",
+        "meaning": "씹다, (말·발음이) 꼬이다"
+      },
+      {
+        "surface": "驚き",
+        "baseForm": "驚き",
+        "reading": "おどろき",
+        "kanjiNote": "驚(놀랄 경)",
+        "pos": "명사",
+        "meaning": "놀람, 놀라움"
+      },
+      {
+        "surface": "立ちつくして",
+        "baseForm": "立ちつくす",
+        "reading": "たちつくす",
+        "kanjiNote": "立(설 립)",
+        "pos": "5단동사(1류)",
+        "meaning": "우두커니 서 있다, 멍하니 서 있다"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-006",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜につき",
+    "meaning": "~로 인하여, ~이므로 (공지·안내문 표현)",
+    "connection": "명사 + につき",
+    "nuance": "가게 출입문, 공사 현장, 역 안내판 등의 게시물이나 공식 안내문에서 이유를 간결하게 알릴 때 쓰는 딱 떨어지는 문어 표현이에요. 일상 수다에서는 쓰지 않아요!",
+    "similarGrammars": [
+      {
+        "expression": "〜ため（に）",
+        "difference": "〜ため（に）는 일반 문장과 대화에서도 두루 쓰이지만, 〜につき는 주로 간판·벽보·공문서 같은 짧은 공지 문구에 특화되어 있어요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-006-c1",
+        "sentenceWithBlank": "ただいま[工事中|こうじちゅう]___、[足元|あしもと]にご[注意|ちゅうい]ください。",
+        "fullSentence": "ただいま[工事中|こうじちゅう]につき、[足元|あしもと]にご[注意|ちゅうい]ください。",
+        "ttsText": "ただいま工事中につき、足元にご注意ください。",
+        "translation": "현재 공사 중이므로 발밑을 주의해 주십시오.",
+        "acceptedAnswers": ["につき"],
+        "connectionHint": "명사 + ___ (안내·게시문)",
+        "firstCharHint": "に〇〇"
+      },
+      {
+        "id": "n3-reason-006-c2",
+        "sentenceWithBlank": "カフェのドアに「[改装中|かいそうちゅう]___[本日|ほんじつ][休業|きゅうぎょう]」って[貼|は]ってあったよ。",
+        "fullSentence": "カフェのドアに「[改装中|かいそうちゅう]につき[本日|ほんじつ][休業|きゅうぎょう]」って[貼|は]ってあったよ。",
+        "ttsText": "カフェのドアに「改装中につき本日休業」って貼ってあったよ。",
+        "translation": "카페 문에 '내부 수리 중이므로 금일 휴업'이라고 붙어 있었어.",
+        "acceptedAnswers": ["につき"],
+        "connectionHint": "명사 + ___ (안내·게시문)",
+        "firstCharHint": "に〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-006-m1",
+        "sentenceWithBlank": "[雨天|うてん]___、[本日|ほんじつ]のフリーマーケットは[中止|ちゅうし]いたします。",
+        "translation": "우천으로 인하여 금일 플리마켓은 취소합니다.",
+        "choices": ["あまり", "ばかりに", "んだもん", "につき"],
+        "correctIndex": 3,
+        "explanation": "공식 공지문에서 명사(雨天: 우천) 뒤에 바로 붙어 취소 사유를 간결히 알리는 표현은 'につき'입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "工事中",
+        "baseForm": "工事中",
+        "reading": "こうじちゅう",
+        "kanjiNote": "工(장인 공)·事(일 사)·中(가운데 중)",
+        "pos": "명사",
+        "meaning": "공사 중"
+      },
+      {
+        "surface": "足元",
+        "baseForm": "足元",
+        "reading": "あしもと",
+        "kanjiNote": "足(발 족)·元(으뜸 원)",
+        "pos": "명사",
+        "meaning": "발밑, 발치"
+      },
+      {
+        "surface": "改装中",
+        "baseForm": "改装中",
+        "reading": "かいそうちゅう",
+        "kanjiNote": "改(고칠 개)·装(꾸밀 장)·中(가운데 중)",
+        "pos": "명사",
+        "meaning": "개장(리모델링) 중"
+      },
+      {
+        "surface": "休業",
+        "baseForm": "休業",
+        "reading": "きゅうぎょう",
+        "kanjiNote": "休(쉴 휴)·業(업 업)",
+        "pos": "명사",
+        "meaning": "휴업"
+      },
+      {
+        "surface": "雨天",
+        "baseForm": "雨天",
+        "reading": "うてん",
+        "kanjiNote": "雨(비 우)·天(하늘 천)",
+        "pos": "명사",
+        "meaning": "우천, 비 오는 날씨"
+      },
+      {
+        "surface": "中止",
+        "baseForm": "中止",
+        "reading": "ちゅうし",
+        "kanjiNote": "中(가운데 중)·止(그칠 지)",
+        "pos": "명사",
+        "meaning": "중지, 취소"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-007",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜ばかりに",
+    "meaning": "단지 ~했다는 이유만으로 (뜻밖의 나쁜 결과·후회)",
+    "connection": "동사·い형용사 보통형 / な형용사+な·である / 명사+である + ばかりに",
+    "nuance": "'다른 것도 아니고 단지 그것 하나 때문에 이렇게 나쁜 결과가 생겼다'며 크게 후회하거나 안타까워할 때 쓰는 표현이에요. 뒤절에는 항상 부정적인 결과가 와요!",
+    "similarGrammars": [
+      {
+        "expression": "〜せいで",
+        "difference": "〜せいで는 남이나 외부 환경을 탓할 때도 흔히 쓰지만, 〜ばかりに는 사소한 실수나 한 가지 조건 때문에 일이 틀어졌다는 뼈아픈 후회의 뉘앙스가 훨씬 짙어요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-007-c1",
+        "sentenceWithBlank": "[冗談|じょうだん]を[言|い]った___、[彼女|かのじょ]をすっかり[怒|おこ]らせてしまったよ。",
+        "fullSentence": "[冗談|じょうだん]を[言|い]ったばかりに、[彼女|かのじょ]をすっかり[怒|おこ]らせてしまったよ。",
+        "ttsText": "冗談を言ったばかりに、彼女をすっかり怒らせてしまったよ。",
+        "translation": "괜히 농담 한마디 했다는 이유만으로 그녀를 완전히 화나게 만들어 버렸어.",
+        "acceptedAnswers": ["ばかりに"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "ば〇〇〇"
+      },
+      {
+        "id": "n3-reason-007-c2",
+        "sentenceWithBlank": "パスワードをメモしなかった___、ログインできなくて[困|こま]ってるんだ。",
+        "fullSentence": "パスワードをメモしなかったばかりに、ログインできなくて[困|こま]ってるんだ。",
+        "ttsText": "パスワードをメモしなかったばかりに、ログインできなくて困ってるんだ。",
+        "translation": "비밀번호를 메모해 두지 않았다는 이유만으로 로그인을 못 해서 곤란해하고 있어.",
+        "acceptedAnswers": ["ばかりに"],
+        "connectionHint": "동사 なかった형 + ___",
+        "firstCharHint": "ば〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-007-m1",
+        "sentenceWithBlank": "[確認|かくにん]を[怠|おこた]った___、[大切|たいせつ]なデータを[消|け]してしまったなあ。",
+        "translation": "단지 확인을 소홀히 했다는 이유만으로 소중한 데이터를 지워 버렸네.",
+        "choices": ["おかげで", "ばかりに", "につき", "からには"],
+        "correctIndex": 1,
+        "explanation": "확인을 게을리한 한 가지 실수 때문에 데이터를 날렸다는 깊은 후회를 나타내므로 'ばかりに'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "冗談",
+        "baseForm": "冗談",
+        "reading": "じょうだん",
+        "kanjiNote": "冗(쓸데없을 용)·談(말씀 담)",
+        "pos": "명사",
+        "meaning": "농담"
+      },
+      {
+        "surface": "怒らせて",
+        "baseForm": "怒らせる",
+        "reading": "おこらせる",
+        "kanjiNote": "怒(성낼 노)",
+        "pos": "1단동사(2류)",
+        "meaning": "화나게 하다"
+      },
+      {
+        "surface": "困ってる",
+        "baseForm": "困る",
+        "reading": "こまる",
+        "kanjiNote": "困(곤할 곤)",
+        "pos": "5단동사(1류)",
+        "meaning": "곤란하다, 난처하다"
+      },
+      {
+        "surface": "怠った",
+        "baseForm": "怠る",
+        "reading": "おこたる",
+        "kanjiNote": "怠(게으를 태)",
+        "pos": "5단동사(1류)",
+        "meaning": "게을리하다, 소홀히 하다"
+      },
+      {
+        "surface": "大切",
+        "baseForm": "大切",
+        "reading": "たいせつ",
+        "kanjiNote": "大(클 대)·切(간절할 절)",
+        "pos": "な형용사",
+        "meaning": "소중함, 중요함"
+      },
+      {
+        "surface": "消して",
+        "baseForm": "消す",
+        "reading": "けす",
+        "kanjiNote": "消(사라질 소)",
+        "pos": "5단동사(1류)",
+        "meaning": "지우다, 끄다"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-008",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜ものだから",
+    "meaning": "원체 ~이기 때문에, 하도 ~해서 (개인 사정·변명)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사+な + ものだから（회화에서는 〜もんだから）",
+    "nuance": "실수나 늦은 일에 대해 '어쩔 수 없는 사정이 있어서 그랬어요'라고 조심스럽게 해명·변명할 때 아주 자연스러워요. 명사 뒤에 'の'가 아니라 'な'가 붙는다는 점도 꼭 기억해 두세요! 뒤절에 명령·권유는 올 수 없어요.",
+    "similarGrammars": [
+      {
+        "expression": "〜ので",
+        "difference": "〜ので도 정중한 이유 표현이지만 부탁·질문 앞에도 쓸 수 있는 반면, 〜ものだから는 이미 벌어져 버린 일의 개인적 사정을 해명할 때만 써요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-008-c1",
+        "sentenceWithBlank": "[道|みち]がひどく[混|こ]んでいた___、[遅|おく]れてしまってすみません。",
+        "fullSentence": "[道|みち]がひどく[混|こ]んでいたものだから、[遅|おく]れてしまってすみません。",
+        "ttsText": "道がひどく混んでいたものだから、遅れてしまってすみません。",
+        "translation": "길이 워낙 막혔던지라 늦어 버려서 죄송합니다.",
+        "acceptedAnswers": ["ものだから", "もんだから", "ものですから"],
+        "connectionHint": "동사 보통형 + ___ (변명·사정 설명)",
+        "firstCharHint": "も〇〇〇〇"
+      },
+      {
+        "id": "n3-reason-008-c2",
+        "sentenceWithBlank": "あまりにも[美味|おい]しかった___、つい[全部|ぜんぶ][食|た]べちゃったよ。",
+        "fullSentence": "あまりにも[美味|おい]しかったものだから、つい[全部|ぜんぶ][食|た]べちゃったよ。",
+        "ttsText": "あまりにも美味しかったものだから、つい全部食べちゃったよ。",
+        "translation": "너무나도 맛있었던지라 그만 전부 다 먹어 버렸어.",
+        "acceptedAnswers": ["ものだから", "もんだから", "ものですから"],
+        "connectionHint": "い형용사 보통형 + ___",
+        "firstCharHint": "も〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-008-m1",
+        "sentenceWithBlank": "[急|いそ]いでいた___、[財布|さいふ]を[家|いえ]に[忘|わす]れてきちゃったんだ。",
+        "translation": "원체 서두르고 있었던지라 지갑을 집에 두고 와 버렸어.",
+        "choices": ["につき", "からには", "ものだから", "なぜなら"],
+        "correctIndex": 2,
+        "explanation": "지갑을 두고 온 실수에 대해 개인적인 사정(너무 서둘렀음)을 들어 해명하고 있으므로 'ものだから'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "ひどく",
+        "baseForm": "ひどい",
+        "reading": "ひどい",
+        "pos": "い형용사",
+        "meaning": "심하다, 지독하다"
+      },
+      {
+        "surface": "混んで",
+        "baseForm": "混む",
+        "reading": "こむ",
+        "kanjiNote": "混(섞일 혼)",
+        "pos": "5단동사(1류)",
+        "meaning": "붐비다, 혼잡하다, 막히다"
+      },
+      {
+        "surface": "美味しかった",
+        "baseForm": "美味しい",
+        "reading": "おいしい",
+        "kanjiNote": "美(아름다울 미)·味(맛 미)",
+        "pos": "い형용사",
+        "meaning": "맛있다"
+      },
+      {
+        "surface": "つい",
+        "baseForm": "つい",
+        "reading": "つい",
+        "pos": "부사",
+        "meaning": "그만, 무심코"
+      },
+      {
+        "surface": "全部",
+        "baseForm": "全部",
+        "reading": "ぜんぶ",
+        "kanjiNote": "全(온전할 전)·部(떼 부)",
+        "pos": "명사",
+        "meaning": "전부, 모두"
+      },
+      {
+        "surface": "財布",
+        "baseForm": "財布",
+        "reading": "さいふ",
+        "kanjiNote": "財(재물 재)·布(베 포)",
+        "pos": "명사",
+        "meaning": "지갑"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-009",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜ことから",
+    "meaning": "~라는 점으로부터 (판단·추측·이름의 유래)",
+    "connection": "동사·い형용사 보통형 / な형용사+な·である / 명사+である + ことから（명사+から 바로 연결되기도 함）",
+    "nuance": "① 어떤 단서나 사실을 근거로 추측·판단을 내렸을 때, 혹은 ② 지명이나 별명이 붙게 된 유래('~라는 점에서 ~라고 불린다')를 설명할 때 아주 자주 쓰여요.",
+    "similarGrammars": [
+      {
+        "expression": "〜によって",
+        "difference": "〜によって는 사건을 발생시킨 직접 원인을 나타내고, 〜ことから는 이름의 유래나 결론을 이끌어 낸 '판단 근거·단서'를 나타내요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-009-c1",
+        "sentenceWithBlank": "[形|かたち]が[富士山|ふじさん]に[似|に]ている___、その[山|やま]は[小富士|こふじ]と[呼|よ]ばれているよ。",
+        "fullSentence": "[形|かたち]が[富士山|ふじさん]に[似|に]ていることから、その[山|やま]は[小富士|こふじ]と[呼|よ]ばれているよ。",
+        "ttsText": "形が富士山に似ていることから、その山は小富士と呼ばれているよ。",
+        "translation": "모양이 후지산과 닮았다는 점으로부터 그 산은 고후지라고 불리고 있어.",
+        "acceptedAnswers": ["ことから", "事から"],
+        "connectionHint": "동사 보통형 + ___ (유래·근거)",
+        "firstCharHint": "こ〇〇〇"
+      },
+      {
+        "id": "n3-reason-009-c2",
+        "sentenceWithBlank": "[電気|でんき]が[消|き]えている___、みんなもう[帰|かえ]ったと[分|わ]かったんだ。",
+        "fullSentence": "[電気|でんき]が[消|き]えていることから、みんなもう[帰|かえ]ったと[分|わ]かったんだ。",
+        "ttsText": "電気が消えていることから、みんなもう帰ったと分かったんだ。",
+        "translation": "불이 꺼져 있는 점으로 보아 다들 벌써 돌아갔다는 걸 알았어.",
+        "acceptedAnswers": ["ことから", "事から"],
+        "connectionHint": "동사 보통형 + ___ (판단 근거)",
+        "firstCharHint": "こ〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-009-m1",
+        "sentenceWithBlank": "[地面|じめん]が[濡|ぬ]れている___、[夜中|よなか]に[雨|あめ]が[降|ふ]ったみたいだね。",
+        "translation": "땅이 젖어 있는 것으로 보아 한밤중에 비가 내렸던 모양이네.",
+        "choices": ["ばかりに", "につき", "からには", "ことから"],
+        "correctIndex": 3,
+        "explanation": "'땅이 젖어 있다'는 눈에 보이는 사실을 근거로 밤사이 비가 왔음을 추론하고 있으므로 'ことから'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "形",
+        "baseForm": "形",
+        "reading": "かたち",
+        "kanjiNote": "形(모양 형)",
+        "pos": "명사",
+        "meaning": "모양, 형태"
+      },
+      {
+        "surface": "似ている",
+        "baseForm": "似る",
+        "reading": "にる",
+        "kanjiNote": "似(닮을 사)",
+        "pos": "1단동사(2류)",
+        "meaning": "닮다, 비슷하다"
+      },
+      {
+        "surface": "呼ばれて",
+        "baseForm": "呼ぶ",
+        "reading": "よぶ",
+        "kanjiNote": "呼(부를 호)",
+        "pos": "5단동사(1류)",
+        "meaning": "부르다"
+      },
+      {
+        "surface": "消えて",
+        "baseForm": "消える",
+        "reading": "きえる",
+        "kanjiNote": "消(사라질 소)",
+        "pos": "1단동사(2류)",
+        "meaning": "(불·빛 등이) 꺼지다, 사라지다"
+      },
+      {
+        "surface": "地面",
+        "baseForm": "地面",
+        "reading": "じめん",
+        "kanjiNote": "地(땅 지)·面(얼굴 면)",
+        "pos": "명사",
+        "meaning": "지면, 땅바닥"
+      },
+      {
+        "surface": "濡れて",
+        "baseForm": "濡れる",
+        "reading": "ぬれる",
+        "kanjiNote": "濡(젖을 유)",
+        "pos": "1단동사(2류)",
+        "meaning": "젖다"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-010",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜だけに",
+    "meaning": "~인 만큼 더욱 (당연한 결과·한층 더한 감정)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사（+な·である） + だけに",
+    "nuance": "'원래 그러한 조건이니까 그만큼 한층 더 ~하다'라는 뜻으로, 기대가 컸던 만큼 실망이 더 크거나, 경험이 풍부한 만큼 역시 잘한다는 양쪽 상황 모두에 쓸 수 있어요!",
+    "similarGrammars": [
+      {
+        "expression": "〜ばかりに",
+        "difference": "〜ばかりに는 언제나 후회스러운 나쁜 결과만 오지만, 〜だけに는 긍정적('역시 ~인 만큼 훌륭하다')·부정적('기대했던 만큼 아쉽다') 결과 모두에 자연스럽게 쓰여요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-010-c1",
+        "sentenceWithBlank": "[期待|きたい]していた___、[中止|ちゅうし]になってショックが[大|おお]きいよ。",
+        "fullSentence": "[期待|きたい]していただけに、[中止|ちゅうし]になってショックが[大|おお]きいよ。",
+        "ttsText": "期待していただけに、中止になってショックが大きいよ。",
+        "translation": "기대하고 있었던 만큼 취소되어서 충격이 더 크네.",
+        "acceptedAnswers": ["だけに"],
+        "connectionHint": "동사 보통형 + ___ (~인 만큼 더욱)",
+        "firstCharHint": "だ〇〇"
+      },
+      {
+        "id": "n3-reason-010-c2",
+        "sentenceWithBlank": "[彼|かれ]は[長年|ながねん][料理人|りょうりにん]をしている___、[包丁|ほうちょう]さばきがさすがだね。",
+        "fullSentence": "[彼|かれ]は[長年|ながねん][料理人|りょうりにん]をしているだけに、[包丁|ほうちょう]さばきがさすがだね。",
+        "ttsText": "彼は長年料理人をしているだけに、包丁さばきがさすがだね。",
+        "translation": "그는 오랜 세월 요리사로 일하고 있는 만큼 칼 다루는 솜씨가 과연 대단하네.",
+        "acceptedAnswers": ["だけに"],
+        "connectionHint": "동사 보통형 + ___",
+        "firstCharHint": "だ〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-010-m1",
+        "sentenceWithBlank": "[値段|ねだん]が[高|たか]い___、やっぱりこのコートは[生地|きじ]がしっかりしているわね。",
+        "translation": "가격이 비싼 만큼 역시 이 코트는 원단이 탄탄하네.",
+        "choices": ["だけに", "ばかりに", "あまり", "につき"],
+        "correctIndex": 0,
+        "explanation": "'가격이 비싼 만큼 그에 걸맞게 역시 품질이 좋다'는 납득과 강조를 나타내므로 'だけに'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "期待",
+        "baseForm": "期待",
+        "reading": "きたい",
+        "kanjiNote": "期(기약할 기)·待(기다릴 대)",
+        "pos": "명사",
+        "meaning": "기대"
+      },
+      {
+        "surface": "長年",
+        "baseForm": "長年",
+        "reading": "ながねん",
+        "kanjiNote": "長(길 장)·年(해 년)",
+        "pos": "명사",
+        "meaning": "오랜 세월, 다년간"
+      },
+      {
+        "surface": "料理人",
+        "baseForm": "料理人",
+        "reading": "りょうりにん",
+        "kanjiNote": "料(헤아릴 료)·理(다스릴 리)·人(사람 인)",
+        "pos": "명사",
+        "meaning": "요리사"
+      },
+      {
+        "surface": "包丁",
+        "baseForm": "包丁",
+        "reading": "ほうちょう",
+        "kanjiNote": "包(쌀 포)·丁(고무래 정)",
+        "pos": "명사",
+        "meaning": "식칼, 부엌칼"
+      },
+      {
+        "surface": "値段",
+        "baseForm": "値段",
+        "reading": "ねだん",
+        "kanjiNote": "値(값 치)·段(층계 단)",
+        "pos": "명사",
+        "meaning": "가격, 값"
+      },
+      {
+        "surface": "生地",
+        "baseForm": "生地",
+        "reading": "きじ",
+        "kanjiNote": "生(날 생)·地(땅 지)",
+        "pos": "명사",
+        "meaning": "(옷의) 천, 원단, 반죽"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-011",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜からには",
+    "meaning": "~한 이상에는, ~인 바에는",
+    "connection": "동사·い형용사 보통형 / な형용사+だ / 명사+である + からには",
+    "nuance": "일단 어떤 결정을 내렸거나 특정 입장이 된 이상 '당연히 끝까지 해내겠다, 꼭 ~해야 한다'는 강한 결의·의무·각오가 뒤절(〜つもりだ, 〜なければならない, 〜たい 등)에 이어져요!",
+    "similarGrammars": [
+      {
+        "expression": "〜以上（は）",
+        "difference": "의미와 뒤절 호응(결의·의무)은 거의 같지만, 〜からには가 회화에서 본인의 뜨거운 투지나 결심을 말할 때 조금 더 자주 쓰이고, 〜以上（は）는 규칙·책임 등 딱딱한 상황에도 잘 어울려요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-011-c1",
+        "sentenceWithBlank": "[大会|たいかい]に[出|で]る___、ぜったい[優勝|ゆうしょう]を[目指|めざ]すぞ！",
+        "fullSentence": "[大会|たいかい]に[出|で]るからには、ぜったい[優勝|ゆうしょう]を[目指|めざ]すぞ！",
+        "ttsText": "大会に出るからには、ぜったい優勝を目指すぞ！",
+        "translation": "대회에 나가는 이상에는 기필코 우승을 노릴 거야!",
+        "acceptedAnswers": ["からには"],
+        "connectionHint": "동사 기본형 + ___ (강한 결의·각오)",
+        "firstCharHint": "か〇〇〇"
+      },
+      {
+        "id": "n3-reason-011-c2",
+        "sentenceWithBlank": "[約束|やくそく]した___、[最後|さいご]まで[責任|せきにん]をもってやり[遂|と]げなきゃね。",
+        "fullSentence": "[約束|やくそく]したからには、[最後|さいご]まで[責任|せきにん]をもってやり[遂|と]げなきゃね。",
+        "ttsText": "約束したからには、最後まで責任をもってやり遂げなきゃね。",
+        "translation": "약속한 이상 끝까지 책임을 지고 해내야지.",
+        "acceptedAnswers": ["からには"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "か〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-011-m1",
+        "sentenceWithBlank": "[高|たか]いお[金|かね]を[払|はら]って[習|なら]う___、しっかり[身|み]につけたいよね。",
+        "translation": "비싼 돈을 내고 배우는 이상에는 확실히 내 것으로 만들고 싶잖아.",
+        "choices": ["せいで", "からには", "ものだから", "につき"],
+        "correctIndex": 1,
+        "explanation": "뒤절에 '제대로 익히고 싶다(身につけたい)'는 강한 의지와 다짐이 오므로 '~하는 이상에는'을 뜻하는 'からには'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "大会",
+        "baseForm": "大会",
+        "reading": "たいかい",
+        "kanjiNote": "大(클 대)·会(모일 회)",
+        "pos": "명사",
+        "meaning": "대회"
+      },
+      {
+        "surface": "優勝",
+        "baseForm": "優勝",
+        "reading": "ゆうしょう",
+        "kanjiNote": "優(뛰어날 우)·勝(이길 승)",
+        "pos": "명사",
+        "meaning": "우승"
+      },
+      {
+        "surface": "目指す",
+        "baseForm": "目指す",
+        "reading": "めざす",
+        "kanjiNote": "目(눈 목)·指(가리킬 지)",
+        "pos": "5단동사(1류)",
+        "meaning": "목표로 하다, 지향하다"
+      },
+      {
+        "surface": "責任",
+        "baseForm": "責任",
+        "reading": "せきにん",
+        "kanjiNote": "責(꾸짖을 책)·任(맡길 임)",
+        "pos": "명사",
+        "meaning": "책임"
+      },
+      {
+        "surface": "やり遂げなきゃ",
+        "baseForm": "やり遂げる",
+        "reading": "やりとげる",
+        "kanjiNote": "遂(이룰 수)",
+        "pos": "1단동사(2류)",
+        "meaning": "끝까지 해내다, 완수하다"
+      },
+      {
+        "surface": "払って",
+        "baseForm": "払う",
+        "reading": "はらう",
+        "kanjiNote": "払(떨 불·지불할 불)",
+        "pos": "5단동사(1류)",
+        "meaning": "(돈을) 내다, 지불하다"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-012",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜以上（は）",
+    "meaning": "~한 이상은, ~인 이상 (당연한 의무·각오)",
+    "connection": "동사·い형용사 보통형 / な형용사+な·である / 명사+である + 以上（は）",
+    "nuance": "전제 사실이 이미 정해진 이상 당연히 뒤따르는 사회적 의무, 금지, 각오를 말할 때 써요. 단순한 과거 사실 보고('비 온 이상 소풍 취소됐다' X)에는 쓸 수 없으니 뒤절의 의무·의지 표현을 꼭 확인하세요!",
+    "similarGrammars": [
+      {
+        "expression": "〜からには",
+        "difference": "거의 바꿔 쓸 수 있으나, 〜以上（は）가 규율·입장·의무를 말할 때 조금 더 단호하고 격식 있는 어감을 줘요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-012-c1",
+        "sentenceWithBlank": "[学生|がくせい]である___、[学校|がっこう]のルールはきちんと[守|まも]らなければなりません。",
+        "fullSentence": "[学生|がくせい]である[以上|いじょう]は、[学校|がっこう]のルールはきちんと[守|まも]らなければなりません。",
+        "ttsText": "学生である以上は、学校のルールはきちんと守らなければなりません。",
+        "translation": "학생인 이상은 학교 규칙을 제대로 지켜야 합니다.",
+        "acceptedAnswers": ["いじょうは", "以上は", "いじょう", "以上"],
+        "connectionHint": "명사 + である + ___ (당연한 의무)",
+        "firstCharHint": "い〇〇〇〇"
+      },
+      {
+        "id": "n3-reason-012-c2",
+        "sentenceWithBlank": "[引|ひ]き[受|う]けた___、[途中|とちゅう]で[投|な]げ[出|だ]すわけにはいかないよ。",
+        "fullSentence": "[引|ひ]き[受|う]けた[以上|いじょう]、[途中|とちゅう]で[投|な]げ[出|だ]すわけにはいかないよ。",
+        "ttsText": "引き受けた以上、途中で投げ出すわけにはいかないよ。",
+        "translation": "일을 맡은 이상 도중에 내팽개칠 수는 없어.",
+        "acceptedAnswers": ["いじょう", "以上", "いじょうは", "以上は"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "い〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-012-m1",
+        "sentenceWithBlank": "[日本|にほん]に[住|す]んでいる___、[日本|にほん]の[法律|ほうりつ]に[従|したが]うのは[当然|とうぜん]だよね。",
+        "translation": "일본에 살고 있는 이상은 일본 법률을 따르는 것이 당연하지.",
+        "choices": ["あまり", "ばかりに", "以上は", "ものだから"],
+        "correctIndex": 2,
+        "explanation": "'일본에 거주한다'는 전제 조건으로부터 당연히 뒤따르는 의무(법률 준수)를 말하고 있으므로 '以上は'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "きちんと",
+        "baseForm": "きちんと",
+        "reading": "きちんと",
+        "pos": "부사",
+        "meaning": "제대로, 단정히, 빈틈없이"
+      },
+      {
+        "surface": "守らなければ",
+        "baseForm": "守る",
+        "reading": "まもる",
+        "kanjiNote": "守(지킬 수)",
+        "pos": "5단동사(1류)",
+        "meaning": "지키다, 준수하다"
+      },
+      {
+        "surface": "引き受けた",
+        "baseForm": "引き受ける",
+        "reading": "ひきうける",
+        "kanjiNote": "引(끌 인)·受(받을 수)",
+        "pos": "1단동사(2류)",
+        "meaning": "떠맡다, 인수하다"
+      },
+      {
+        "surface": "投げ出す",
+        "baseForm": "投げ出す",
+        "reading": "なげだす",
+        "kanjiNote": "投(던질 투)·出(날 출)",
+        "pos": "5단동사(1류)",
+        "meaning": "(중도에) 포기하다, 내던지다"
+      },
+      {
+        "surface": "法律",
+        "baseForm": "法律",
+        "reading": "ほうりつ",
+        "kanjiNote": "法(법 법)·律(법 률)",
+        "pos": "명사",
+        "meaning": "법률"
+      },
+      {
+        "surface": "従う",
+        "baseForm": "従う",
+        "reading": "したがう",
+        "kanjiNote": "従(따를 종)",
+        "pos": "5단동사(1류)",
+        "meaning": "따르다, 복종하다"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-013",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜上で",
+    "meaning": "~한 후에, ~한 바탕 위에서 (전제 단계)",
+    "connection": "동사 た형 / 동작성 명사+の + 上で",
+    "nuance": "단순히 시간상 '~하고 나서'가 아니라, 중요한 판단·결정을 내리기 위해 '먼저 앞의 절차를 충분히 거치고 그것을 바탕으로 다음 행동을 한다'는 신중한 뉘앙스를 담고 있어요.",
+    "similarGrammars": [
+      {
+        "expression": "〜てから",
+        "difference": "〜てから는 손을 씻고 밥을 먹는 것처럼 일상적인 단순 순서에도 쓰지만, 〜上で는 '가족과 상의한 후에 결정하다'처럼 앞 행동이 뒤 행동의 중요한 토대가 될 때 써요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-013-c1",
+        "sentenceWithBlank": "[家族|かぞく]とよく[相談|そうだん]した___、お[返事|へんじ]させていただきますね。",
+        "fullSentence": "[家族|かぞく]とよく[相談|そうだん]した[上|うえ]で、お[返事|へんじ]させていただきますね。",
+        "ttsText": "家族とよく相談した上で、お返事させていただきますね。",
+        "translation": "가족과 충분히 상의한 후에 답변드리도록 할게요.",
+        "acceptedAnswers": ["うえで", "上で"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "う〇〇"
+      },
+      {
+        "id": "n3-reason-013-c2",
+        "sentenceWithBlank": "[内容|ないよう]をご[確認|かくにん]の___、こちらにサインをお[願|ねが]いします。",
+        "fullSentence": "[内容|ないよう]をご[確認|かくにん]の[上|うえ]で、こちらにサインをお[願|ねが]いします。",
+        "ttsText": "内容をご確認の上で、こちらにサインをお願いします。",
+        "translation": "내용을 확인하신 후에 이쪽에 서명을 부탁드립니다.",
+        "acceptedAnswers": ["うえで", "上で", "うえ", "上"],
+        "connectionHint": "동작성 명사 + の + ___",
+        "firstCharHint": "う〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-013-m1",
+        "sentenceWithBlank": "リスクも[十分|じゅうぶん][理解|りかい]した___、この[仕事|しごと]に[挑戦|ちょうせん]したいんです。",
+        "translation": "위험 부담도 충분히 이해한 바탕 위에서 이 일에 도전하고 싶어요.",
+        "choices": ["せいで", "あまり", "につき", "上で"],
+        "correctIndex": 3,
+        "explanation": "위험을 충분히 이해한 상태를 전제(토대)로 삼아 도전하겠다는 의지를 밝히고 있으므로 '동사 た형 + 上で'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "家族",
+        "baseForm": "家族",
+        "reading": "かぞく",
+        "kanjiNote": "家(집 가)·族(겨레 족)",
+        "pos": "명사",
+        "meaning": "가족"
+      },
+      {
+        "surface": "内容",
+        "baseForm": "内容",
+        "reading": "ないよう",
+        "kanjiNote": "内(안 내)·容(얼굴 용·담을 용)",
+        "pos": "명사",
+        "meaning": "내용"
+      },
+      {
+        "surface": "十分",
+        "baseForm": "十分",
+        "reading": "じゅうぶん",
+        "kanjiNote": "十(열 십)·分(나눌 분)",
+        "pos": "부사",
+        "meaning": "충분히"
+      },
+      {
+        "surface": "仕事",
+        "baseForm": "仕事",
+        "reading": "しごと",
+        "kanjiNote": "仕(섬길 사)·事(일 사)",
+        "pos": "명사",
+        "meaning": "일, 직업, 업무"
+      },
+      {
+        "surface": "挑戦",
+        "baseForm": "挑戦",
+        "reading": "ちょうせん",
+        "kanjiNote": "挑(돋울 도)·戦(싸울 전)",
+        "pos": "명사",
+        "meaning": "도전"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-014",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜んだもん",
+    "meaning": "~란 말이야, ~이기 때문인걸 (친근한 구어 이유·어리광)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사+な + んだもん（〜んだもの의 구어체）",
+    "nuance": "친한 친구나 가족에게 약간 투정을 부리거나 귀엽게 자기 입장을 항변하며 이유를 댈 때 쓰는 생생한 구어 표현이에요! 면접이나 직장 상사에게는 절대 쓰면 안 돼요.",
+    "similarGrammars": [
+      {
+        "expression": "〜ものだから",
+        "difference": "〜ものだから는 정중하게 사정을 해명할 때도 쓸 수 있지만, 문장 끝에 오는 〜んだもん은 아주 친밀한 사이에서 어리광이나 투정 섞인 이유를 말할 때만 써요."
+      },
+      {
+        "expression": "〜んだから",
+        "difference": "〜んだから는 상대에게 당연한 사실을 상기시키며 충고·주장할 때 자주 쓰이고, 〜んだもん은 자기 행동을 방어·변명하는 느낌이 강해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-014-c1",
+        "sentenceWithBlank": "だって、[本当|ほんとう]に[怖|こわ]かった___！",
+        "fullSentence": "だって、[本当|ほんとう]に[怖|こわ]かったんだもん！",
+        "ttsText": "だって、本当に怖かったんだもん！",
+        "translation": "그치만 정말로 무서웠단 말이야!",
+        "acceptedAnswers": ["んだもん", "んだもの", "のだもの"],
+        "connectionHint": "い형용사 보통형 + ___ (구어 이유)",
+        "firstCharHint": "ん〇〇〇"
+      },
+      {
+        "id": "n3-reason-014-c2",
+        "sentenceWithBlank": "もう[歩|ある]けないよ。[朝|あさ]からずっと[立|た]ちっぱなしだった___。",
+        "fullSentence": "もう[歩|ある]けないよ。[朝|あさ]からずっと[立|た]ちっぱなしだったんだもん。",
+        "ttsText": "もう歩けないよ。朝からずっと立ちっぱなしだったんだもん。",
+        "translation": "더는 못 걷겠어. 아침부터 계속 서 있기만 했는걸.",
+        "acceptedAnswers": ["んだもん", "んだもの", "のだもの"],
+        "connectionHint": "보통형(だった) + ___ (구어 이유)",
+        "firstCharHint": "ん〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-014-m1",
+        "sentenceWithBlank": "「またケーキ[買|か]ったの？」「しょうがないじゃん、[限定品|げんていひん]だった___！」",
+        "translation": "\"또 케이크 샀어?\" \"어쩔 수 없잖아, 한정판이었단 말이야!\"",
+        "choices": ["につき", "んだもん", "によって", "以上は"],
+        "correctIndex": 1,
+        "explanation": "친한 사이의 대화에서 'しょうがないじゃん(어쩔 수 없잖아)'과 호응하여 애교 섞인 변명을 하는 구어 종결 표현은 'んだもん'입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "だって",
+        "baseForm": "だって",
+        "reading": "だって",
+        "pos": "접속사",
+        "meaning": "그치만, 왜냐하면 (구어)"
+      },
+      {
+        "surface": "怖かった",
+        "baseForm": "怖い",
+        "reading": "こわい",
+        "kanjiNote": "怖(두려워할 포)",
+        "pos": "い형용사",
+        "meaning": "무섭다, 두렵다"
+      },
+      {
+        "surface": "歩けない",
+        "baseForm": "歩く",
+        "reading": "あるく",
+        "kanjiNote": "歩(걸을 보)",
+        "pos": "5단동사(1류)",
+        "meaning": "걷다"
+      },
+      {
+        "surface": "立ちっぱなし",
+        "baseForm": "立ちっぱなし",
+        "reading": "たちっぱなし",
+        "kanjiNote": "立(설 립)",
+        "pos": "명사",
+        "meaning": "계속 서 있는 채로 있음"
+      },
+      {
+        "surface": "限定品",
+        "baseForm": "限定品",
+        "reading": "げんていひん",
+        "kanjiNote": "限(한할 한)·定(정할 정)·品(물건 품)",
+        "pos": "명사",
+        "meaning": "한정판 상품"
+      }
+    ]
+  },
+  {
+    "id": "n3-reason-015",
+    "level": "N3",
+    "categoryId": "reason",
+    "expression": "〜なぜなら",
+    "meaning": "왜냐하면 (문말의 〜からだ와 호응)",
+    "connection": "문장 맨 앞 접속사 なぜなら（ば）、〜からだ / 〜からです",
+    "nuance": "결론을 먼저 말한 다음, 그 이유를 논리적이고 명확하게 덧붙일 때 써요. 문장 끝을 '〜からだ / 〜からです / 〜からなんだ'처럼 이유 표현으로 맺어 주는 호응 관계가 JLPT 독해·문법 빈출 포인트예요!",
+    "similarGrammars": [
+      {
+        "expression": "というのは",
+        "difference": "というのは도 앞 문장의 이유를 보충 설명할 때 쓰며 '〜からだ'와 호응하는데, なぜなら가 논설문이나 발표에서 더 정석적인 논리 접속사로 쓰여요."
+      },
+      {
+        "expression": "だって",
+        "difference": "だって는 일상 구어에서 가볍게 이유나 반박을 꺼낼 때 쓰고, なぜなら는 글이나 발표, 또렷한 설명에서 써요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-reason-015-c1",
+        "sentenceWithBlank": "[僕|ぼく]は[春|はる]が[一番|いちばん][好|す]きだ。___、[桜|さくら]がきれいだからだ。",
+        "fullSentence": "[僕|ぼく]は[春|はる]が[一番|いちばん][好|す]きだ。なぜなら、[桜|さくら]がきれいだからだ。",
+        "ttsText": "僕は春が一番好きだ。なぜなら、桜がきれいだからだ。",
+        "translation": "나는 봄을 가장 좋아한다. 왜냐하면 벚꽃이 아름답기 때문이다.",
+        "acceptedAnswers": ["なぜなら", "なぜならば", "何故なら"],
+        "connectionHint": "문두 접속사 ___ (뒤에 〜からだ 호응)",
+        "firstCharHint": "な〇〇〇"
+      },
+      {
+        "id": "n3-reason-015-c2",
+        "sentenceWithBlank": "[今日|きょう]は[早|はや]めに[寝|ね]るね。___、[明日|あした]は[朝|あさ][五時|ごじ]に[起|お]きなきゃいけないからなんだ。",
+        "fullSentence": "[今日|きょう]は[早|はや]めに[寝|ね]るね。なぜなら、[明日|あした]は[朝|あさ][五時|ごじ]に[起|お]きなきゃいけないからなんだ。",
+        "ttsText": "今日は早めに寝るね。なぜなら、明日は朝五時に起きなきゃいけないからなんだ。",
+        "translation": "오늘은 좀 일찍 잘게. 왜냐하면 내일은 아침 5시에 일어나야 하거든.",
+        "acceptedAnswers": ["なぜなら", "なぜならば", "何故なら"],
+        "connectionHint": "문두 접속사 ___ (뒤에 〜からなんだ 호응)",
+        "firstCharHint": "な〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-reason-015-m1",
+        "sentenceWithBlank": "この[店|みせ]は[平日|へいじつ]でも[並|なら]ぶ。___、[安|やす]くてボリュームが[満点|まんてん]だからです。",
+        "translation": "이 가게는 평일에도 줄을 선다. 왜냐하면 저렴하고 양이 푸짐하기 때문입니다.",
+        "choices": ["おかげで", "ばかりに", "なぜなら", "につき"],
+        "correctIndex": 2,
+        "explanation": "문장 맨 앞에 위치하여 문장 끝의 '〜だからです(~이기 때문입니다)'와 호응하는 이유 접속사는 'なぜなら'입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "桜",
+        "baseForm": "桜",
+        "reading": "さくら",
+        "kanjiNote": "桜(벚나무 앵)",
+        "pos": "명사",
+        "meaning": "벚꽃, 벚나무"
+      },
+      {
+        "surface": "早めに",
+        "baseForm": "早め",
+        "reading": "はやめ",
+        "kanjiNote": "早(이를 조)",
+        "pos": "명사",
+        "meaning": "조금 이름, 조금 일찍"
+      },
+      {
+        "surface": "平日",
+        "baseForm": "平日",
+        "reading": "へいじつ",
+        "kanjiNote": "平(평평할 평)·日(날 일)",
+        "pos": "명사",
+        "meaning": "평일"
+      },
+      {
+        "surface": "並ぶ",
+        "baseForm": "並ぶ",
+        "reading": "ならぶ",
+        "kanjiNote": "並(나란히 병)",
+        "pos": "5단동사(1류)",
+        "meaning": "줄을 서다, 나란히 서다"
+      },
+      {
+        "surface": "安くて",
+        "baseForm": "安い",
+        "reading": "やすい",
+        "kanjiNote": "安(편안할 안·쌀 안)",
+        "pos": "い형용사",
+        "meaning": "싸다, 저렴하다"
+      },
+      {
+        "surface": "満点",
+        "baseForm": "満点",
+        "reading": "まんてん",
+        "kanjiNote": "満(찰 만)·点(점 점)",
+        "pos": "명사",
+        "meaning": "만점, 더할 나위 없음"
+      }
+    ]
+  }
+]

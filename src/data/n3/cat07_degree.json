@@ -1,0 +1,1491 @@
+[
+  {
+    "id": "n3-degree-001",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜ほど",
+    "meaning": "~할 정도로, ~만큼",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사 + ほど",
+    "nuance": "어떤 상태나 동작의 정도가 매우 심함을 극단적이거나 구체적인 예시를 들어 강조할 때 자주 쓴다. 비유적인 과장 표현과 특히 잘 어울린다.",
+    "similarGrammars": [
+      {
+        "expression": "〜くらい・〜ぐらい",
+        "difference": "두 표현 모두 정도를 나타내어 바꿔 쓸 수 있는 경우가 많지만, '〜ほど'가 조금 더 격식 있고 정도의 수준이 높은 느낌을 준다."
+      },
+      {
+        "expression": "〜あまり",
+        "difference": "'〜あまり'는 감정이나 상태가 지나쳐서 뜻밖의(주로 부정적) 결과가 생겼다는 인과관계에 초점을 맞춘다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-001-c1",
+        "sentenceWithBlank": "[今日|きょう]は[足|あし]が[動|うご]かなくなる___[歩|ある]き[回|まわ]ったよ。",
+        "fullSentence": "[今日|きょう]は[足|あし]が[動|うご]かなくなるほど[歩|ある]き[回|まわ]ったよ。",
+        "ttsText": "今日は足が動かなくなるほど歩き回ったよ。",
+        "translation": "오늘은 다리가 안 움직일 정도로 돌아다녔어.",
+        "acceptedAnswers": ["ほど", "程"],
+        "connectionHint": "동사 보통형 + ___",
+        "firstCharHint": "ほ〇"
+      },
+      {
+        "id": "n3-degree-001-c2",
+        "sentenceWithBlank": "[涙|なみだ]が[出|で]る___[笑|わら]ったのは[久|ひさ]しぶりだな。",
+        "fullSentence": "[涙|なみだ]が[出|で]るほど[笑|わら]ったのは[久|ひさ]しぶりだな。",
+        "ttsText": "涙が出るほど笑ったのは久しぶりだな。",
+        "translation": "눈물이 날 정도로 웃은 건 오랜만이네.",
+        "acceptedAnswers": ["ほど", "程"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "ほ〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-001-m1",
+        "sentenceWithBlank": "[声|こえ]が[枯|か]れる___[応援|おうえん]したのに、[負|ま]けちゃって[悔|くや]しいね。",
+        "translation": "목이 쉴 정도로 응원했는데 져버려서 분하네.",
+        "choices": ["ほど", "ばかりか", "にすぎない", "だらけ"],
+        "correctIndex": 0,
+        "explanation": "'목이 쉴 정도로'처럼 동작의 높은 정도를 강조할 때는 '〜ほど'를 쓴다. 'ばかりか(~뿐만 아니라)', 'にすぎない(~에 불과하다)', 'だらけ(명사+투성이)'는 문맥과 접속이 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "足",
+        "baseForm": "足",
+        "reading": "あし",
+        "kanjiNote": "足(발 족)",
+        "pos": "명사",
+        "meaning": "발, 다리"
+      },
+      {
+        "surface": "歩き回った",
+        "baseForm": "歩き回る",
+        "reading": "あるきまわる",
+        "kanjiNote": "歩(걸을 보)·回(돌 회)",
+        "pos": "5단동사(1류)",
+        "meaning": "돌아다니다"
+      },
+      {
+        "surface": "涙",
+        "baseForm": "涙",
+        "reading": "なみだ",
+        "kanjiNote": "涙(눈물 루)",
+        "pos": "명사",
+        "meaning": "눈물"
+      },
+      {
+        "surface": "久しぶり",
+        "baseForm": "久しぶり",
+        "reading": "ひさしぶり",
+        "kanjiNote": "久(오랠 구)",
+        "pos": "명사",
+        "meaning": "오랜만"
+      },
+      {
+        "surface": "枯れる",
+        "baseForm": "枯れる",
+        "reading": "かれる",
+        "kanjiNote": "枯(마를 고)",
+        "pos": "1단동사(2류)",
+        "meaning": "(목소리가) 쉬다, 시들다"
+      },
+      {
+        "surface": "悔しい",
+        "baseForm": "悔しい",
+        "reading": "くやしい",
+        "kanjiNote": "悔(뉘우칠 회)",
+        "pos": "い형용사",
+        "meaning": "분하다, 억울하다"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-002",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜ば〜ほど",
+    "meaning": "~하면 ~할수록",
+    "connection": "동사 ば형+기본형 / い형용사 ければ+기본형 / な형용사 なら+な형용사+な + ほど",
+    "nuance": "앞의 조건이 진행됨에 따라 뒤의 상태나 정도도 비례해서 점점 더 심해지거나 커짐을 나타낸다. 앞뒤에는 반드시 같은 동사나 형용사를 반복해서 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜につれて",
+        "difference": "'〜につれて'는 한쪽의 변화에 따라 다른 쪽도 자연스럽게 변할 때 쓰며, 같은 단어를 반복하지 않고 의지 표현이 뒤에 올 수 없다."
+      },
+      {
+        "expression": "〜ほど",
+        "difference": "앞의 '〜ば'를 생략하고 단독으로 '〜ほど(~할수록)'만 써도 비례 변화의 뜻을 나타낼 수 있으나, '〜ば〜ほど'가 비례감을 훨씬 뚜렷하게 강조한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-002-c1",
+        "sentenceWithBlank": "[日本語|にほんご]って、[勉強|べんきょう]すればする___[面白|おもしろ]くなるよね。",
+        "fullSentence": "[日本語|にほんご]って、[勉強|べんきょう]すればするほど[面白|おもしろ]くなるよね。",
+        "ttsText": "日本語って、勉強すればするほど面白くなるよね。",
+        "translation": "일본어는 공부하면 할수록 재미있어지지.",
+        "acceptedAnswers": ["ほど", "程"],
+        "connectionHint": "동사 ば형 + 같은 동사 기본형 + ___",
+        "firstCharHint": "ほ〇"
+      },
+      {
+        "id": "n3-degree-002-c2",
+        "sentenceWithBlank": "[駅|えき]からは[近|ちか]ければ[近|ちか]い___ありがたいかな。",
+        "fullSentence": "[駅|えき]からは[近|ちか]ければ[近|ちか]いほどありがたいかな。",
+        "ttsText": "駅からは近ければ近いほどありがたいかな。",
+        "translation": "역에서는 가까우면 가까울수록 고맙지.",
+        "acceptedAnswers": ["ほど", "程"],
+        "connectionHint": "い형용사 ければ형 + 같은 형용사 기본형 + ___",
+        "firstCharHint": "ほ〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-002-m1",
+        "sentenceWithBlank": "この[曲|きょく]は[聴|き]けば___、[歌詞|かし]の[深|ふか]さが[分|わ]かってきますよ。",
+        "translation": "이 곡은 들으면 들을수록 가사의 깊이를 알게 돼요.",
+        "choices": ["聴くほど", "聴くばかり", "聴くくらい", "聴くだけ"],
+        "correctIndex": 0,
+        "explanation": "'〜ば' 뒤에 같은 동사의 기본형 + 'ほど'를 이어 써서 '들으면 들을수록(聴けば聴くほど)'이라는 비례 표현을 완성한다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "勉強",
+        "baseForm": "勉強",
+        "reading": "べんきょう",
+        "kanjiNote": "勉(힘쓸 면)·強(강할 강)",
+        "pos": "명사",
+        "meaning": "공부"
+      },
+      {
+        "surface": "面白く",
+        "baseForm": "面白い",
+        "reading": "おもしろい",
+        "kanjiNote": "面(낯 면)·白(흰 백)",
+        "pos": "い형용사",
+        "meaning": "재미있다, 흥미롭다"
+      },
+      {
+        "surface": "駅",
+        "baseForm": "駅",
+        "reading": "えき",
+        "kanjiNote": "駅(역 역)",
+        "pos": "명사",
+        "meaning": "역"
+      },
+      {
+        "surface": "近い",
+        "baseForm": "近い",
+        "reading": "ちかい",
+        "kanjiNote": "近(가까울 근)",
+        "pos": "い형용사",
+        "meaning": "가깝다"
+      },
+      {
+        "surface": "曲",
+        "baseForm": "曲",
+        "reading": "きょく",
+        "kanjiNote": "曲(굽을 곡)",
+        "pos": "명사",
+        "meaning": "곡, 노래"
+      },
+      {
+        "surface": "歌詞",
+        "baseForm": "歌詞",
+        "reading": "かし",
+        "kanjiNote": "歌(노래 가)·詞(말 사)",
+        "pos": "명사",
+        "meaning": "가사"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-003",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜くらい・〜ぐらい",
+    "meaning": "~할 정도로, ~쯤 (가벼움·비유 강조)",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사 + くらい（ぐらい）",
+    "nuance": "동작·상태의 정도가 심함을 비유적으로 강조할 때도 쓰고, 반대로 '적어도 이것쯤은(최소한의 가벼운 일)'이라며 가볍게 여기거나 나무랄 때도 자주 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ほど",
+        "difference": "비유적 정도 강조에서는 거의 같지만, '인사쯤은 해라(挨拶くらいしろ)'처럼 하찮거나 최소한의 정도를 낮잡아 말할 때는 '〜くらい'만 쓸 수 있다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-003-c1",
+        "sentenceWithBlank": "[遅|おそ]くなるなら、[連絡|れんらく]___してくれてもいいじゃない！",
+        "fullSentence": "[遅|おそ]くなるなら、[連絡|れんらく]くらいしてくれてもいいじゃない！",
+        "ttsText": "遅くなるなら、連絡くらいしてくれてもいいじゃない！",
+        "translation": "늦어지면 연락쯤은 해 줘도 되잖아!",
+        "acceptedAnswers": ["くらい", "ぐらい", "位"],
+        "connectionHint": "명사 + ___ (최소한의 가벼운 정도)",
+        "firstCharHint": "く〇〇"
+      },
+      {
+        "id": "n3-degree-003-c2",
+        "sentenceWithBlank": "[息|いき]が[白|しろ]くなる___[今朝|けさ]は[冷|ひ]え[込|こ]んでいるね。",
+        "fullSentence": "[息|いき]が[白|しろ]くなるくらい[今朝|けさ]は[冷|ひ]え[込|こ]んでいるね。",
+        "ttsText": "息が白くなるくらい今朝は冷え込んでいるね。",
+        "translation": "입김이 하얘질 정도로 오늘 아침은 기온이 뚝 떨어졌네.",
+        "acceptedAnswers": ["くらい", "ぐらい", "位"],
+        "connectionHint": "동사 보통형 + ___ (~할 정도로)",
+        "firstCharHint": "く〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-003-m1",
+        "sentenceWithBlank": "[子供|こども]でも[解|と]ける___[簡単|かんたん]なクイズだから、[安心|あんしん]してね。",
+        "translation": "어린아이도 풀 수 있을 정도로 간단한 퀴즈니까 안심해.",
+        "choices": ["くらい", "ばかりか", "に限って", "だらけ"],
+        "correctIndex": 0,
+        "explanation": "'아이도 풀 수 있을 정도로'라는 정도의 기준·비유를 나타내는 'くらい(ぐらい)'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "連絡",
+        "baseForm": "連絡",
+        "reading": "れんらく",
+        "kanjiNote": "連(이을 련)·絡(이을 락)",
+        "pos": "명사",
+        "meaning": "연락"
+      },
+      {
+        "surface": "息",
+        "baseForm": "息",
+        "reading": "いき",
+        "kanjiNote": "息(숨 식)",
+        "pos": "명사",
+        "meaning": "숨, 입김"
+      },
+      {
+        "surface": "今朝",
+        "baseForm": "今朝",
+        "reading": "けさ",
+        "kanjiNote": "今(이제 금)·朝(아침 조)",
+        "pos": "명사",
+        "meaning": "오늘 아침"
+      },
+      {
+        "surface": "冷え込んで",
+        "baseForm": "冷え込む",
+        "reading": "ひえこむ",
+        "kanjiNote": "冷(찰 냉)·込(들 입)",
+        "pos": "5단동사(1류)",
+        "meaning": "(기온이) 뚝 떨어지다, 매섭게 추워지다"
+      },
+      {
+        "surface": "解ける",
+        "baseForm": "解ける",
+        "reading": "とける",
+        "kanjiNote": "解(풀 해)",
+        "pos": "1단동사(2류)",
+        "meaning": "(문제가) 풀리다, 풀 수 있다"
+      },
+      {
+        "surface": "簡単",
+        "baseForm": "簡単",
+        "reading": "かんたん",
+        "kanjiNote": "簡(대쪽 간)·単(홑 단)",
+        "pos": "な형용사",
+        "meaning": "간단함, 쉬움"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-004",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜だけでなく",
+    "meaning": "~뿐만 아니라",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사 + だけでなく",
+    "nuance": "A에 그치지 않고 B까지 해당됨을 덧붙여 범위를 넓힐 때 가장 널리 쓰이는 표준 표현이다. 뒷절에는 보통 조사 'も(~도)'나 'まで(~까지)'가 호응한다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ばかりか",
+        "difference": "'〜ばかりか'는 예상치 못한 극단적인 사실이 더해졌다는 놀라움·강조의 뉘앙스가 훨씬 강하며, '〜だけでなく'는 일상적이고 중립적이다."
+      },
+      {
+        "expression": "〜に限らず",
+        "difference": "'〜に限らず'는 주로 명사에만 붙어 '~에 국한되지 않고 전반적으로 다'라는 범위 확장을 나타낸다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-004-c1",
+        "sentenceWithBlank": "あのカフェはコーヒー___、ケーキもめちゃくちゃ[美味|おい]しいんだよ。",
+        "fullSentence": "あのカフェはコーヒーだけでなく、ケーキもめちゃくちゃ[美味|おい]しいんだよ。",
+        "ttsText": "あのカフェはコーヒーだけでなく、ケーキもめちゃくちゃ美味しいんだよ。",
+        "translation": "저 카페는 커피뿐만 아니라 케이크도 엄청 맛있거든.",
+        "acceptedAnswers": ["だけでなく"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "だ〇〇〇〇"
+      },
+      {
+        "id": "n3-degree-004-c2",
+        "sentenceWithBlank": "[彼|かれ]は[英語|えいご]が[話|はな]せる___、[中国語|ちゅうごくご]までペラペラなんだって。",
+        "fullSentence": "[彼|かれ]は[英語|えいご]が[話|はな]せるだけでなく、[中国語|ちゅうごくご]までペラペラなんだって。",
+        "ttsText": "彼は英語が話せるだけでなく、中国語までペラペラなんだって。",
+        "translation": "그 사람은 영어를 할 수 있을 뿐만 아니라 중국어까지 유창하대.",
+        "acceptedAnswers": ["だけでなく"],
+        "connectionHint": "동사 보통형 + ___",
+        "firstCharHint": "だ〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-004-m1",
+        "sentenceWithBlank": "この[映画|えいが]は[子供|こども]___、[大人|おとな]が[観|み]ても[十分|じゅうぶん][楽|たの]しめますよ。",
+        "translation": "이 영화는 어린이뿐만 아니라 어른이 봐도 충분히 즐길 수 있어요.",
+        "choices": ["だけでなく", "にすぎず", "しかない", "に限って"],
+        "correctIndex": 0,
+        "explanation": "뒷절의 '大人も/大人が観ても(어른이 봐도)'와 자연스럽게 호응하여 대상을 확장하는 'だけでなく(~뿐만 아니라)'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "美味しい",
+        "baseForm": "美味しい",
+        "reading": "おいしい",
+        "kanjiNote": "美(아름다울 미)·味(맛 미)",
+        "pos": "い형용사",
+        "meaning": "맛있다"
+      },
+      {
+        "surface": "英語",
+        "baseForm": "英語",
+        "reading": "えいご",
+        "kanjiNote": "英(꽃부리 영)·語(말씀 어)",
+        "pos": "명사",
+        "meaning": "영어"
+      },
+      {
+        "surface": "話せる",
+        "baseForm": "話せる",
+        "reading": "はなせる",
+        "kanjiNote": "話(말할 화)",
+        "pos": "1단동사(2류)",
+        "meaning": "말할 수 있다"
+      },
+      {
+        "surface": "ペラペラ",
+        "baseForm": "ペラペラ",
+        "reading": "ぺらぺら",
+        "pos": "부사",
+        "meaning": "(외국어를) 유창하게, 술술"
+      },
+      {
+        "surface": "大人",
+        "baseForm": "大人",
+        "reading": "おとな",
+        "kanjiNote": "大(큰 대)·人(사람 인)",
+        "pos": "명사",
+        "meaning": "어른"
+      },
+      {
+        "surface": "十分",
+        "baseForm": "十分",
+        "reading": "じゅうぶん",
+        "kanjiNote": "十(열 십)·分(나눌 분)",
+        "pos": "부사",
+        "meaning": "충분히"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-005",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜ばかりか",
+    "meaning": "~뿐만 아니라 심지어",
+    "connection": "동사·い형용사 보통형 / な형용사+な（である） / 명사 + ばかりか",
+    "nuance": "당연하거나 예상 가능한 A에 그치지 않고, 한술 더 떠서 의외이거나 정도가 더 심한 B까지 일어났음을 강조할 때 쓴다. 긍정·부정 상황 모두에 쓸 수 있다.",
+    "similarGrammars": [
+      {
+        "expression": "〜だけでなく",
+        "difference": "'〜だけでなく'보다 '〜ばかりか'가 '심지어 B까지!'라는 의외성·강조 뉘앙스가 강하며 조금 더 문어적인 울림이 있다."
+      },
+      {
+        "expression": "〜どころか",
+        "difference": "'〜どころか(~은커녕)'는 앞의 기대와 정반대되는 극단적 현실을 말할 때 쓰고, '〜ばかりか'는 앞의 사실에 더해 한 단계 더 나아간 사실을 덧붙일 때 쓴다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-005-c1",
+        "sentenceWithBlank": "[彼|かれ]は[約束|やくそく]に[遅|おく]れた___、[謝|あやま]りもしなかったんだよ。",
+        "fullSentence": "[彼|かれ]は[約束|やくそく]に[遅|おく]れたばかりか、[謝|あやま]りもしなかったんだよ。",
+        "ttsText": "彼は約束に遅れたばかりか、謝りもしなかったんだよ。",
+        "translation": "걔는 약속에 늦었을 뿐만 아니라 심지어 사과조차 안 했어.",
+        "acceptedAnswers": ["ばかりか"],
+        "connectionHint": "동사 보통형 + ___",
+        "firstCharHint": "ば〇〇〇"
+      },
+      {
+        "id": "n3-degree-005-c2",
+        "sentenceWithBlank": "[薬|くすり]を[飲|の]んだのに、[熱|ねつ]が[下|さ]がらない___もっと[高|たか]くなっちゃった。",
+        "fullSentence": "[薬|くすり]を[飲|の]んだのに、[熱|ねつ]が[下|さ]がらないばかりかもっと[高|たか]くなっちゃった。",
+        "ttsText": "薬を飲んだのに、熱が下がらないばかりかもっと高くなっちゃった。",
+        "translation": "약을 먹었는데도 열이 안 내릴 뿐만 아니라 심지어 더 높아져 버렸어.",
+        "acceptedAnswers": ["ばかりか"],
+        "connectionHint": "동사 부정 보통형 + ___",
+        "firstCharHint": "ば〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-005-m1",
+        "sentenceWithBlank": "あの[選手|せんしゅ]は[国内|こくない]___、[海外|かいがい]でも[大活躍|だいかつやく]しているらしいね。",
+        "translation": "저 선수는 국내뿐만 아니라 해외에서도 맹활약하고 있다더라.",
+        "choices": ["ばかりか", "にすぎない", "ばかりだ", "くらいなら"],
+        "correctIndex": 0,
+        "explanation": "'국내에 그치지 않고 심지어 해외에서도'라는 첨가·강조 의미를 나타내는 'ばかりか'가 정답이다. 'ばかりだ'는 '점점 ~해질 뿐이다'라는 뜻이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "約束",
+        "baseForm": "約束",
+        "reading": "やくそく",
+        "kanjiNote": "約(맺을 약)·束(묶을 속)",
+        "pos": "명사",
+        "meaning": "약속"
+      },
+      {
+        "surface": "遅れた",
+        "baseForm": "遅れる",
+        "reading": "おくれる",
+        "kanjiNote": "遅(늦을 지)",
+        "pos": "1단동사(2류)",
+        "meaning": "늦다, 지각하다"
+      },
+      {
+        "surface": "謝り",
+        "baseForm": "謝る",
+        "reading": "あやまる",
+        "kanjiNote": "謝(사례할 사)",
+        "pos": "5단동사(1류)",
+        "meaning": "사과하다"
+      },
+      {
+        "surface": "熱",
+        "baseForm": "熱",
+        "reading": "ねつ",
+        "kanjiNote": "熱(더울 열)",
+        "pos": "명사",
+        "meaning": "열"
+      },
+      {
+        "surface": "選手",
+        "baseForm": "選手",
+        "reading": "せんしゅ",
+        "kanjiNote": "選(가릴 선)·手(손 수)",
+        "pos": "명사",
+        "meaning": "선수"
+      },
+      {
+        "surface": "海外",
+        "baseForm": "海外",
+        "reading": "かいがい",
+        "kanjiNote": "海(바다 해)·外(바깥 외)",
+        "pos": "명사",
+        "meaning": "해외"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-006",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜に限る",
+    "meaning": "~가 최고다, ~에 한한다",
+    "connection": "동사 기본형·ない형 / 명사 + に限る",
+    "nuance": "회화에서는 화자의 주관적인 경험상 '이럴 땐 역시 이게 제일이지!'라고 단언할 때 자주 쓰인다. 안내문이나 규칙에서는 '자격·대상을 ~로 한정한다'는 뜻으로도 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜が一番だ",
+        "difference": "'〜が一番だ'도 '~가 제일이다'라는 뜻이지만, '〜に限る'는 '다른 건 볼 것도 없이 역시 이것만 한 게 없다'는 주관적 확신이 더 강하다."
+      },
+      {
+        "expression": "〜に限って",
+        "difference": "'〜に限って'는 '하필이면 유독 그럴 때만'이라는 불운·예외의 뜻이므로 형태를 혼동하지 않도록 주의해야 한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-006-c1",
+        "sentenceWithBlank": "[寒|さむ]い[冬|ふゆ]の[夜|よる]は、やっぱり[熱|あつ]いお[鍋|なべ]___よね！",
+        "fullSentence": "[寒|さむ]い[冬|ふゆ]の[夜|よる]は、やっぱり[熱|あつ]いお[鍋|なべ]に[限|かぎ]るよね！",
+        "ttsText": "寒い冬の夜は、やっぱり熱いお鍋に限るよね！",
+        "translation": "추운 겨울밤에는 역시 뜨거운 전골 요리가 최고지!",
+        "acceptedAnswers": ["にかぎる", "に限る"],
+        "connectionHint": "명사 + ___ (~가 최고다)",
+        "firstCharHint": "に〇〇〇"
+      },
+      {
+        "id": "n3-degree-006-c2",
+        "sentenceWithBlank": "[風邪|かぜ]を[引|ひ]いたときは、[無理|むり]をせずゆっくり[休|やす]む___よ。",
+        "fullSentence": "[風邪|かぜ]を[引|ひ]いたときは、[無理|むり]をせずゆっくり[休|やす]むに[限|かぎ]るよ。",
+        "ttsText": "風邪を引いたときは、無理をせずゆっくり休むに限るよ。",
+        "translation": "감기에 걸렸을 때는 무리하지 않고 푹 쉬는 게 최고야.",
+        "acceptedAnswers": ["にかぎる", "に限る"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "に〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-006-m1",
+        "sentenceWithBlank": "[疲|つか]れているときは、[余計|よけい]なことを[考|かんが]えずにすぐ[寝|ね]る___わ。",
+        "translation": "피곤할 때는 쓸데없는 생각 하지 말고 바로 자는 게 최고야.",
+        "choices": ["に限る", "に限って", "にすぎない", "ばかりだ"],
+        "correctIndex": 0,
+        "explanation": "'이럴 때는 ~하는 것이 최고다'라는 주관적 추천·확신을 나타낼 때는 동사 기본형 뒤에 'に限る'를 붙인다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "鍋",
+        "baseForm": "鍋",
+        "reading": "なべ",
+        "kanjiNote": "鍋(냄비 과)",
+        "pos": "명사",
+        "meaning": "냄비, 전골 요리"
+      },
+      {
+        "surface": "風邪",
+        "baseForm": "風邪",
+        "reading": "かぜ",
+        "kanjiNote": "風(바람 풍)·邪(간사할 사)",
+        "pos": "명사",
+        "meaning": "감기"
+      },
+      {
+        "surface": "無理",
+        "baseForm": "無理",
+        "reading": "むり",
+        "kanjiNote": "無(없을 무)·理(다스릴 리)",
+        "pos": "명사",
+        "meaning": "무리"
+      },
+      {
+        "surface": "休む",
+        "baseForm": "休む",
+        "reading": "やすむ",
+        "kanjiNote": "休(쉴 휴)",
+        "pos": "5단동사(1류)",
+        "meaning": "쉬다"
+      },
+      {
+        "surface": "余計",
+        "baseForm": "余計",
+        "reading": "よけい",
+        "kanjiNote": "余(남을 여)·計(셈할 계)",
+        "pos": "な형용사",
+        "meaning": "쓸데없음, 여분임"
+      },
+      {
+        "surface": "寝る",
+        "baseForm": "寝る",
+        "reading": "ねる",
+        "kanjiNote": "寝(잘 침)",
+        "pos": "1단동사(2류)",
+        "meaning": "자다"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-007",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜に限って",
+    "meaning": "하필이면 ~에 한해서 (유독 그럴 때만)",
+    "connection": "명사 / 동사 보통형+とき（日） + に限って",
+    "nuance": "두 가지 핵심 용법이 있다. ① 때·상황 뒤에 붙어 '평소엔 안 그러면서 하필 이럴 때만 안 좋은 일이 생긴다'는 억울함·불만을 나타내고, ② 잘 아는 사람 뒤에 붙어 '유독 그 사람만은 절대 그럴 리 없다'는 강한 신뢰를 나타낸다.",
+    "similarGrammars": [
+      {
+        "expression": "〜に限る",
+        "difference": "'〜に限る'는 '~가 최고다 / ~로 한정한다'라는 뜻이고, '〜に限って'는 '하필 그때만 / 그 사람만은 절대'라는 예외성 강조 표현이다."
+      },
+      {
+        "expression": "〜に限らず",
+        "difference": "'〜に限らず'는 '~에 국한되지 않고 모두'라는 정반대의 확장 표현이다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-007-c1",
+        "sentenceWithBlank": "[傘|かさ]を[持|も]ってこなかった[日|ひ]___、[急|きゅう]に[大雨|おおあめ]が[降|ふ]るんだよね。",
+        "fullSentence": "[傘|かさ]を[持|も]ってこなかった[日|ひ]に[限|かぎ]って、[急|きゅう]に[大雨|おおあめ]が[降|ふ]るんだよね。",
+        "ttsText": "傘を持ってこなかった日に限って、急に大雨が降るんだよね。",
+        "translation": "우산을 안 가져온 날에 한해서 하필 갑자기 폭우가 내린다니까.",
+        "acceptedAnswers": ["にかぎって", "に限って"],
+        "connectionHint": "명사 + ___ (하필 ~만)",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-degree-007-c2",
+        "sentenceWithBlank": "[急|いそ]いでいるとき___、なかなかタクシーが[捕|つか]まらないものさ。",
+        "fullSentence": "[急|いそ]いでいるときに[限|かぎ]って、なかなかタクシーが[捕|つか]まらないものさ。",
+        "ttsText": "急いでいるときに限って、なかなかタクシーが捕まらないものさ。",
+        "translation": "급할 때일수록 하필 택시가 좀처럼 안 잡히는 법이지.",
+        "acceptedAnswers": ["にかぎって", "に限って"],
+        "connectionHint": "동사 보통형+とき + ___",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-007-m1",
+        "sentenceWithBlank": "うちの[真面目|まじめ]な[息子|むすこ]___、[嘘|うそ]をつくはずがありませんよ。",
+        "translation": "우리 성실한 아들만은 거짓말을 할 리가 없어요.",
+        "choices": ["に限って", "に限らず", "ばかりか", "だらけ"],
+        "correctIndex": 0,
+        "explanation": "사람 명사 뒤에 붙어 뒷절에 '〜はずがない(~할 리가 없다)'와 호응하면 '유독 그 사람만은 절대 그렇지 않다'는 강한 신뢰를 나타내는 'に限って'가 된다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "傘",
+        "baseForm": "傘",
+        "reading": "かさ",
+        "kanjiNote": "傘(우산 산)",
+        "pos": "명사",
+        "meaning": "우산"
+      },
+      {
+        "surface": "大雨",
+        "baseForm": "大雨",
+        "reading": "おおあめ",
+        "kanjiNote": "大(큰 대)·雨(비 우)",
+        "pos": "명사",
+        "meaning": "폭우, 큰비"
+      },
+      {
+        "surface": "急いで",
+        "baseForm": "急ぐ",
+        "reading": "いそぐ",
+        "kanjiNote": "急(급할 급)",
+        "pos": "5단동사(1류)",
+        "meaning": "서두르다, 급히 하다"
+      },
+      {
+        "surface": "捕まらない",
+        "baseForm": "捕まる",
+        "reading": "つかまる",
+        "kanjiNote": "捕(잡을 포)",
+        "pos": "5단동사(1류)",
+        "meaning": "(택시 등이) 잡히다, 붙잡히다"
+      },
+      {
+        "surface": "真面目",
+        "baseForm": "真面目",
+        "reading": "まじめ",
+        "kanjiNote": "真(참 진)·面(낯 면)·目(눈 목)",
+        "pos": "な형용사",
+        "meaning": "성실함, 진지함"
+      },
+      {
+        "surface": "嘘",
+        "baseForm": "嘘",
+        "reading": "うそ",
+        "kanjiNote": "嘘(거짓말 허)",
+        "pos": "명사",
+        "meaning": "거짓말"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-008",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜に限らず",
+    "meaning": "~에 한하지 않고 (~뿐만 아니라)",
+    "connection": "명사 + に限らず",
+    "nuance": "특정 대상에만 국한되는 것이 아니라 더 넓은 범위 전체에도 똑같이 해당됨을 나타낸다. 뒷절에는 '〜も(~도)', '誰でも(누구나)', 'いつも(언제나)' 같은 포괄적 표현이 자주 온다.",
+    "similarGrammars": [
+      {
+        "expression": "〜だけでなく",
+        "difference": "'〜だけでなく'는 동사·형용사·명사에 모두 붙어 B를 추가하지만, '〜に限らず'는 명사에만 붙어 범위 전체로 일반화하는 뉘앙스가 강하다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-008-c1",
+        "sentenceWithBlank": "このアニメは[若者|わかもの]___、[年配|ねんぱい]の[方|かた]にも[人気|にんき]があるんですよ。",
+        "fullSentence": "このアニメは[若者|わかもの]に[限|かぎ]らず、[年配|ねんぱい]の[方|かた]にも[人気|にんき]があるんですよ。",
+        "ttsText": "このアニメは若者に限らず、年配の方にも人気があるんですよ。",
+        "translation": "이 애니메이션은 젊은이에게 한하지 않고 연세 드신 분들에게도 인기가 있어요.",
+        "acceptedAnswers": ["にかぎらず", "に限らず"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-degree-008-c2",
+        "sentenceWithBlank": "[週末|しゅうまつ]___、このラーメン[屋|や]さんはいつも[行列|ぎょうれつ]ができているね。",
+        "fullSentence": "[週末|しゅうまつ]に[限|かぎ]らず、このラーメン[屋|や]さんはいつも[行列|ぎょうれつ]ができているね。",
+        "ttsText": "週末に限らず、このラーメン屋さんはいつも行列ができているね。",
+        "translation": "주말뿐만 아니라 이 라멘집은 언제나 줄이 서 있네.",
+        "acceptedAnswers": ["にかぎらず", "に限らず"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-008-m1",
+        "sentenceWithBlank": "[男性|だんせい]___、[最近|さいきん]は[筋|きん]トレにハマる[女性|じょせい]もすごく[増|ふ]えたよね。",
+        "translation": "남성에 한하지 않고 요즘은 근력 운동에 푹 빠진 여성도 엄청 늘었지.",
+        "choices": ["に限らず", "に限って", "にすぎず", "しかない"],
+        "correctIndex": 0,
+        "explanation": "'남성에 국한되지 않고 여성도'처럼 대상 범위를 넓히는 'に限らず'가 정답이다. 'に限って'는 '하필 ~만'이라는 정반대 의미다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "若者",
+        "baseForm": "若者",
+        "reading": "わかもの",
+        "kanjiNote": "若(젊을 약)·者(사람 자)",
+        "pos": "명사",
+        "meaning": "젊은이, 청년"
+      },
+      {
+        "surface": "年配",
+        "baseForm": "年配",
+        "reading": "ねんぱい",
+        "kanjiNote": "年(해 년)·配(나눌 배)",
+        "pos": "명사",
+        "meaning": "연배, 나이가 지긋함"
+      },
+      {
+        "surface": "人気",
+        "baseForm": "人気",
+        "reading": "にんき",
+        "kanjiNote": "人(사람 인)·気(기운 기)",
+        "pos": "명사",
+        "meaning": "인기"
+      },
+      {
+        "surface": "週末",
+        "baseForm": "週末",
+        "reading": "しゅうまつ",
+        "kanjiNote": "週(주 주)·末(끝 말)",
+        "pos": "명사",
+        "meaning": "주말"
+      },
+      {
+        "surface": "行列",
+        "baseForm": "行列",
+        "reading": "ぎょうれつ",
+        "kanjiNote": "行(갈 행)·列(벌일 렬)",
+        "pos": "명사",
+        "meaning": "행렬, 길게 늘어선 줄"
+      },
+      {
+        "surface": "増えた",
+        "baseForm": "増える",
+        "reading": "ふえる",
+        "kanjiNote": "増(더할 증)",
+        "pos": "1단동사(2류)",
+        "meaning": "늘다, 증가하다"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-009",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜しかない",
+    "meaning": "~할 수밖에 없다",
+    "connection": "동사 기본형 / 명사 + しかない",
+    "nuance": "다른 선택지나 방법이 전혀 없어서 어쩔 수 없이 그 행동을 택한다는 체념, 혹은 '이제 해보는 수밖에!'라는 결심을 나타낼 때 두루 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ほかない",
+        "difference": "의미는 거의 같지만 '〜しかない'가 일상 회화에서 훨씬 자연스럽고 자주 쓰이며, '〜ほかない'는 다소 딱딱한 문어체 느낌이다."
+      },
+      {
+        "expression": "〜にすぎない",
+        "difference": "'〜にすぎない'는 '~에 불과하다(대단치 않다)'라는 가치·정도 한정 표현이고, '〜しかない'는 유일한 수단·선택지를 뜻한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-009-c1",
+        "sentenceWithBlank": "[終電|しゅうでん]を[逃|のが]しちゃったから、[始発|しはつ]まで[待|ま]つ___ね。",
+        "fullSentence": "[終電|しゅうでん]を[逃|のが]しちゃったから、[始発|しはつ]まで[待|ま]つしかないね。",
+        "ttsText": "終電を逃しちゃったから、始発まで待つしかないね。",
+        "translation": "막차를 놓쳐 버렸으니 첫차까지 기다릴 수밖에 없네.",
+        "acceptedAnswers": ["しかない"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "し〇〇〇"
+      },
+      {
+        "id": "n3-degree-009-c2",
+        "sentenceWithBlank": "ここまで[来|き]たら、もう[腹|はら]をくくってやる___ぞ！",
+        "fullSentence": "ここまで[来|き]たら、もう[腹|はら]をくくってやるしかないぞ！",
+        "ttsText": "ここまで来たら、もう腹をくくってやるしかないぞ！",
+        "translation": "여기까지 왔으면 이제 각오를 단단히 하고 해내는 수밖에 없어!",
+        "acceptedAnswers": ["しかない"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "し〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-009-m1",
+        "sentenceWithBlank": "[誰|だれ]も[手伝|てつだ]ってくれないなら、[自分|じぶん][一人|ひとり]で[片付|かたづ]ける___な。",
+        "translation": "아무도 안 도와준다면 나 혼자서 치울 수밖에 없겠네.",
+        "choices": ["しかない", "にすぎない", "ばかりか", "に限らず"],
+        "correctIndex": 0,
+        "explanation": "다른 방법이 없어 혼자 처리하는 것이 유일한 선택지임을 나타내므로 동사 기본형 + 'しかない'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "終電",
+        "baseForm": "終電",
+        "reading": "しゅうでん",
+        "kanjiNote": "終(마칠 종)·電(번개 전)",
+        "pos": "명사",
+        "meaning": "막차(마지막 전철)"
+      },
+      {
+        "surface": "逃しちゃった",
+        "baseForm": "逃す",
+        "reading": "のがす",
+        "kanjiNote": "逃(달아날 도)",
+        "pos": "5단동사(1류)",
+        "meaning": "놓치다"
+      },
+      {
+        "surface": "始発",
+        "baseForm": "始発",
+        "reading": "しはつ",
+        "kanjiNote": "始(비로소 시)·発(필 발)",
+        "pos": "명사",
+        "meaning": "첫차"
+      },
+      {
+        "surface": "待つ",
+        "baseForm": "待つ",
+        "reading": "まつ",
+        "kanjiNote": "待(기다릴 대)",
+        "pos": "5단동사(1류)",
+        "meaning": "기다리다"
+      },
+      {
+        "surface": "手伝って",
+        "baseForm": "手伝う",
+        "reading": "てつだう",
+        "kanjiNote": "手(손 수)·伝(전할 전)",
+        "pos": "5단동사(1류)",
+        "meaning": "돕다, 거들다"
+      },
+      {
+        "surface": "片付ける",
+        "baseForm": "片付ける",
+        "reading": "かたづける",
+        "kanjiNote": "片(조각 편)·付(붙일 부)",
+        "pos": "1단동사(2류)",
+        "meaning": "정리하다, 치우다"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-010",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜にすぎない",
+    "meaning": "~에 불과하다, ~일 뿐이다",
+    "connection": "동사·い형용사 보통형 / な형용사 어간（である） / 명사（である） + にすぎない",
+    "nuance": "'그 이상 대단한 것이 아니라 고작 그 정도일 뿐이다'라고 가치를 낮추거나 겸손하게 말할 때 사용한다. 'ただの(단지)'나 'ほんの(그저)'와 함께 자주 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜だけだ",
+        "difference": "'〜だけだ(~일 뿐이다)'가 일상 회화의 중립적 한정이라면, '〜にすぎない'는 '기대만큼 대단치 않다·고작 ~에 지나지 않는다'는 평가와 격식이 담긴다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-010-c1",
+        "sentenceWithBlank": "それはあくまで[噂|うわさ]___から、あんまり[気|き]にしないでね。",
+        "fullSentence": "それはあくまで[噂|うわさ]にすぎないから、あんまり[気|き]にしないでね。",
+        "ttsText": "それはあくまで噂にすぎないから、あんまり気にしないでね。",
+        "translation": "그건 어디까지나 소문에 불과하니까 너무 신경 쓰지 마.",
+        "acceptedAnswers": ["にすぎない", "に過ぎない"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-degree-010-c2",
+        "sentenceWithBlank": "[私|わたし]は[自分|じぶん]の[仕事|しごと]をやった___ですよ、お[礼|れい]なんていりません。",
+        "fullSentence": "[私|わたし]は[自分|じぶん]の[仕事|しごと]をやったにすぎないですよ、お[礼|れい]なんていりません。",
+        "ttsText": "私は自分の仕事をやったにすぎないですよ、お礼なんていりません。",
+        "translation": "저는 제 일을 했을 뿐이에요, 사례 같은 건 필요 없습니다.",
+        "acceptedAnswers": ["にすぎない", "に過ぎない"],
+        "connectionHint": "동사 보통형 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-010-m1",
+        "sentenceWithBlank": "この[計画|けいかく]はまだ[最初|さいしょ]の[一歩|いっぽ]___けれど、[絶対|ぜったい][成功|せいこう]させようね。",
+        "translation": "이 계획은 아직 첫걸음에 불과하지만 꼭 성공시키자.",
+        "choices": ["にすぎない", "しかない", "に限る", "ばかりか"],
+        "correctIndex": 0,
+        "explanation": "'아직 첫걸음에 지나지 않는다(불과하다)'는 의미이므로 명사 뒤에 바로 붙는 'にすぎない'가 정답이다. 'しかない'를 쓰면 '첫걸음밖에 없다'는 어색한 뜻이 된다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "あくまで",
+        "baseForm": "あくまで",
+        "reading": "あくまで",
+        "pos": "부사",
+        "meaning": "어디까지나, 끝까지"
+      },
+      {
+        "surface": "噂",
+        "baseForm": "噂",
+        "reading": "うわさ",
+        "kanjiNote": "噂(소문 준)",
+        "pos": "명사",
+        "meaning": "소문"
+      },
+      {
+        "surface": "礼",
+        "baseForm": "礼",
+        "reading": "れい",
+        "kanjiNote": "礼(예도 례)",
+        "pos": "명사",
+        "meaning": "사례, 인사, 예의"
+      },
+      {
+        "surface": "計画",
+        "baseForm": "計画",
+        "reading": "けいかく",
+        "kanjiNote": "計(셈할 계)·画(그을 획)",
+        "pos": "명사",
+        "meaning": "계획"
+      },
+      {
+        "surface": "一歩",
+        "baseForm": "一歩",
+        "reading": "いっぽ",
+        "kanjiNote": "一(한 일)·歩(걸음 보)",
+        "pos": "명사",
+        "meaning": "한 걸음, 첫걸음"
+      },
+      {
+        "surface": "成功",
+        "baseForm": "成功",
+        "reading": "せいこう",
+        "kanjiNote": "成(이룰 성)·功(공 공)",
+        "pos": "명사",
+        "meaning": "성공"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-011",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜だらけ",
+    "meaning": "~투성이 (부정적 상태로 가득 참)",
+    "connection": "명사 + だらけ",
+    "nuance": "원하지 않는 더러운 것이나 결점·실수 등이 온통 가득 묻어 있거나 퍼져 있을 때 쓴다. 먼지(埃), 진흙(泥), 상처(傷), 실수(間違い), 빚(借金)처럼 부정적인 명사와 결합하는 것이 핵심이다.",
+    "similarGrammars": [
+      {
+        "expression": "〜まみれ",
+        "difference": "'〜まみれ'는 피·땀·진흙·기름처럼 액체나 가루가 표면에 끈적하게 뒤엉켜 묻은 상태에만 쓰며, '間違いだらけ(실수투성이)'처럼 추상 명사에는 쓸 수 없다."
+      },
+      {
+        "expression": "〜ずくめ",
+        "difference": "'〜ずくめ'는 'いいことずくめ(좋은 일투성이)', '黒ずくめ(온통 검은 옷차림)'처럼 긍정적이거나 통일된 색채에 주로 쓴다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-011-c1",
+        "sentenceWithBlank": "[雨|あめ]の[中|なか]でサッカーをしたから、[靴|くつ]も[服|ふく]も[泥|どろ]___だよ！",
+        "fullSentence": "[雨|あめ]の[中|なか]でサッカーをしたから、[靴|くつ]も[服|ふく]も[泥|どろ]だらけだよ！",
+        "ttsText": "雨の中でサッカーをしたから、靴も服も泥だらけだよ！",
+        "translation": "빗속에서 축구를 했더니 신발도 옷도 진흙투성이야!",
+        "acceptedAnswers": ["だらけ"],
+        "connectionHint": "명사 + ___ (~투성이)",
+        "firstCharHint": "だ〇〇"
+      },
+      {
+        "id": "n3-degree-011-c2",
+        "sentenceWithBlank": "[急|いそ]いで[書|か]いたレポートだから、きっと[間違|まちが]い___なんだろうな。",
+        "fullSentence": "[急|いそ]いで[書|か]いたレポートだから、きっと[間違|まちが]いだらけなんだろうな。",
+        "ttsText": "急いで書いたレポートだから、きっと間違いだらけなんだろうな。",
+        "translation": "급하게 쓴 리포트라서 분명 실수투성이겠지.",
+        "acceptedAnswers": ["だらけ"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "だ〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-011-m1",
+        "sentenceWithBlank": "[引|ひ]っ[越|こ]したばかりで、[部屋|へや]の[中|なか]がまだ[段|だん]ボール___なんですよ。",
+        "translation": "막 이사해서 방 안이 아직 골판지 상자투성이예요.",
+        "choices": ["だらけ", "ばかりか", "ほど", "こそ"],
+        "correctIndex": 0,
+        "explanation": "어수선하게 상자가 방 안에 가득 널려 있는 부정적 상태를 나타내므로 명사 + 'だらけ'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "靴",
+        "baseForm": "靴",
+        "reading": "くつ",
+        "kanjiNote": "靴(신 화)",
+        "pos": "명사",
+        "meaning": "신발, 구두"
+      },
+      {
+        "surface": "服",
+        "baseForm": "服",
+        "reading": "ふく",
+        "kanjiNote": "服(옷 복)",
+        "pos": "명사",
+        "meaning": "옷"
+      },
+      {
+        "surface": "泥",
+        "baseForm": "泥",
+        "reading": "どろ",
+        "kanjiNote": "泥(진흙 니)",
+        "pos": "명사",
+        "meaning": "진흙"
+      },
+      {
+        "surface": "間違い",
+        "baseForm": "間違い",
+        "reading": "まちがい",
+        "kanjiNote": "間(사이 간)·違(어긋날 위)",
+        "pos": "명사",
+        "meaning": "실수, 틀림"
+      },
+      {
+        "surface": "引っ越した",
+        "baseForm": "引っ越す",
+        "reading": "ひっこす",
+        "kanjiNote": "引(끌 인)·越(넘을 월)",
+        "pos": "5단동사(1류)",
+        "meaning": "이사하다"
+      },
+      {
+        "surface": "部屋",
+        "baseForm": "部屋",
+        "reading": "へや",
+        "kanjiNote": "部(떼 부)·屋(집 옥)",
+        "pos": "명사",
+        "meaning": "방"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-012",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜ばかりだ",
+    "meaning": "점점 더 ~해질 뿐이다 (악화·일방 변화)",
+    "connection": "변화를 나타내는 동사 기본형 + ばかりだ",
+    "nuance": "상황이 한쪽 방향(거의 항상 나쁜 방향)으로 계속 진행되기만 하고 나아질 기미가 없을 때 쓴다. '増える(늘다)', '減る(줄다)', '上がる(오르다)', '悪くなる(나빠지다)' 같은 변화 동사와 함께 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜一方だ",
+        "difference": "일방적인 변화를 나타낸다는 점은 매우 비슷하지만, '〜一方だ'는 객관적 통계나 긍정적 증가에도 쓸 수 있는 반면 '〜ばかりだ'는 화자가 곤란해하는 부정적 악화에 주로 쓴다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-012-c1",
+        "sentenceWithBlank": "[最近|さいきん][物価|ぶっか]が[上|あ]がる___よ、ちょっと[節約|せつやく]しなきゃね。",
+        "fullSentence": "[最近|さいきん][物価|ぶっか]が[上|あ]がるばかりだよ、ちょっと[節約|せつやく]しなきゃね。",
+        "ttsText": "最近物価が上がるばかりだよ、ちょっと節約しなきゃね。",
+        "translation": "요즘 물가가 오르기만 하네, 좀 절약해야겠어.",
+        "acceptedAnswers": ["ばかりだ"],
+        "connectionHint": "변화 동사 기본형 + ___",
+        "firstCharHint": "ば〇〇〇"
+      },
+      {
+        "id": "n3-degree-012-c2",
+        "sentenceWithBlank": "[運動|うんどう]をサボっていたら、[体重|たいじゅう]が[増|ふ]える___な。",
+        "fullSentence": "[運動|うんどう]をサボっていたら、[体重|たいじゅう]が[増|ふ]えるばかりだな。",
+        "ttsText": "運動をサボっていたら、体重が増えるばかりだな。",
+        "translation": "운동을 게을리했더니 체중이 늘어날 뿐이네.",
+        "acceptedAnswers": ["ばかりだ"],
+        "connectionHint": "변화 동사 기본형 + ___",
+        "firstCharHint": "ば〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-012-m1",
+        "sentenceWithBlank": "[仕事|しごと]が[忙|いそが]しすぎて、[机|つくえ]の[上|うえ]の[書類|しょるい]が[溜|た]まる___よ。",
+        "translation": "일이 너무 바빠서 책상 위의 서류가 쌓여 갈 뿐이야.",
+        "choices": ["ばかりだ", "にすぎない", "に限る", "くらいなら"],
+        "correctIndex": 0,
+        "explanation": "'溜まる(쌓이다)'라는 변화 동사 기본형 뒤에 붙어 상황이 부정적인 쪽으로 점점 심해지기만 함을 나타내는 'ばかりだ'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "物価",
+        "baseForm": "物価",
+        "reading": "ぶっか",
+        "kanjiNote": "物(물건 물)·価(값 가)",
+        "pos": "명사",
+        "meaning": "물가"
+      },
+      {
+        "surface": "節約",
+        "baseForm": "節約",
+        "reading": "せつやく",
+        "kanjiNote": "節(마디 절)·約(맺을 약)",
+        "pos": "명사",
+        "meaning": "절약"
+      },
+      {
+        "surface": "運動",
+        "baseForm": "運動",
+        "reading": "うんどう",
+        "kanjiNote": "運(옮길 운)·動(움직일 동)",
+        "pos": "명사",
+        "meaning": "운동"
+      },
+      {
+        "surface": "体重",
+        "baseForm": "体重",
+        "reading": "たいじゅう",
+        "kanjiNote": "体(몸 체)·重(무거울 중)",
+        "pos": "명사",
+        "meaning": "체중, 몸무게"
+      },
+      {
+        "surface": "書類",
+        "baseForm": "書類",
+        "reading": "しょるい",
+        "kanjiNote": "書(글 서)·類(무리 류)",
+        "pos": "명사",
+        "meaning": "서류"
+      },
+      {
+        "surface": "溜まる",
+        "baseForm": "溜まる",
+        "reading": "たまる",
+        "kanjiNote": "溜(고일 류)",
+        "pos": "5단동사(1류)",
+        "meaning": "쌓이다, 밀리다, 모이다"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-013",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜くらいなら",
+    "meaning": "차라리 ~할 바에는",
+    "connection": "동사 기본형 + くらいなら（ぐらいなら）",
+    "nuance": "앞절에 화자가 정말 싫어하는 최악의 상황을 가정하고, '그럴 바에는 차라리 뒷절을 택하겠다'며 강한 거부감과 대안 선택을 나타낸다. 뒷절에 '〜方がいい', '〜方がマシだ', 'むしろ'가 자주 호응한다.",
+    "similarGrammars": [
+      {
+        "expression": "〜としても",
+        "difference": "'〜としても(설령 ~라 하더라도)'는 단순 역접 가정이고, '〜くらいなら'는 두 선택지를 저울질해 앞쪽을 강하게 거부하는 감정적 표현이다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-013-c1",
+        "sentenceWithBlank": "あんな[失礼|しつれい]な[人|ひと]に[頭|あたま]を[下|さ]げる___、[辞|や]めた[方|ほう]がマシだよ！",
+        "fullSentence": "あんな[失礼|しつれい]な[人|ひと]に[頭|あたま]を[下|さ]げるくらいなら、[辞|や]めた[方|ほう]がマシだよ！",
+        "ttsText": "あんな失礼な人に頭を下げるくらいなら、辞めた方がマシだよ！",
+        "translation": "저런 무례한 사람에게 고개를 숙일 바에는 그만두는 편이 낫겠어!",
+        "acceptedAnswers": ["くらいなら", "ぐらいなら"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "く〇〇〇〇"
+      },
+      {
+        "id": "n3-degree-013-c2",
+        "sentenceWithBlank": "[満員電車|まんいんでんしゃ]で[一時間|いちじかん]も[立|た]つ___、[少|すこ]し[早起|はやお]きして[座|すわ]っていきたいな。",
+        "fullSentence": "[満員電車|まんいんでんしゃ]で[一時間|いちじかん]も[立|た]つくらいなら、[少|すこ]し[早起|はやお]きして[座|すわ]っていきたいな。",
+        "ttsText": "満員電車で一時間も立つくらいなら、少し早起きして座っていきたいな。",
+        "translation": "만원 전철에서 한 시간이나 서서 갈 바에는 조금 일찍 일어나서 앉아 가고 싶어.",
+        "acceptedAnswers": ["くらいなら", "ぐらいなら"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "く〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-013-m1",
+        "sentenceWithBlank": "[中途半端|ちゅうとはんぱ]に[手|て]を[抜|ぬ]く___、[最初|さいしょ]から[引|ひ]き[受|う]けないでおこうよ。",
+        "translation": "어중간하게 대충 할 바에는 처음부터 맡지 말자.",
+        "choices": ["くらいなら", "ばかりか", "に限らず", "にすぎない"],
+        "correctIndex": 0,
+        "explanation": "'대충 할 바에는 차라리 처음부터 안 맡겠다'처럼 최악의 상황을 피하고 차선의 대안을 고를 때 쓰는 'くらいなら'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "失礼",
+        "baseForm": "失礼",
+        "reading": "しつれい",
+        "kanjiNote": "失(잃을 실)·礼(예도 례)",
+        "pos": "な형용사",
+        "meaning": "실례, 무례함"
+      },
+      {
+        "surface": "辞めた",
+        "baseForm": "辞める",
+        "reading": "やめる",
+        "kanjiNote": "辞(말씀 사)",
+        "pos": "1단동사(2류)",
+        "meaning": "(직장·직위를) 그만두다, 사직하다"
+      },
+      {
+        "surface": "満員電車",
+        "baseForm": "満員電車",
+        "reading": "まんいんでんしゃ",
+        "kanjiNote": "満(찰 만)·員(인원 원)·電(번개 전)·車(수레 거)",
+        "pos": "명사",
+        "meaning": "만원 전철"
+      },
+      {
+        "surface": "早起き",
+        "baseForm": "早起き",
+        "reading": "はやおき",
+        "kanjiNote": "早(이를 조)·起(일어날 기)",
+        "pos": "명사",
+        "meaning": "일찍 일어남"
+      },
+      {
+        "surface": "座って",
+        "baseForm": "座る",
+        "reading": "すわる",
+        "kanjiNote": "座(자리 좌)",
+        "pos": "5단동사(1류)",
+        "meaning": "앉다"
+      },
+      {
+        "surface": "中途半端",
+        "baseForm": "中途半端",
+        "reading": "ちゅうとはんぱ",
+        "kanjiNote": "中(가운데 중)·途(길 도)·半(반 반)·端(끝 단)",
+        "pos": "な형용사",
+        "meaning": "어중간함, 중도반단"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-014",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜さえ",
+    "meaning": "~조차도 (극단적 예시 강조)",
+    "connection": "명사 (+ 조사 / で) / 동사 ます형 어간 + さえ",
+    "nuance": "당연히 그러리라 생각되는 극단적인 예시 하나를 들어 '심지어 이것조차 이러니 다른 건 말할 것도 없다'고 강조한다. 조건형 '〜ば/たら'와 함께 쓰이면 '〜만 ~하면(유일한 최소 조건)'이라는 뜻이 된다.",
+    "similarGrammars": [
+      {
+        "expression": "〜すら",
+        "difference": "'〜さえ'와 의미가 거의 같으나 '〜すら'는 훨씬 딱딱한 문어체 표현이며, '〜さえ〜ば(~만 ~하면)'의 조건 용법은 '〜すら'로 바꿀 수 없다."
+      },
+      {
+        "expression": "〜まで",
+        "difference": "'〜まで(~까지도)'는 정도가 점점 더해져 극단에 이르렀음을 나타내고, '〜さえ'는 최소한·당연한 기준조차 충족되지 않거나 조건이 됨을 폭넓게 나타낸다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-014-c1",
+        "sentenceWithBlank": "[今日|きょう]は[忙|いそが]しすぎて、[昼|ひる]ごはんを[食|た]べる[暇|ひま]___なかったよ。",
+        "fullSentence": "[今日|きょう]は[忙|いそが]しすぎて、[昼|ひる]ごはんを[食|た]べる[暇|ひま]さえなかったよ。",
+        "ttsText": "今日は忙しすぎて、昼ごはんを食べる暇さえなかったよ。",
+        "translation": "오늘은 너무 바빠서 점심을 먹을 틈조차 없었어.",
+        "acceptedAnswers": ["さえ"],
+        "connectionHint": "명사 + ___ (~조차도)",
+        "firstCharHint": "さ〇"
+      },
+      {
+        "id": "n3-degree-014-c2",
+        "sentenceWithBlank": "[専門家|せんもんか]で___[原因|げんいん]が[分|わ]からないなんて、[不思議|ふしぎ]な[現象|げんしょう]だね。",
+        "fullSentence": "[専門家|せんもんか]でさえ[原因|げんいん]が[分|わ]からないなんて、[不思議|ふしぎ]な[現象|げんしょう]だね。",
+        "ttsText": "専門家でさえ原因が分からないなんて、不思議な現象だね。",
+        "translation": "전문가조차도 원인을 모르다니 신기한 현상이네.",
+        "acceptedAnswers": ["さえ"],
+        "connectionHint": "명사+で + ___",
+        "firstCharHint": "さ〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-014-m1",
+        "sentenceWithBlank": "[簡単|かんたん]な[挨拶|あいさつ]___[覚|おぼ]えておけば、[旅行|りょこう]がぐっと[楽|たの]しくなりますよ。",
+        "translation": "간단한 인사만 외워 두면 여행이 훨씬 즐거워져요.",
+        "choices": ["さえ", "だらけ", "ばかり", "ほど"],
+        "correctIndex": 0,
+        "explanation": "뒷절의 가정형 '覚えておけば'와 호응하여 '간단한 인사만 외워 두면(〜さえ〜ば)'이라는 최소 조건을 만드는 'さえ'가 정답이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "暇",
+        "baseForm": "暇",
+        "reading": "ひま",
+        "kanjiNote": "暇(겨를 가)",
+        "pos": "명사",
+        "meaning": "틈, 여가, 한가함"
+      },
+      {
+        "surface": "専門家",
+        "baseForm": "専門家",
+        "reading": "せんもんか",
+        "kanjiNote": "専(오로지 전)·門(문 문)·家(집 가)",
+        "pos": "명사",
+        "meaning": "전문가"
+      },
+      {
+        "surface": "原因",
+        "baseForm": "原因",
+        "reading": "げんいん",
+        "kanjiNote": "原(근원 원)·因(인할 인)",
+        "pos": "명사",
+        "meaning": "원인"
+      },
+      {
+        "surface": "不思議",
+        "baseForm": "不思議",
+        "reading": "ふしぎ",
+        "kanjiNote": "不(아닐 불)·思(생각 사)·議(의논할 의)",
+        "pos": "な형용사",
+        "meaning": "신기함, 불가사의함"
+      },
+      {
+        "surface": "現象",
+        "baseForm": "現象",
+        "reading": "げんしょう",
+        "kanjiNote": "現(나타날 현)·象(코끼리 상)",
+        "pos": "명사",
+        "meaning": "현상"
+      },
+      {
+        "surface": "挨拶",
+        "baseForm": "挨拶",
+        "reading": "あいさつ",
+        "kanjiNote": "挨(밀 애)·拶(다가올 찰)",
+        "pos": "명사",
+        "meaning": "인사"
+      }
+    ]
+  },
+  {
+    "id": "n3-degree-015",
+    "level": "N3",
+    "categoryId": "degree",
+    "expression": "〜こそ",
+    "meaning": "~야말로",
+    "connection": "명사 / 이유 조사(から·て) + こそ",
+    "nuance": "여럿 중에서 바로 그 하나를 콕 집어 '다른 무엇도 아닌 바로 이것이야말로!'라고 강하게 부각할 때 쓴다. '今度こそ(이번에야말로)', 'こちらこそ(저야말로)', '〜からこそ(바로 ~이기 때문에야말로)' 패턴이 특히 빈출된다.",
+    "similarGrammars": [
+      {
+        "expression": "〜さえ",
+        "difference": "'〜さえ(~조차도)'는 극단적인 예시를 들어 다른 것까지 암시하지만, '〜こそ(~야말로)'는 다른 것과 구별하여 오직 그 대상을 유일·최고로 강조한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-degree-015-c1",
+        "sentenceWithBlank": "[今年|ことし]___[絶対|ぜったい]に[合格|ごうかく]してみせるぞ！",
+        "fullSentence": "[今年|ことし]こそ[絶対|ぜったい]に[合格|ごうかく]してみせるぞ！",
+        "ttsText": "今年こそ絶対に合格してみせるぞ！",
+        "translation": "올해에야말로 기필코 합격해 보이겠어!",
+        "acceptedAnswers": ["こそ"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "こ〇"
+      },
+      {
+        "id": "n3-degree-015-c2",
+        "sentenceWithBlank": "いつも[助|たす]けてもらっているのは、こちら___ですよ。",
+        "fullSentence": "いつも[助|たす]けてもらっているのは、こちらこそですよ。",
+        "ttsText": "いつも助けてもらっているのは、こちらこそですよ。",
+        "translation": "언제나 도움을 받고 있는 건 저야말로예요.",
+        "acceptedAnswers": ["こそ"],
+        "connectionHint": "대명사 + ___",
+        "firstCharHint": "こ〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-degree-015-m1",
+        "sentenceWithBlank": "[厳|きび]しい[練習|れんしゅう]を[乗|の]り[越|こ]えたから___、[優勝|ゆうしょう]の[喜|よろこ]びも[大|おお]きいんだね。",
+        "translation": "고된 연습을 이겨냈기 때문에야말로 우승의 기쁨도 큰 거네.",
+        "choices": ["こそ", "さえ", "だらけ", "ほど"],
+        "correctIndex": 0,
+        "explanation": "'〜からこそ(~이기 때문에야말로)' 형태로 특별한 이유를 강하게 부각할 때는 'こそ'를 사용한다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "今年",
+        "baseForm": "今年",
+        "reading": "ことし",
+        "kanjiNote": "今(이제 금)·年(해 년)",
+        "pos": "명사",
+        "meaning": "올해, 금년"
+      },
+      {
+        "surface": "合格",
+        "baseForm": "合格",
+        "reading": "ごうかく",
+        "kanjiNote": "合(합할 합)·格(격식 격)",
+        "pos": "명사",
+        "meaning": "합격"
+      },
+      {
+        "surface": "助けて",
+        "baseForm": "助ける",
+        "reading": "たすける",
+        "kanjiNote": "助(도울 조)",
+        "pos": "1단동사(2류)",
+        "meaning": "돕다, 구하다"
+      },
+      {
+        "surface": "厳しい",
+        "baseForm": "厳しい",
+        "reading": "きびしい",
+        "kanjiNote": "厳(엄할 엄)",
+        "pos": "い형용사",
+        "meaning": "엄격하다, 고되다"
+      },
+      {
+        "surface": "乗り越えた",
+        "baseForm": "乗り越える",
+        "reading": "のりこえる",
+        "kanjiNote": "乗(탈 승)·越(넘을 월)",
+        "pos": "1단동사(2류)",
+        "meaning": "극복하다, 이겨내다"
+      },
+      {
+        "surface": "優勝",
+        "baseForm": "優勝",
+        "reading": "ゆうしょう",
+        "kanjiNote": "優(뛰어날 우)·勝(이길 승)",
+        "pos": "명사",
+        "meaning": "우승"
+      }
+    ]
+  }
+]

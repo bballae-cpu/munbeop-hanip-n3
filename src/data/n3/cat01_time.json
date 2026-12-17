@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "n3-time-001",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜うちに",
+    "meaning": "~하는 동안에, ~하기 전에 (상태가 변하기 전에)",
+    "connection": "동사 기본형·ている형·ない형 / い형용사 / な형용사+な / 명사+の + うちに",
+    "nuance": "지금의 상태가 바뀌기 전에 어떤 행동을 해 두자는 의지나 권유, 혹은 무언가를 하는 도중에 자연스럽게 상태가 변했음을 나타낼 때 자주 써요.",
+    "similarGrammars": [
+      {
+        "expression": "〜あいだに",
+        "difference": "〜あいだに는 시작과 끝이 비교적 명확한 시간 범위 안에 일어난 사건에 쓰이고, 〜うちに는 '상태가 변해 버리기 전에'라는 시간적 기한의 뉘앙스가 강해요."
+      },
+      {
+        "expression": "〜まえに",
+        "difference": "〜まえに는 단순한 시간적 선후 관계를 나타내지만, 동사 ない형+うちに는 '그 상태가 되기 전에 얼른'이라는 심리적 조급함이 담겨 있어요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-001-c1",
+        "sentenceWithBlank": "スープが[温|あたた]かい___、[早|はや]く[飲|の]んじゃってね。",
+        "fullSentence": "スープが[温|あたた]かいうちに、[早|はや]く[飲|の]んじゃってね。",
+        "ttsText": "スープが温かいうちに、早く飲んじゃってね。",
+        "translation": "수프가 따뜻할 때 얼른 마셔 버려.",
+        "acceptedAnswers": ["うちに", "内に"],
+        "connectionHint": "い형용사 기본형 + ___",
+        "firstCharHint": "う〇〇"
+      },
+      {
+        "id": "n3-time-001-c2",
+        "sentenceWithBlank": "[暗|くら]くならない___、[急|いそ]いで[家|いえ]に[帰|かえ]ろうよ。",
+        "fullSentence": "[暗|くら]くならないうちに、[急|いそ]いで[家|いえ]に[帰|かえ]ろうよ。",
+        "ttsText": "暗くならないうちに、急いで家に帰ろうよ。",
+        "translation": "어두워지기 전에 서둘러서 집에 돌아가자.",
+        "acceptedAnswers": ["うちに", "内に"],
+        "connectionHint": "동사 ない형 + ___",
+        "firstCharHint": "う〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-001-m1",
+        "sentenceWithBlank": "[忘|わす]れない___、[今|いま]すぐメモしておいたほうがいいよ。",
+        "translation": "잊어버리기 전에 지금 당장 메모해 두는 게 좋아.",
+        "choices": ["たびに", "うちに", "最中に", "とたんに"],
+        "correctIndex": 1,
+        "explanation": "'잊어버리지 않은 상태가 유지되는 동안에(=잊어버리기 전에)' 미리 해 두라는 조언이므로 '동사 ない형 + うちに'가 정답입니다. たびに(~할 때마다), 最中に(한창 ~하는 도중에), とたんに(~하자마자)는 부정형 뒤에 연결할 수 없고 의미도 맞지 않습니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "温かい",
+        "baseForm": "温かい",
+        "reading": "あたたかい",
+        "kanjiNote": "温(따뜻할 온)",
+        "pos": "い형용사",
+        "meaning": "따뜻하다 (음식·마음 등)"
+      },
+      {
+        "surface": "早く",
+        "baseForm": "早い",
+        "reading": "はやい",
+        "kanjiNote": "早(이를 조)",
+        "pos": "い형용사",
+        "meaning": "빠르다, 이르다"
+      },
+      {
+        "surface": "暗く",
+        "baseForm": "暗い",
+        "reading": "くらい",
+        "kanjiNote": "暗(어두울 암)",
+        "pos": "い형용사",
+        "meaning": "어둡다"
+      },
+      {
+        "surface": "急いで",
+        "baseForm": "急ぐ",
+        "reading": "いそぐ",
+        "kanjiNote": "急(급할 급)",
+        "pos": "5단동사(1류)",
+        "meaning": "서두르다"
+      },
+      {
+        "surface": "帰ろう",
+        "baseForm": "帰る",
+        "reading": "かえる",
+        "kanjiNote": "帰(돌아갈 귀)",
+        "pos": "5단동사(1류)",
+        "meaning": "돌아가다, 귀가하다"
+      },
+      {
+        "surface": "忘れない",
+        "baseForm": "忘れる",
+        "reading": "わすれる",
+        "kanjiNote": "忘(잊을 망)",
+        "pos": "1단동사(2류)",
+        "meaning": "잊다, 잊어버리다"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-002",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜あいだに",
+    "meaning": "~하는 사이에 (어떤 기간 중 특정 시점에 일어난 일)",
+    "connection": "동사 ている형·ない형 / い형용사 / な형용사+な / 명사+の + あいだに",
+    "nuance": "앞절의 상태가 이어지는 시간 범위 안에서 뒤절의 사건이 '일시적·단발적'으로 일어났을 때 써요. 기간 내내 계속된 동작에는 '〜あいだ'를 써야 하니 주의하세요!",
+    "similarGrammars": [
+      {
+        "expression": "〜あいだ",
+        "difference": "〜あいだ(に 없음)는 앞절의 기간 동안 뒤절의 동작이나 상태가 처음부터 끝까지 쭉 계속될 때 사용해요."
+      },
+      {
+        "expression": "〜うちに",
+        "difference": "〜うちに는 상태가 변하기 전이라는 한계점의 뉘앙스가 있고, 〜あいだに는 객관적인 시간 구간 안의 한 시점을 가리켜요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-002-c1",
+        "sentenceWithBlank": "[留守|るす]の___、[宅配便|たくはいびん]が[届|とど]いていたみたいだね。",
+        "fullSentence": "[留守|るす]のあいだに、[宅配便|たくはいびん]が[届|とど]いていたみたいだね。",
+        "ttsText": "留守のあいだに、宅配便が届いていたみたいだね。",
+        "translation": "집을 비운 사이에 택배가 와 있었던 모양이네.",
+        "acceptedAnswers": ["あいだに", "間に"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "あ〇〇〇"
+      },
+      {
+        "id": "n3-time-002-c2",
+        "sentenceWithBlank": "[電車|でんしゃ]で[昼寝|ひるね]している___、[終点|しゅうてん]まで[来|き]ちゃったよ。",
+        "fullSentence": "[電車|でんしゃ]で[昼寝|ひるね]しているあいだに、[終点|しゅうてん]まで[来|き]ちゃったよ。",
+        "ttsText": "電車で昼寝しているあいだに、終点まで来ちゃったよ。",
+        "translation": "전철에서 낮잠 자는 사이에 종점까지 와 버렸어.",
+        "acceptedAnswers": ["あいだに", "間に"],
+        "connectionHint": "동사 ている형 + ___",
+        "firstCharHint": "あ〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-002-m1",
+        "sentenceWithBlank": "[子供|こども]が[寝|ね]ている___、[溜|た]まっていた[家事|かじ]を[片付|かたづ]けちゃおう。",
+        "translation": "아이가 자고 있는 사이에 밀려 있던 집안일을 해치워 버리자.",
+        "choices": ["あいだ", "とたんに", "あいだに", "て以来"],
+        "correctIndex": 2,
+        "explanation": "아이가 자는 시간 범위 안에 집안일을 끝내는 동작을 하는 것이므로 '〜あいだに'가 정답입니다. '〜あいだ'는 기간 내내 계속되는 상태(예: 계속 기다렸다)에 쓰이므로 어색합니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "留守",
+        "baseForm": "留守",
+        "reading": "るす",
+        "kanjiNote": "留(머무를 류)·守(지킬 수)",
+        "pos": "명사",
+        "meaning": "부재중, 집을 비움"
+      },
+      {
+        "surface": "宅配便",
+        "baseForm": "宅配便",
+        "reading": "たくはいびん",
+        "kanjiNote": "宅(집 택)·配(나눌 배)·便(편할 편)",
+        "pos": "명사",
+        "meaning": "택배"
+      },
+      {
+        "surface": "届いて",
+        "baseForm": "届く",
+        "reading": "とどく",
+        "kanjiNote": "届(닿을 계)",
+        "pos": "5단동사(1류)",
+        "meaning": "도착하다, 배달되다, 닿다"
+      },
+      {
+        "surface": "昼寝",
+        "baseForm": "昼寝",
+        "reading": "ひるね",
+        "kanjiNote": "昼(낮 주)·寝(잘 침)",
+        "pos": "명사",
+        "meaning": "낮잠"
+      },
+      {
+        "surface": "終点",
+        "baseForm": "終点",
+        "reading": "しゅうてん",
+        "kanjiNote": "終(마칠 종)·点(점 점)",
+        "pos": "명사",
+        "meaning": "종점"
+      },
+      {
+        "surface": "片付けちゃおう",
+        "baseForm": "片付ける",
+        "reading": "かたづける",
+        "kanjiNote": "片(조각 편)·付(붙일 부)",
+        "pos": "1단동사(2류)",
+        "meaning": "정리하다, 치우다, 해치우다"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-003",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜最中に",
+    "meaning": "한창 ~하는 도중에",
+    "connection": "동사 ている형 / 명사+の + 最中に",
+    "nuance": "어떤 일이나 행위가 가장 무르익은 '정점'에 예상치 못한 방해나 돌발 상황이 끼어들어 당황스러울 때 주로 쓰여요.",
+    "similarGrammars": [
+      {
+        "expression": "〜途中に",
+        "difference": "〜途中に는 이동이나 작업 과정의 중간 지점을 객관적으로 말할 때 쓰고, 〜最中に는 '한창 절정일 때 하필'이라는 돌발·방해의 뉘앙스가 강해요."
+      },
+      {
+        "expression": "〜あいだに",
+        "difference": "〜あいだに는 단순한 시간 폭 안의 사건이지만, 〜最中に는 한창 집중하고 있는 바로 그 순간을 강조해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-003-c1",
+        "sentenceWithBlank": "[大事|だいじ]な[会議|かいぎ]の___、スマホが[鳴|な]って[本当|ほんとう]に[焦|あせ]ったよ。",
+        "fullSentence": "[大事|だいじ]な[会議|かいぎ]の[最中|さいちゅう]に、スマホが[鳴|な]って[本当|ほんとう]に[焦|あせ]ったよ。",
+        "ttsText": "大事な会議の最中に、スマホが鳴って本当に焦ったよ。",
+        "translation": "중요한 회의가 한창인 도중에 스마트폰이 울려서 정말 당황했어.",
+        "acceptedAnswers": ["さいちゅうに", "最中に"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "さ〇〇〇〇〇"
+      },
+      {
+        "id": "n3-time-003-c2",
+        "sentenceWithBlank": "シャワーを[浴|あ]びている___、[突然|とつぜん][停電|ていでん]になっちゃったんだ。",
+        "fullSentence": "シャワーを[浴|あ]びている[最中|さいちゅう]に、[突然|とつぜん][停電|ていでん]になっちゃったんだ。",
+        "ttsText": "シャワーを浴びている最中に、突然停電になっちゃったんだ。",
+        "translation": "한창 샤워하고 있는 도중에 갑자기 정전이 돼 버렸지 뭐야.",
+        "acceptedAnswers": ["さいちゅうに", "最中に"],
+        "connectionHint": "동사 ている형 + ___",
+        "firstCharHint": "さ〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-003-m1",
+        "sentenceWithBlank": "[面接|めんせつ]で[話|はな]している___、[頭|あたま]が[真|ま]っ[白|しろ]になってしまったんです。",
+        "translation": "면접에서 한창 이야기하던 도중에 머릿속이 새하얘져 버렸어요.",
+        "choices": ["ついでに", "て以来", "に際して", "最中に"],
+        "correctIndex": 3,
+        "explanation": "한창 말하고 있는 절정의 순간에 예기치 않은 돌발 상황이 생겼으므로 '동사 ている형 + 最中に'가 가장 자연스럽습니다. ついでに(~하는 김에)는 의도적인 부수 행동에 쓰입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "会議",
+        "baseForm": "会議",
+        "reading": "かいぎ",
+        "kanjiNote": "会(모일 회)·議(의논할 의)",
+        "pos": "명사",
+        "meaning": "회의"
+      },
+      {
+        "surface": "焦った",
+        "baseForm": "焦る",
+        "reading": "あせる",
+        "kanjiNote": "焦(태울 초)",
+        "pos": "5단동사(1류)",
+        "meaning": "초조해하다, 당황하다"
+      },
+      {
+        "surface": "浴びて",
+        "baseForm": "浴びる",
+        "reading": "あびる",
+        "kanjiNote": "浴(목욕할 욕)",
+        "pos": "1단동사(2류)",
+        "meaning": "(물·빛 등을) 뒤집어쓰다, 샤워하다"
+      },
+      {
+        "surface": "突然",
+        "baseForm": "突然",
+        "reading": "とつぜん",
+        "kanjiNote": "突(갑자기 돌)·然(그러할 연)",
+        "pos": "부사",
+        "meaning": "갑자기, 돌연"
+      },
+      {
+        "surface": "停電",
+        "baseForm": "停電",
+        "reading": "ていでん",
+        "kanjiNote": "停(머무를 정)·電(번개 전)",
+        "pos": "명사",
+        "meaning": "정전"
+      },
+      {
+        "surface": "面接",
+        "baseForm": "面接",
+        "reading": "めんせつ",
+        "kanjiNote": "面(얼굴 면)·接(이을 접)",
+        "pos": "명사",
+        "meaning": "면접"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-004",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜たびに",
+    "meaning": "~할 때마다",
+    "connection": "동사 기본형 / 명사+の + たびに",
+    "nuance": "어떤 일이 일어날 때마다 예외 없이 매번 같은 현상이나 감정이 반복될 때 써요. 너무 당연한 일상 습관(매일 아침 눈을 뜰 때마다 세수한다 등)보다는 인상적인 반복이나 변화에 잘 어울려요.",
+    "similarGrammars": [
+      {
+        "expression": "〜ごとに",
+        "difference": "〜ごとに는 '3일마다, 한 사람마다'처럼 규칙적인 간격이나 단위를 나타낼 때도 쓸 수 있지만, 〜たびに는 구체적인 사건·기회의 반복에만 써요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-004-c1",
+        "sentenceWithBlank": "この[曲|きょく]を[聴|き]く___、[高校時代|こうこうじだい]のことを[思|おも]い[出|だ]すなあ。",
+        "fullSentence": "この[曲|きょく]を[聴|き]くたびに、[高校時代|こうこうじだい]のことを[思|おも]い[出|だ]すなあ。",
+        "ttsText": "この曲を聴くたびに、高校時代のことを思い出すなあ。",
+        "translation": "이 곡을 들을 때마다 고등학교 시절이 떠오르네.",
+        "acceptedAnswers": ["たびに", "度に"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "た〇〇"
+      },
+      {
+        "id": "n3-time-004-c2",
+        "sentenceWithBlank": "[失敗|しっぱい]の___、[少|すこ]しずつ[成長|せいちょう]していけばいいんだよ。",
+        "fullSentence": "[失敗|しっぱい]のたびに、[少|すこ]しずつ[成長|せいちょう]していけばいいんだよ。",
+        "ttsText": "失敗のたびに、少しずつ成長していけばいいんだよ。",
+        "translation": "실패할 때마다 조금씩 성장해 나가면 되는 거야.",
+        "acceptedAnswers": ["たびに", "度に"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "た〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-004-m1",
+        "sentenceWithBlank": "[甥|おい]っ[子|こ]は[会|あ]う___、[背|せ]が[高|たか]くなっていてびっくりするよ。",
+        "translation": "조카는 만날 때마다 키가 커 있어서 깜짝 놀란다니까.",
+        "choices": ["うちに", "ついでに", "たびに", "たところ"],
+        "correctIndex": 2,
+        "explanation": "'만날 때마다 매번' 키가 자라 있다는 반복적 경험을 나타내므로 '동사 기본형 + たびに'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "曲",
+        "baseForm": "曲",
+        "reading": "きょく",
+        "kanjiNote": "曲(굽을 곡)",
+        "pos": "명사",
+        "meaning": "곡, 노래"
+      },
+      {
+        "surface": "聴く",
+        "baseForm": "聴く",
+        "reading": "きく",
+        "kanjiNote": "聴(들을 청)",
+        "pos": "5단동사(1류)",
+        "meaning": "(음악 등을 귀 기울여) 듣다"
+      },
+      {
+        "surface": "思い出す",
+        "baseForm": "思い出す",
+        "reading": "おもいだす",
+        "kanjiNote": "思(생각 사)·出(날 출)",
+        "pos": "5단동사(1류)",
+        "meaning": "생각해 내다, 떠올리다"
+      },
+      {
+        "surface": "失敗",
+        "baseForm": "失敗",
+        "reading": "しっぱい",
+        "kanjiNote": "失(잃을 실)·敗(패할 패)",
+        "pos": "명사",
+        "meaning": "실패"
+      },
+      {
+        "surface": "成長",
+        "baseForm": "成長",
+        "reading": "せいちょう",
+        "kanjiNote": "成(이룰 성)·長(자랄 장)",
+        "pos": "명사",
+        "meaning": "성장"
+      },
+      {
+        "surface": "背",
+        "baseForm": "背",
+        "reading": "せ",
+        "kanjiNote": "背(등 배)",
+        "pos": "명사",
+        "meaning": "키, 등"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-005",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜ついでに",
+    "meaning": "~하는 김에",
+    "connection": "동사 기본형·た형 / 명사+の + ついでに",
+    "nuance": "원래 하려던 주된 행동(앞절)의 기회를 이용해서 부수적인 다른 일(뒤절)을 함께 처리할 때 써요. 주된 목적과 덤으로 하는 일의 순서가 바뀌지 않도록 조심하세요!",
+    "similarGrammars": [
+      {
+        "expression": "〜がてら",
+        "difference": "〜がてら는 두 가지 목적이 거의 대등하게 겸해질 때(산책 겸 쇼핑) 쓰며 조금 문어적인 반면, 〜ついでに는 일상 회화에서 '어차피 ~하는 김에 덤으로'라는 뜻으로 훨씬 널리 쓰여요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-005-c1",
+        "sentenceWithBlank": "コンビニへ[行|い]く___、アイスも[買|か]ってきてくれない？",
+        "fullSentence": "コンビニへ[行|い]くついでに、アイスも[買|か]ってきてくれない？",
+        "ttsText": "コンビニへ行くついでに、アイスも買ってきてくれない？",
+        "translation": "편의점 가는 김에 아이스크림도 좀 사다 줄래?",
+        "acceptedAnswers": ["ついでに", "序でに"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "つ〇〇〇"
+      },
+      {
+        "id": "n3-time-005-c2",
+        "sentenceWithBlank": "[散歩|さんぽ]の___、[郵便局|ゆうびんきょく]で[手紙|てがみ]を[出|だ]してきたよ。",
+        "fullSentence": "[散歩|さんぽ]のついでに、[郵便局|ゆうびんきょく]で[手紙|てがみ]を[出|だ]してきたよ。",
+        "ttsText": "散歩のついでに、郵便局で手紙を出してきたよ。",
+        "translation": "산책하는 김에 우체국에서 편지를 부치고 왔어.",
+        "acceptedAnswers": ["ついでに", "序でに"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "つ〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-005-m1",
+        "sentenceWithBlank": "[部屋|へや]を[掃除|そうじ]した___、[家具|かぐ]の[配置|はいち]も[少|すこ]し[変|か]えてみたんだ。",
+        "translation": "방을 청소한 김에 가구 배치도 조금 바꿔 봤어.",
+        "choices": ["最中に", "ついでに", "たびに", "にわたって"],
+        "correctIndex": 1,
+        "explanation": "방 청소라는 주된 일을 한 기회에 가구 배치 변경이라는 부수적인 행동을 덧붙여 한 것이므로 '동사 た형 + ついでに'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "散歩",
+        "baseForm": "散歩",
+        "reading": "さんぽ",
+        "kanjiNote": "散(흩을 산)·歩(걸을 보)",
+        "pos": "명사",
+        "meaning": "산책"
+      },
+      {
+        "surface": "郵便局",
+        "baseForm": "郵便局",
+        "reading": "ゆうびんきょく",
+        "kanjiNote": "郵(우편 우)·便(편할 편)·局(판 국)",
+        "pos": "명사",
+        "meaning": "우체국"
+      },
+      {
+        "surface": "手紙",
+        "baseForm": "手紙",
+        "reading": "てがみ",
+        "kanjiNote": "手(손 수)·紙(종이 지)",
+        "pos": "명사",
+        "meaning": "편지"
+      },
+      {
+        "surface": "掃除",
+        "baseForm": "掃除",
+        "reading": "そうじ",
+        "kanjiNote": "掃(쓸 소)·除(덜 제)",
+        "pos": "명사",
+        "meaning": "청소"
+      },
+      {
+        "surface": "家具",
+        "baseForm": "家具",
+        "reading": "かぐ",
+        "kanjiNote": "家(집 가)·具(갖출 구)",
+        "pos": "명사",
+        "meaning": "가구"
+      },
+      {
+        "surface": "配置",
+        "baseForm": "配置",
+        "reading": "はいち",
+        "kanjiNote": "配(나눌 배)·置(둘 치)",
+        "pos": "명사",
+        "meaning": "배치"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-006",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜とたん（に）",
+    "meaning": "~하자마자 (순간적인 변화·예상 밖의 일)",
+    "connection": "동사 た형 + とたん（に）",
+    "nuance": "어떤 동작을 한 직후에 뜻밖의 변화나 반사적인 현상이 일어났을 때 써요. 뒤절에는 화자의 의지·명령·권유 표현(〜よう, 〜てください 등)이 올 수 없다는 점이 JLPT 단골 출제 포인트예요!",
+    "similarGrammars": [
+      {
+        "expression": "〜しだい",
+        "difference": "〜しだい(~하는 대로 즉시)는 미래의 예정이나 화자의 의지적인 행동에 쓰지만, 〜とたん（に）는 이미 일어난 과거의 순간적·비의지적 변화에만 써요."
+      },
+      {
+        "expression": "〜か〜ないかのうちに",
+        "difference": "〜か〜ないかのうちに는 앞 동작이 완전히 끝나기도 전에 다음 일이 벌어지는 엄청난 시간적 긴박함을 강조해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-006-c1",
+        "sentenceWithBlank": "[玄関|げんかん]のドアを[開|あ]けた___、[冷|つめ]たい[風|かぜ]が[吹|ふ]き[込|こ]んできたよ。",
+        "fullSentence": "[玄関|げんかん]のドアを[開|あ]けたとたんに、[冷|つめ]たい[風|かぜ]が[吹|ふ]き[込|こ]んできたよ。",
+        "ttsText": "玄関のドアを開けたとたんに、冷たい風が吹き込んできたよ。",
+        "translation": "현관문을 열자마자 찬 바람이 들이닥쳤어.",
+        "acceptedAnswers": ["とたんに", "とたん", "途端に", "途端"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "と〇〇〇"
+      },
+      {
+        "id": "n3-time-006-c2",
+        "sentenceWithBlank": "[緊張|きんちょう]の[糸|いと]が[切|き]れた___、どっと[疲|つか]れが[出|で]ちゃったな。",
+        "fullSentence": "[緊張|きんちょう]の[糸|いと]が[切|き]れたとたん、どっと[疲|つか]れが[出|で]ちゃったな。",
+        "ttsText": "緊張の糸が切れたとたん、どっと疲れが出ちゃったな。",
+        "translation": "긴장의 끈이 풀리자마자 확 피로가 몰려와 버렸네.",
+        "acceptedAnswers": ["とたん", "とたんに", "途端", "途端に"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "と〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-006-m1",
+        "sentenceWithBlank": "[母親|ははおや]の[顔|かお]を[見|み]た___、[迷子|まいご]の[男|おとこ]の[子|こ]はわっと[泣|な]き[出|だ]した。",
+        "translation": "엄마 얼굴을 보자마자 미아가 된 남자아이는 와앙 하고 울음을 터뜨렸다.",
+        "choices": ["うちに", "ついでに", "てからでないと", "とたんに"],
+        "correctIndex": 3,
+        "explanation": "엄마 얼굴을 본 바로 직후에 감정이 북받쳐 울음을 터뜨리는 순간적 반응이므로 '동사 た형 + とたんに'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "玄関",
+        "baseForm": "玄関",
+        "reading": "げんかん",
+        "kanjiNote": "玄(검을 현)·関(빗장 관)",
+        "pos": "명사",
+        "meaning": "현관"
+      },
+      {
+        "surface": "冷たい",
+        "baseForm": "冷たい",
+        "reading": "つめたい",
+        "kanjiNote": "冷(찰 냉)",
+        "pos": "い형용사",
+        "meaning": "차갑다"
+      },
+      {
+        "surface": "緊張",
+        "baseForm": "緊張",
+        "reading": "きんちょう",
+        "kanjiNote": "緊(긴할 긴)·張(베풀 장)",
+        "pos": "명사",
+        "meaning": "긴장"
+      },
+      {
+        "surface": "疲れ",
+        "baseForm": "疲れ",
+        "reading": "つかれ",
+        "kanjiNote": "疲(피곤할 피)",
+        "pos": "명사",
+        "meaning": "피로, 피곤함"
+      },
+      {
+        "surface": "迷子",
+        "baseForm": "迷子",
+        "reading": "まいご",
+        "kanjiNote": "迷(미혹할 미)·子(아이 자)",
+        "pos": "명사",
+        "meaning": "미아, 길을 잃은 아이"
+      },
+      {
+        "surface": "泣き出した",
+        "baseForm": "泣き出す",
+        "reading": "なきだす",
+        "kanjiNote": "泣(울 읍)·出(날 출)",
+        "pos": "5단동사(1류)",
+        "meaning": "울기 시작하다, 울음을 터뜨리다"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-007",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜か〜ないかのうちに",
+    "meaning": "~하자마자 거의 동시에, ~하기도 전에",
+    "connection": "동사 기본형·た형 + か + 같은 동사 ない형 + かのうちに",
+    "nuance": "앞의 동작이 끝났는지 안 끝났는지 구분할 수 없을 만큼 거의 동시에 바로 다음 사건이 일어났음을 생생하게 묘사해요. 뒤절에는 의지 표현을 쓰지 않아요.",
+    "similarGrammars": [
+      {
+        "expression": "〜とたん（に）",
+        "difference": "〜とたん（に）는 동작이 완료된 직후의 뜻밖의 변화를 강조하고, 〜か〜ないかのうちに는 두 사건 사이의 시간차가 거의 0에 가까움을 강조해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-007-c1",
+        "sentenceWithBlank": "チャイムが[鳴|な]るか[鳴|な]らない___、[生徒|せいと]たちは[教室|きょうしつ]を[飛|と]び[出|だ]したよ。",
+        "fullSentence": "チャイムが[鳴|な]るか[鳴|な]らないかのうちに、[生徒|せいと]たちは[教室|きょうしつ]を[飛|と]び[出|だ]したよ。",
+        "ttsText": "チャイムが鳴るか鳴らないかのうちに、生徒たちは教室を飛び出したよ。",
+        "translation": "종이 울리기가 무섭게 학생들은 교실을 뛰쳐나갔어.",
+        "acceptedAnswers": ["かのうちに", "かの内に"],
+        "connectionHint": "동사 기본형 + か + 같은 동사 ない형 + ___",
+        "firstCharHint": "か〇〇〇〇"
+      },
+      {
+        "id": "n3-time-007-c2",
+        "sentenceWithBlank": "[布団|ふとん]に[入|はい]るか[入|はい]らない___、もうぐっすり[眠|ねむ]っちゃったみたいだね。",
+        "fullSentence": "[布団|ふとん]に[入|はい]るか[入|はい]らないかのうちに、もうぐっすり[眠|ねむ]っちゃったみたいだね。",
+        "ttsText": "布団に入るか入らないかのうちに、もうぐっすり眠っちゃったみたいだね。",
+        "translation": "이불에 들어가자마자 벌써 푹 잠들어 버린 모양이네.",
+        "acceptedAnswers": ["かのうちに", "かの内に"],
+        "connectionHint": "동사 기본형 + か + 같은 동사 ない형 + ___",
+        "firstCharHint": "か〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-007-m1",
+        "sentenceWithBlank": "[駅|えき]に[着|つ]いたか[着|つ]かない___、[電車|でんしゃ]が[発車|はっしゃ]してしまって[悔|くや]しい！",
+        "translation": "역에 도착하자마자 거의 동시에 전철이 출발해 버려서 너무 분해!",
+        "choices": ["最中に", "かのうちに", "あいだに", "たびに"],
+        "correctIndex": 1,
+        "explanation": "'着いたか着かない(도착했는지 안 했는지)'라는 대립 형태 뒤에 이어져 '거의 동시에'라는 뜻을 완성하는 표현은 'かのうちに'입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "鳴る",
+        "baseForm": "鳴る",
+        "reading": "なる",
+        "kanjiNote": "鳴(울 명)",
+        "pos": "5단동사(1류)",
+        "meaning": "(소리·종 등이) 울리다"
+      },
+      {
+        "surface": "飛び出した",
+        "baseForm": "飛び出す",
+        "reading": "とびだす",
+        "kanjiNote": "飛(날 비)·出(날 출)",
+        "pos": "5단동사(1류)",
+        "meaning": "뛰쳐나가다, 튀어나오다"
+      },
+      {
+        "surface": "布団",
+        "baseForm": "布団",
+        "reading": "ふとん",
+        "kanjiNote": "布(베 포)·団(둥글 단)",
+        "pos": "명사",
+        "meaning": "이불"
+      },
+      {
+        "surface": "ぐっすり",
+        "baseForm": "ぐっすり",
+        "reading": "ぐっすり",
+        "pos": "부사",
+        "meaning": "푹, 깊이 (잠든 모양)"
+      },
+      {
+        "surface": "発車",
+        "baseForm": "発車",
+        "reading": "はっしゃ",
+        "kanjiNote": "発(필 발)·車(수레 차)",
+        "pos": "명사",
+        "meaning": "발차, (열차·버스 등의) 출발"
+      },
+      {
+        "surface": "悔しい",
+        "baseForm": "悔しい",
+        "reading": "くやしい",
+        "kanjiNote": "悔(뉘우칠 회)",
+        "pos": "い형용사",
+        "meaning": "분하다, 억울하다, 아쉽다"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-008",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜て以来",
+    "meaning": "~한 이래로 줄곧",
+    "connection": "동사 て형 / 명사 + 以来",
+    "nuance": "과거의 어떤 시점·사건을 출발점으로 해서 지금까지 변함없이 같은 상태가 계속 이어지고 있음을 나타내요. 바로 어제·오늘의 아주 가까운 일보다는 어느 정도 시간이 흐른 일에 잘 어울려요.",
+    "similarGrammars": [
+      {
+        "expression": "〜てから",
+        "difference": "〜てから는 단순한 순서(~하고 나서)와 지속 모두에 쓰이지만, 〜て以来는 '그때 이후로 지금까지 내내 변함없이'라는 지속의 의미에만 쓰여요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-008-c1",
+        "sentenceWithBlank": "[大学|だいがく]を[卒業|そつぎょう]して___、[彼|かれ]とは[一度|いちど]も[会|あ]っていないんだよね。",
+        "fullSentence": "[大学|だいがく]を[卒業|そつぎょう]して[以来|いらい]、[彼|かれ]とは[一度|いちど]も[会|あ]っていないんだよね。",
+        "ttsText": "大学を卒業して以来、彼とは一度も会っていないんだよね。",
+        "translation": "대학을 졸업한 이래로 그와는 한 번도 만나지 못했거든.",
+        "acceptedAnswers": ["いらい", "以来"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "い〇〇"
+      },
+      {
+        "id": "n3-time-008-c2",
+        "sentenceWithBlank": "この[町|まち]に[引|ひ]っ[越|こ]してきて___、[毎朝|まいあさ][川沿|かわぞ]いをジョギングしています。",
+        "fullSentence": "この[町|まち]に[引|ひ]っ[越|こ]してきて[以来|いらい]、[毎朝|まいあさ][川沿|かわぞ]いをジョギングしています。",
+        "ttsText": "この町に引っ越してきて以来、毎朝川沿いをジョギングしています。",
+        "translation": "이 동네로 이사 온 이래로 매일 아침 강변을 조깅하고 있어요.",
+        "acceptedAnswers": ["いらい", "以来"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "い〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-008-m1",
+        "sentenceWithBlank": "[先月|せんげつ][風邪|かぜ]をひいて___、なんだか[喉|のど]の[調子|ちょうし]がずっとよくないんだ。",
+        "translation": "지난달에 감기에 걸린 이래로 왠지 목 상태가 줄곧 좋지 않아.",
+        "choices": ["最中に", "とたん", "以来", "ついでに"],
+        "correctIndex": 2,
+        "explanation": "동사 て형(ひいて) 뒤에 붙어 '그 시점 이후로 지금까지 줄곧' 상태가 지속되고 있음을 나타내는 '以来'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "卒業",
+        "baseForm": "卒業",
+        "reading": "そつぎょう",
+        "kanjiNote": "卒(마칠 졸)·業(업 업)",
+        "pos": "명사",
+        "meaning": "졸업"
+      },
+      {
+        "surface": "一度",
+        "baseForm": "一度",
+        "reading": "いちど",
+        "kanjiNote": "一(한 일)·度(법도 도)",
+        "pos": "명사",
+        "meaning": "한 번"
+      },
+      {
+        "surface": "引っ越して",
+        "baseForm": "引っ越す",
+        "reading": "ひっこす",
+        "kanjiNote": "引(끌 인)·越(넘을 월)",
+        "pos": "5단동사(1류)",
+        "meaning": "이사하다"
+      },
+      {
+        "surface": "川沿い",
+        "baseForm": "川沿い",
+        "reading": "かわぞい",
+        "kanjiNote": "川(내 천)·沿(따를 연)",
+        "pos": "명사",
+        "meaning": "강변, 강가"
+      },
+      {
+        "surface": "喉",
+        "baseForm": "喉",
+        "reading": "のど",
+        "kanjiNote": "喉(목구멍 후)",
+        "pos": "명사",
+        "meaning": "목, 목구멍"
+      },
+      {
+        "surface": "調子",
+        "baseForm": "調子",
+        "reading": "ちょうし",
+        "kanjiNote": "調(고를 조)·子(아들 자)",
+        "pos": "명사",
+        "meaning": "상태, 컨디션, 가락"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-009",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜をきっかけに",
+    "meaning": "~을 계기로 (삼아)",
+    "connection": "명사 / 동사 기본형+の·た형+こと + をきっかけに（して）",
+    "nuance": "어떤 사건이나 경험이 직접적인 전환점(동기)이 되어 새로운 습관, 변화, 행동을 시작하게 되었을 때 자주 쓰는 표현이에요.",
+    "similarGrammars": [
+      {
+        "expression": "〜て以来",
+        "difference": "〜て以来는 단순히 그 시점부터 상태가 이어짐을 말하지만, 〜をきっかけに는 '그 일이 방아쇠(동기)가 되어 변화가 시작되었다'는 인과적 전환점에 초점을 둬요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-009-c1",
+        "sentenceWithBlank": "[日本|にほん]のアニメ___、[日本語|にほんご]の[勉強|べんきょう]を[始|はじ]めたんだ。",
+        "fullSentence": "[日本|にほん]のアニメをきっかけに、[日本語|にほんご]の[勉強|べんきょう]を[始|はじ]めたんだ。",
+        "ttsText": "日本のアニメをきっかけに、日本語の勉強を始めたんだ。",
+        "translation": "일본 애니메이션을 계기로 일본어 공부를 시작했어.",
+        "acceptedAnswers": ["をきっかけに", "をきっかけにして", "を切っ掛けに"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "を〇〇〇〇〇"
+      },
+      {
+        "id": "n3-time-009-c2",
+        "sentenceWithBlank": "[入院|にゅういん]したこと___、[食生活|しょくせいかつ]をしっかり[見直|みなお]すことにしたよ。",
+        "fullSentence": "[入院|にゅういん]したことをきっかけに、[食生活|しょくせいかつ]をしっかり[見直|みなお]すことにしたよ。",
+        "ttsText": "入院したことをきっかけに、食生活をしっかり見直すことにしたよ。",
+        "translation": "입원한 일을 계기로 식생활을 제대로 돌아보기로 했어.",
+        "acceptedAnswers": ["をきっかけに", "をきっかけにして", "を切っ掛けに"],
+        "connectionHint": "동사 た형 + こと + ___",
+        "firstCharHint": "を〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-009-m1",
+        "sentenceWithBlank": "[共通|きょうつう]の[趣味|しゅみ]___、[二人|ふたり]はすっかり[仲良|なかよ]くなったらしいよ。",
+        "translation": "공통된 취미를 계기로 두 사람은 완전히 친해졌대.",
+        "choices": ["をきっかけに", "にわたって", "に際して", "最中に"],
+        "correctIndex": 0,
+        "explanation": "'공통 취미'가 두 사람이 친해지게 된 동기와 출발점이 되었으므로 '〜をきっかけに'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "入院",
+        "baseForm": "入院",
+        "reading": "にゅういん",
+        "kanjiNote": "入(들 입)·院(집 원)",
+        "pos": "명사",
+        "meaning": "입원"
+      },
+      {
+        "surface": "食生活",
+        "baseForm": "食生活",
+        "reading": "しょくせいかつ",
+        "kanjiNote": "食(먹을 식)·生(날 생)·活(살 활)",
+        "pos": "명사",
+        "meaning": "식생활"
+      },
+      {
+        "surface": "見直す",
+        "baseForm": "見直す",
+        "reading": "みなおす",
+        "kanjiNote": "見(볼 견)·直(고칠 직)",
+        "pos": "5단동사(1류)",
+        "meaning": "재검토하다, 다시 보다, 고쳐 보다"
+      },
+      {
+        "surface": "共通",
+        "baseForm": "共通",
+        "reading": "きょうつう",
+        "kanjiNote": "共(함께 공)·通(통할 통)",
+        "pos": "명사",
+        "meaning": "공통"
+      },
+      {
+        "surface": "趣味",
+        "baseForm": "趣味",
+        "reading": "しゅみ",
+        "kanjiNote": "趣(뜻 취)·味(맛 미)",
+        "pos": "명사",
+        "meaning": "취미"
+      },
+      {
+        "surface": "すっかり",
+        "baseForm": "すっかり",
+        "reading": "すっかり",
+        "pos": "부사",
+        "meaning": "완전히, 몽땅"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-010",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜を通じて",
+    "meaning": "~기간 내내 / ~을 통해서(매개·수단)",
+    "connection": "명사 + を通じて（〜を通して와 호환 가능）",
+    "nuance": "① '일 년 내내(一年を通じて)'처럼 전체 기간에 걸쳐 계속됨을 나타낼 때와, ② '친구를 통해서, 경험을 통해서'처럼 매개체·경로를 나타낼 때 두 가지 의미로 모두 활발히 쓰여요.",
+    "similarGrammars": [
+      {
+        "expression": "〜を通して",
+        "difference": "매개·수단이나 기간 전체를 나타낼 때 거의 바꿔 쓸 수 있지만, 구체적 수단에는 〜を通して가, 간접적 경로·전체 기간에는 〜を通じて가 조금 더 자주 쓰여요."
+      },
+      {
+        "expression": "〜にわたって",
+        "difference": "〜にわたって는 '3시간에 걸쳐, 전국에 걸쳐'처럼 시간이나 공간의 규모가 크고 길다는 점을 강조해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-010-c1",
+        "sentenceWithBlank": "この[島|しま]は[一年|いちねん]___[気候|きこう]が[穏|おだ]やかで、[過|す]ごしやすいですよ。",
+        "fullSentence": "この[島|しま]は[一年|いちねん]を[通|つう]じて[気候|きこう]が[穏|おだ]やかで、[過|す]ごしやすいですよ。",
+        "ttsText": "この島は一年を通じて気候が穏やかで、過ごしやすいですよ。",
+        "translation": "이 섬은 일 년 내내 기후가 온화해서 지내기 편해요.",
+        "acceptedAnswers": ["をつうじて", "を通じて", "をとおして", "を通して"],
+        "connectionHint": "기간 명사 + ___",
+        "firstCharHint": "を〇〇〇〇"
+      },
+      {
+        "id": "n3-time-010-c2",
+        "sentenceWithBlank": "ボランティア[活動|かつどう]___、[大切|たいせつ]な[仲間|なかま]に[出会|であ]えたんだ。",
+        "fullSentence": "ボランティア[活動|かつどう]を[通|つう]じて、[大切|たいせつ]な[仲間|なかま]に[出会|であ]えたんだ。",
+        "ttsText": "ボランティア活動を通じて、大切な仲間に出会えたんだ。",
+        "translation": "자원봉사 활동을 통해서 소중한 동료들을 만날 수 있었어.",
+        "acceptedAnswers": ["をつうじて", "を通じて", "をとおして", "を通して"],
+        "connectionHint": "명사 + ___",
+        "firstCharHint": "を〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-010-m1",
+        "sentenceWithBlank": "ここは[四季|しき]___[観光客|かんこうきゃく]が[絶|た]えない[人気|にんき]スポットなんだよ。",
+        "translation": "여기는 사계절 내내 관광객이 끊이지 않는 인기 명소야.",
+        "choices": ["を通じて", "とたんに", "ついでに", "て以来"],
+        "correctIndex": 0,
+        "explanation": "'四季(사계절)'라는 기간 명사 뒤에 붙어 '사계절 내내'라는 전체 기간을 나타내는 'を通じて'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "島",
+        "baseForm": "島",
+        "reading": "しま",
+        "kanjiNote": "島(섬 도)",
+        "pos": "명사",
+        "meaning": "섬"
+      },
+      {
+        "surface": "気候",
+        "baseForm": "気候",
+        "reading": "きこう",
+        "kanjiNote": "気(기운 기)·候(기후 후)",
+        "pos": "명사",
+        "meaning": "기후"
+      },
+      {
+        "surface": "穏やか",
+        "baseForm": "穏やか",
+        "reading": "おだやか",
+        "kanjiNote": "穏(평온할 온)",
+        "pos": "な형용사",
+        "meaning": "온화하다, 평온하다"
+      },
+      {
+        "surface": "仲間",
+        "baseForm": "仲間",
+        "reading": "なかま",
+        "kanjiNote": "仲(버금 중)·間(사이 간)",
+        "pos": "명사",
+        "meaning": "동료, 친구, 한패"
+      },
+      {
+        "surface": "観光客",
+        "baseForm": "観光客",
+        "reading": "かんこうきゃく",
+        "kanjiNote": "観(볼 관)·光(빛 광)·客(손 객)",
+        "pos": "명사",
+        "meaning": "관광객"
+      },
+      {
+        "surface": "絶えない",
+        "baseForm": "絶える",
+        "reading": "たえる",
+        "kanjiNote": "絶(끊을 절)",
+        "pos": "1단동사(2류)",
+        "meaning": "끊어지다, 끊기다"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-011",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜にわたって",
+    "meaning": "~에 걸쳐서 (긴 시간·넓은 범위)",
+    "connection": "기간·범위·횟수 명사 + にわたって（명사 수식 시 〜にわたる + 명사）",
+    "nuance": "시간이 꽤 길거나 장소·규모가 광범위할 때 '그토록 긴 기간/넓은 범위에 걸쳐'라는 규모감을 강조해요. 뉴스나 격식 있는 설명에서도 자주 들을 수 있어요.",
+    "similarGrammars": [
+      {
+        "expression": "〜を通じて",
+        "difference": "〜を通じて는 정해진 한 주기(1년, 평생 등) 동안 처음부터 끝까지임을 나타내고, 〜にわたって는 기간이나 범위의 길이·규모가 상당함을 강조해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-011-c1",
+        "sentenceWithBlank": "[手術|しゅじゅつ]は[五時間|ごじかん]___[行|おこな]われ、[無事|ぶじ]に[成功|せいこう]しました。",
+        "fullSentence": "[手術|しゅじゅつ]は[五時間|ごじかん]にわたって[行|おこな]われ、[無事|ぶじ]に[成功|せいこう]しました。",
+        "ttsText": "手術は五時間にわたって行われ、無事に成功しました。",
+        "translation": "수술은 5시간에 걸쳐 진행되었고 무사히 성공했습니다.",
+        "acceptedAnswers": ["にわたって", "に渡って", "に亘って"],
+        "connectionHint": "시간·범위 명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-time-011-c2",
+        "sentenceWithBlank": "[三日間|みっかかん]___[開催|かいさい]されたお[祭|まつ]りも、いよいよ[今日|きょう]で[終|お]わりだね。",
+        "fullSentence": "[三日間|みっかかん]にわたって[開催|かいさい]されたお[祭|まつ]りも、いよいよ[今日|きょう]で[終|お]わりだね。",
+        "ttsText": "三日間にわたって開催されたお祭りも、いよいよ今日で終わりだね。",
+        "translation": "3일간에 걸쳐 개최된 축제도 드디어 오늘로 끝이네.",
+        "acceptedAnswers": ["にわたって", "に渡って", "に亘って"],
+        "connectionHint": "기간 명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-011-m1",
+        "sentenceWithBlank": "[台風|たいふう]の[影響|えいきょう]で、[広|ひろ]い[範囲|はんい]___[大雨|おおあめ]が[降|ふ]り[続|つづ]いています。",
+        "translation": "태풍의 영향으로 넓은 범위에 걸쳐 폭우가 계속 내리고 있습니다.",
+        "choices": ["をきっかけに", "ついでに", "にわたって", "に際して"],
+        "correctIndex": 2,
+        "explanation": "'広い範囲(넓은 범위)'라는 공간적 범위 명사 뒤에 붙어 '~에 걸쳐서'를 나타내는 'にわたって'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "手術",
+        "baseForm": "手術",
+        "reading": "しゅじゅつ",
+        "kanjiNote": "手(손 수)·術(재주 술)",
+        "pos": "명사",
+        "meaning": "수술"
+      },
+      {
+        "surface": "無事に",
+        "baseForm": "無事",
+        "reading": "ぶじ",
+        "kanjiNote": "無(없을 무)·事(일 사)",
+        "pos": "な형용사",
+        "meaning": "무사함, 별일 없음"
+      },
+      {
+        "surface": "開催",
+        "baseForm": "開催",
+        "reading": "かいさい",
+        "kanjiNote": "開(열 개)·催(재촉할 최)",
+        "pos": "명사",
+        "meaning": "개최"
+      },
+      {
+        "surface": "いよいよ",
+        "baseForm": "いよいよ",
+        "reading": "いよいよ",
+        "pos": "부사",
+        "meaning": "드디어, 마침내"
+      },
+      {
+        "surface": "影響",
+        "baseForm": "影響",
+        "reading": "えいきょう",
+        "kanjiNote": "影(그림자 영)·響(울릴 향)",
+        "pos": "명사",
+        "meaning": "영향"
+      },
+      {
+        "surface": "範囲",
+        "baseForm": "範囲",
+        "reading": "はんい",
+        "kanjiNote": "範(법 범)·囲(에워쌀 위)",
+        "pos": "명사",
+        "meaning": "범위"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-012",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜に際して",
+    "meaning": "~에 즈음하여, ~할 때에",
+    "connection": "동사 기본형 / 동작성 명사 + に際して（명사 수식 시 〜に際しての + 명사）",
+    "nuance": "입학, 출국, 신청, 개업처럼 인생의 중요한 고비나 공식적인 절차를 앞두고 있을 때 쓰는 격식 있는 표현이에요. 가벼운 일상 동작(밥 먹을 때 등)에는 쓰지 않아요!",
+    "similarGrammars": [
+      {
+        "expression": "〜にあたって",
+        "difference": "거의 비슷하게 격식 있는 자리에서 쓰이지만, 〜にあたって는 새로운 도전이나 특별한 사업을 시작하며 '마음가짐·준비'를 말할 때 더욱 자주 쓰여요."
+      },
+      {
+        "expression": "〜ときに",
+        "difference": "〜ときに는 일상적인 모든 때에 쓸 수 있는 일반 표현이고, 〜に際して는 공식 안내문이나 인사말에 어울리는 정중한 표현이에요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-012-c1",
+        "sentenceWithBlank": "お[申|もう]し[込|こ]み___、こちらの[注意事項|ちゅういじこう]をかならずお[読|よ]みください。",
+        "fullSentence": "お[申|もう]し[込|こ]みに[際|さい]して、こちらの[注意事項|ちゅういじこう]をかならずお[読|よ]みください。",
+        "ttsText": "お申し込みに際して、こちらの注意事項をかならずお読みください。",
+        "translation": "신청하실 때에 이쪽 주의 사항을 반드시 읽어 주십시오.",
+        "acceptedAnswers": ["にさいして", "に際して", "にさいし", "に際し"],
+        "connectionHint": "동작성 명사 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      },
+      {
+        "id": "n3-time-012-c2",
+        "sentenceWithBlank": "[留学|りゅうがく]する___、[先生|せんせい]から[温|あたた]かい[励|はげ]ましの[言葉|ことば]をもらったよ。",
+        "fullSentence": "[留学|りゅうがく]するに[際|さい]して、[先生|せんせい]から[温|あたた]かい[励|はげ]ましの[言葉|ことば]をもらったよ。",
+        "ttsText": "留学するに際して、先生から温かい励ましの言葉をもらったよ。",
+        "translation": "유학 가는 데 즈음하여 선생님께 따뜻한 격려의 말씀을 받았어.",
+        "acceptedAnswers": ["にさいして", "に際して", "にさいし", "に際し"],
+        "connectionHint": "동사 기본형 + ___",
+        "firstCharHint": "に〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-012-m1",
+        "sentenceWithBlank": "[新|あたら]しいプロジェクトを[始|はじ]める___、[全員|ぜんいん]で[目標|もくひょう]を[確認|かくにん]しましょう。",
+        "translation": "새로운 프로젝트를 시작함에 즈음하여 전원이 목표를 확인합시다.",
+        "choices": ["最中に", "に際して", "とたんに", "うちに"],
+        "correctIndex": 1,
+        "explanation": "새 프로젝트 시작이라는 공식적이고 중요한 시점을 앞두고 준비·확인을 하는 맥락이므로 '동사 기본형 + に際して'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "お申し込み",
+        "baseForm": "申し込み",
+        "reading": "もうしこみ",
+        "kanjiNote": "申(아뢸 신)·込(넣을 입)",
+        "pos": "명사",
+        "meaning": "신청"
+      },
+      {
+        "surface": "注意事項",
+        "baseForm": "注意事項",
+        "reading": "ちゅういじこう",
+        "kanjiNote": "注(부을 주)·意(뜻 의)·事(일 사)·項(항목 항)",
+        "pos": "명사",
+        "meaning": "주의 사항"
+      },
+      {
+        "surface": "留学",
+        "baseForm": "留学",
+        "reading": "りゅうがく",
+        "kanjiNote": "留(머무를 류)·学(배울 학)",
+        "pos": "명사",
+        "meaning": "유학"
+      },
+      {
+        "surface": "励まし",
+        "baseForm": "励まし",
+        "reading": "はげまし",
+        "kanjiNote": "励(힘쓸 려)",
+        "pos": "명사",
+        "meaning": "격려"
+      },
+      {
+        "surface": "目標",
+        "baseForm": "目標",
+        "reading": "もくひょう",
+        "kanjiNote": "目(눈 목)·標(표할 표)",
+        "pos": "명사",
+        "meaning": "목표"
+      },
+      {
+        "surface": "確認",
+        "baseForm": "確認",
+        "reading": "かくにん",
+        "kanjiNote": "確(굳을 확)·認(알 인)",
+        "pos": "명사",
+        "meaning": "확인"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-013",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜たところ",
+    "meaning": "~해 보았더니 (직후에 알게 된 결과)",
+    "connection": "동사 た형 + ところ",
+    "nuance": "어떤 행동을 실제로 해 본 결과 새로운 사실을 알게 되었거나 예상 밖의 반응이 돌아왔을 때 써요. 뒤절도 이미 일어난 과거형(〜た)으로 끝나는 경우가 대부분이에요.",
+    "similarGrammars": [
+      {
+        "expression": "〜たら",
+        "difference": "〜たら도 '~했더니'라는 뜻이 있지만 회화 전반과 가정 조건에 폭넓게 쓰이고, 〜たところ는 '시도해 본 결과 ~였다'는 사실 보고의 뉘앙스가 깔끔해요."
+      },
+      {
+        "expression": "〜たばかり",
+        "difference": "〜たばかり는 '방금 막 ~했다'는 완료 직후의 상태를 나타내며 접속사처럼 뒤절의 결과를 이끌지 않아요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-013-c1",
+        "sentenceWithBlank": "[先輩|せんぱい]に[相談|そうだん]してみた___、すごくいいアドバイスをもらえたよ。",
+        "fullSentence": "[先輩|せんぱい]に[相談|そうだん]してみたところ、すごくいいアドバイスをもらえたよ。",
+        "ttsText": "先輩に相談してみたところ、すごくいいアドバイスをもらえたよ。",
+        "translation": "선배에게 상담해 봤더니 엄청 좋은 조언을 받을 수 있었어.",
+        "acceptedAnswers": ["ところ"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "と〇〇"
+      },
+      {
+        "id": "n3-time-013-c2",
+        "sentenceWithBlank": "[駅|えき]に[電話|でんわ]して[確|たし]かめた___、[忘|わす]れ[物|もの]が[無事|ぶじ]に[見|み]つかりました。",
+        "fullSentence": "[駅|えき]に[電話|でんわ]して[確|たし]かめたところ、[忘|わす]れ[物|もの]が[無事|ぶじ]に[見|み]つかりました。",
+        "ttsText": "駅に電話して確かめたところ、忘れ物が無事に見つかりました。",
+        "translation": "역에 전화해서 확인해 보았더니 분실물이 무사히 발견되었습니다.",
+        "acceptedAnswers": ["ところ"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "と〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-013-m1",
+        "sentenceWithBlank": "[新|あたら]しいパン[屋|や]さんに[行|い]ってみた___、[人気|にんき]すぎてすでに[売|う]り[切|き]れだったよ。",
+        "translation": "새로 생긴 빵집에 가 봤더니 너무 인기가 많아서 벌써 매진이었어.",
+        "choices": ["うちに", "たびに", "最中に", "ところ"],
+        "correctIndex": 3,
+        "explanation": "'行ってみた(가 보았다)'라는 실제 행동의 결과로 알게 된 사실(매진이었다)이 뒤에 이어지므로 '동사 た형 + ところ'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "先輩",
+        "baseForm": "先輩",
+        "reading": "せんぱい",
+        "kanjiNote": "先(먼저 선)·輩(무리 배)",
+        "pos": "명사",
+        "meaning": "선배"
+      },
+      {
+        "surface": "相談",
+        "baseForm": "相談",
+        "reading": "そうだん",
+        "kanjiNote": "相(서로 상)·談(말씀 담)",
+        "pos": "명사",
+        "meaning": "상담, 상의"
+      },
+      {
+        "surface": "確かめた",
+        "baseForm": "確かめる",
+        "reading": "たしかめる",
+        "kanjiNote": "確(굳을 확)",
+        "pos": "1단동사(2류)",
+        "meaning": "확인하다"
+      },
+      {
+        "surface": "忘れ物",
+        "baseForm": "忘れ物",
+        "reading": "わすれもの",
+        "kanjiNote": "忘(잊을 망)·物(물건 물)",
+        "pos": "명사",
+        "meaning": "분실물, 두고 온 물건"
+      },
+      {
+        "surface": "すでに",
+        "baseForm": "すでに",
+        "reading": "すでに",
+        "pos": "부사",
+        "meaning": "이미, 벌써"
+      },
+      {
+        "surface": "売り切れ",
+        "baseForm": "売り切れ",
+        "reading": "うりきれ",
+        "kanjiNote": "売(팔 매)·切(끊을 절)",
+        "pos": "명사",
+        "meaning": "매진, 품절"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-014",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜たとたん",
+    "meaning": "~한 순간 바로",
+    "connection": "동사 た형 + とたん",
+    "nuance": "'〜とたん（に）'에서 조사 'に'를 생략한 형태로, 일상 구어에서 '막 ~한 그 찰나에 곧장!'이라는 생생한 현장감과 순간적인 신체·상황 변화를 전할 때 정말 많이 써요.",
+    "similarGrammars": [
+      {
+        "expression": "〜たところ",
+        "difference": "〜たところ는 어떤 시도를 해 본 뒤 알게 된 결과를 차분히 설명하고, 〜たとたん은 동작을 한 그 찰나에 벌어진 즉각적·반사적 반응에 초점을 맞춰요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-014-c1",
+        "sentenceWithBlank": "[急|きゅう]に[立|た]ち[上|あ]がった___、めまいがしてふらついちゃったよ。",
+        "fullSentence": "[急|きゅう]に[立|た]ち[上|あ]がったとたん、めまいがしてふらついちゃったよ。",
+        "ttsText": "急に立ち上がったとたん、めまいがしてふらついちゃったよ。",
+        "translation": "갑자기 일어선 순간 바로 현기증이 나서 휘청거려 버렸어.",
+        "acceptedAnswers": ["とたん", "とたんに", "途端", "途端に"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "と〇〇"
+      },
+      {
+        "id": "n3-time-014-c2",
+        "sentenceWithBlank": "お[酒|さけ]を[一口|ひとくち][飲|の]んだ___、[顔|かお]が[真|ま]っ[赤|か]になっちゃったね。",
+        "fullSentence": "お[酒|さけ]を[一口|ひとくち][飲|の]んだとたん、[顔|かお]が[真|ま]っ[赤|か]になっちゃったね。",
+        "ttsText": "お酒を一口飲んだとたん、顔が真っ赤になっちゃったね。",
+        "translation": "술을 한 모금 마신 순간 바로 얼굴이 새빨개져 버렸네.",
+        "acceptedAnswers": ["とたん", "とたんに", "途端", "途端に"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "と〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-014-m1",
+        "sentenceWithBlank": "[外|そと]に[出|で]た___、[大粒|おおつぶ]の[雨|あめ]がザーッと[降|ふ]り[出|だ]したんだ。",
+        "translation": "밖에 나간 순간 바로 굵은 빗방울이 쏴아 하고 쏟아지기 시작했어.",
+        "choices": ["うちに", "とたん", "たびに", "ついでに"],
+        "correctIndex": 1,
+        "explanation": "동사 た형(出た) 뒤에 연결되어 밖에 나간 바로 그 순간 우연히 비가 쏟아졌음을 나타내는 'とたん'이 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "急に",
+        "baseForm": "急",
+        "reading": "きゅう",
+        "kanjiNote": "急(급할 급)",
+        "pos": "な형용사",
+        "meaning": "갑작스러움, 급함"
+      },
+      {
+        "surface": "立ち上がった",
+        "baseForm": "立ち上がる",
+        "reading": "たちあがる",
+        "kanjiNote": "立(설 립)·上(오를 상)",
+        "pos": "5단동사(1류)",
+        "meaning": "일어서다, 자리에서 일어나다"
+      },
+      {
+        "surface": "めまい",
+        "baseForm": "めまい",
+        "reading": "めまい",
+        "pos": "명사",
+        "meaning": "현기증, 어지럼증"
+      },
+      {
+        "surface": "一口",
+        "baseForm": "一口",
+        "reading": "ひとくち",
+        "kanjiNote": "一(한 일)·口(입 구)",
+        "pos": "명사",
+        "meaning": "한 입, 한 모금"
+      },
+      {
+        "surface": "真っ赤",
+        "baseForm": "真っ赤",
+        "reading": "まっか",
+        "kanjiNote": "真(참 진)·赤(붉을 적)",
+        "pos": "な형용사",
+        "meaning": "새빨감"
+      },
+      {
+        "surface": "大粒",
+        "baseForm": "大粒",
+        "reading": "おおつぶ",
+        "kanjiNote": "大(클 대)·粒(알 립)",
+        "pos": "명사",
+        "meaning": "굵은 알갱이, 굵은 방울"
+      }
+    ]
+  },
+  {
+    "id": "n3-time-015",
+    "level": "N3",
+    "categoryId": "time",
+    "expression": "〜てからでないと",
+    "meaning": "~하고 나서가 아니면 (~할 수 없다)",
+    "connection": "동사 て형 + からでないと（회화에서는 〜てからじゃないと도 흔함）",
+    "nuance": "먼저 앞의 단계를 반드시 거쳐야만 다음 일을 할 수 있다는 '필수 선행 조건'을 강조해요. 뒤절에는 반드시 부정 표현(〜できない, 〜わからない, 〜だめだ 등)이 호응해요!",
+    "similarGrammars": [
+      {
+        "expression": "〜てからでなければ",
+        "difference": "뜻과 용법은 거의 같으며, 〜てからでないと가 일상 대화에서 훨씬 자연스럽고 부드럽게 쓰여요."
+      },
+      {
+        "expression": "〜ないことには",
+        "difference": "〜ないことには는 조건 자체(~하지 않고서는)를 강조하고, 〜てからでないと는 '선후 순서(먼저 이것을 끝내고 나서야)'를 더 뚜렷하게 강조해요."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-time-015-c1",
+        "sentenceWithBlank": "[実物|じつぶつ]を[見|み]て___、[買|か]うかどうかは[決|き]められないなあ。",
+        "fullSentence": "[実物|じつぶつ]を[見|み]てからでないと、[買|か]うかどうかは[決|き]められないなあ。",
+        "ttsText": "実物を見てからでないと、買うかどうかは決められないなあ。",
+        "translation": "실물을 보고 나서가 아니면 살지 말지는 결정할 수 없겠는데.",
+        "acceptedAnswers": ["からでないと", "からじゃないと"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "か〇〇〇〇〇"
+      },
+      {
+        "id": "n3-time-015-c2",
+        "sentenceWithBlank": "[店長|てんちょう]に[確認|かくにん]して___、[正確|せいかく]なお[返事|へんじ]ができません。",
+        "fullSentence": "[店長|てんちょう]に[確認|かくにん]してからでないと、[正確|せいかく]なお[返事|へんじ]ができません。",
+        "ttsText": "店長に確認してからでないと、正確なお返事ができません。",
+        "translation": "점장님께 확인하고 나서가 아니면 정확한 답변을 드릴 수 없습니다.",
+        "acceptedAnswers": ["からでないと", "からじゃないと"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "か〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-time-015-m1",
+        "sentenceWithBlank": "[二十歳|はたち]になって___、お[酒|さけ]やタバコは[買|か]えないんだよ。",
+        "translation": "스무 살이 되고 나서가 아니면 술이나 담배는 살 수 없는 거야.",
+        "choices": ["て以来", "とたんに", "からでないと", "ついでに"],
+        "correctIndex": 2,
+        "explanation": "뒤절에 '買えない(살 수 없다)'라는 부정 가능 표현이 호응하며 '먼저 스무 살이 된 후에야 가능하다'는 필수 선행 순서를 나타내므로 'からでないと'가 정답입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "実物",
+        "baseForm": "実物",
+        "reading": "じつぶつ",
+        "kanjiNote": "実(열매 실)·物(물건 물)",
+        "pos": "명사",
+        "meaning": "실물"
+      },
+      {
+        "surface": "決められない",
+        "baseForm": "決める",
+        "reading": "きめる",
+        "kanjiNote": "決(결단할 결)",
+        "pos": "1단동사(2류)",
+        "meaning": "정하다, 결정하다"
+      },
+      {
+        "surface": "店長",
+        "baseForm": "店長",
+        "reading": "てんちょう",
+        "kanjiNote": "店(가게 점)·長(어른 장)",
+        "pos": "명사",
+        "meaning": "점장, 매니저"
+      },
+      {
+        "surface": "正確",
+        "baseForm": "正確",
+        "reading": "せいかく",
+        "kanjiNote": "正(바를 정)·確(굳을 확)",
+        "pos": "な형용사",
+        "meaning": "정확함"
+      },
+      {
+        "surface": "お返事",
+        "baseForm": "返事",
+        "reading": "へんじ",
+        "kanjiNote": "返(돌려줄 반)·事(일 사)",
+        "pos": "명사",
+        "meaning": "대답, 답장"
+      },
+      {
+        "surface": "二十歳",
+        "baseForm": "二十歳",
+        "reading": "はたち",
+        "kanjiNote": "二(두 이)·十(열 십)·歳(해 세)",
+        "pos": "명사",
+        "meaning": "스무 살"
+      }
+    ]
+  }
+]

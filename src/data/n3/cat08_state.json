@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "n3-state-001",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜まま",
+    "meaning": "~한 채로, ~한 상태 그대로",
+    "connection": "동사 た형·ない형 / い형용사 기본형 / な형용사+な / 명사+の + まま",
+    "nuance": "어떤 상태가 변하지 않고 그대로 유지된 채 다른 일이 일어나는 것을 나타낸다. 본래 해야 할 일(끄기, 벗기 등)을 하지 않은 아쉬움·의외성이 담기는 경우가 많다.",
+    "similarGrammars": [
+      {
+        "expression": "〜っぱなし",
+        "difference": "'〜っぱなし'는 해야 할 일을 안 하고 방치한 부주의·비난의 뉘앙스가 강하고, '〜まま'는 상태 유지 자체를 중립적으로 말할 수 있으며 명사·형용사에도 붙는다."
+      },
+      {
+        "expression": "〜ずに",
+        "difference": "'〜ずに'는 '~하지 않고'라는 동작의 부정 수식이고, '〜まま'는 어떤 상태가 계속 유지됨을 뜻한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-001-c1",
+        "sentenceWithBlank": "[電気|でんき]をつけた___[寝|ね]ちゃってたみたい。",
+        "fullSentence": "[電気|でんき]をつけたまま[寝|ね]ちゃってたみたい。",
+        "ttsText": "電気をつけたまま寝ちゃってたみたい。",
+        "translation": "불을 켠 채로 자 버렸나 봐.",
+        "acceptedAnswers": ["まま"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "ま〇"
+      },
+      {
+        "id": "n3-state-001-c2",
+        "sentenceWithBlank": "[靴|くつ]を[履|は]いた___[家|いえ]に[上|あ]がらないでよ！",
+        "fullSentence": "[靴|くつ]を[履|は]いたまま[家|いえ]に[上|あ]がらないでよ！",
+        "ttsText": "靴を履いたまま家に上がらないでよ！",
+        "translation": "신발 신은 채로 집에 올라오지 마!",
+        "acceptedAnswers": ["まま"],
+        "connectionHint": "동사 た형 + ___",
+        "firstCharHint": "ま〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-001-m1",
+        "sentenceWithBlank": "この[街|まち]は[昔|むかし]の___で、[何|なに]も[変|か]わっていないね。",
+        "translation": "이 동네는 옛날 그대로여서 아무것도 변하지 않았네.",
+        "choices": ["まま", "っぱなし", "かけ", "つつ"],
+        "correctIndex": 0,
+        "explanation": "명사 '昔' 뒤에 'の'를 붙여 '옛날 그대로'라는 상태 유지를 나타내는 'まま'가 정답이다. 'っぱなし'와 'かけ'는 동사 ます형에만 접속하고, 'つつ'도 동사에 붙는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "電気",
+        "baseForm": "電気",
+        "reading": "でんき",
+        "kanjiNote": "電(번개 전)·気(기운 기)",
+        "pos": "명사",
+        "meaning": "전기, 전등"
+      },
+      {
+        "surface": "寝ちゃって",
+        "baseForm": "寝る",
+        "reading": "ねる",
+        "kanjiNote": "寝(잘 침)",
+        "pos": "1단동사(2류)",
+        "meaning": "자다"
+      },
+      {
+        "surface": "靴",
+        "baseForm": "靴",
+        "reading": "くつ",
+        "kanjiNote": "靴(신 화)",
+        "pos": "명사",
+        "meaning": "신발"
+      },
+      {
+        "surface": "履いた",
+        "baseForm": "履く",
+        "reading": "はく",
+        "kanjiNote": "履(신 리)",
+        "pos": "5단동사(1류)",
+        "meaning": "(신발·바지를) 신다, 입다"
+      },
+      {
+        "surface": "上がらない",
+        "baseForm": "上がる",
+        "reading": "あがる",
+        "kanjiNote": "上(위 상)",
+        "pos": "5단동사(1류)",
+        "meaning": "(집 안으로) 올라가다, 오르다"
+      },
+      {
+        "surface": "街",
+        "baseForm": "街",
+        "reading": "まち",
+        "kanjiNote": "街(거리 가)",
+        "pos": "명사",
+        "meaning": "동네, 거리"
+      },
+      {
+        "surface": "昔",
+        "baseForm": "昔",
+        "reading": "むかし",
+        "kanjiNote": "昔(예 석)",
+        "pos": "명사",
+        "meaning": "옛날"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-002",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜っぱなし",
+    "meaning": "~한 채로 방치하다 (부주의)",
+    "connection": "동사 ます형 어간 + っぱなし",
+    "nuance": "해야 할 일을 하지 않고 그대로 내버려 두는 부주의·무신경함에 대한 비난이나 반성을 나타낸다. 또한 '立ちっぱなし(계속 서 있음)'처럼 같은 동작이 계속되어 힘들다는 의미로도 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜まま",
+        "difference": "'〜まま'는 중립적인 상태 유지이지만, '〜っぱなし'는 '내버려 둬서 좋지 않다'는 부정적 평가가 거의 항상 따른다."
+      },
+      {
+        "expression": "〜きる",
+        "difference": "'〜きる'는 끝까지 완전히 다 한다는 뜻으로 '〜っぱなし'와는 전혀 다른 의미이므로 혼동하지 말자."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-002-c1",
+        "sentenceWithBlank": "[水|みず]を[出|だ]し___にしてない？もったいないよ。",
+        "fullSentence": "[水|みず]を[出|だ]しっぱなしにしてない？もったいないよ。",
+        "ttsText": "水を出しっぱなしにしてない？もったいないよ。",
+        "translation": "물을 틀어 놓은 채로 두고 있지 않아? 아깝잖아.",
+        "acceptedAnswers": ["っぱなし"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "っ〇〇〇"
+      },
+      {
+        "sentenceWithBlank": "[電車|でんしゃ]がすごく[混|こ]んでて、[一時間|いちじかん]ずっと[立|た]ち___だったよ。",
+        "id": "n3-state-002-c2",
+        "fullSentence": "[電車|でんしゃ]がすごく[混|こ]んでて、[一時間|いちじかん]ずっと[立|た]ちっぱなしだったよ。",
+        "ttsText": "電車がすごく混んでて、一時間ずっと立ちっぱなしだったよ。",
+        "translation": "전철이 엄청 붐벼서 한 시간 내내 계속 서 있었어.",
+        "acceptedAnswers": ["っぱなし"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "っ〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-002-m1",
+        "sentenceWithBlank": "[弟|おとうと]は[脱|ぬ]いだ[服|ふく]を[脱|ぬ]ぎ___にして、すぐ[遊|あそ]びに[行|い]っちゃうんだから。",
+        "translation": "동생은 벗은 옷을 벗어 던진 채 내버려 두고 바로 놀러 가 버리니까 말이야.",
+        "choices": ["っぱなし", "まま", "かけ", "ばかり"],
+        "correctIndex": 0,
+        "explanation": "동사 ます형 어간 '脱ぎ'에 바로 붙어 '정리하지 않고 방치한 부주의'를 나타내는 'っぱなし'가 정답이다. 'まま'는 '脱いだまま'처럼 た형에 붙는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "水",
+        "baseForm": "水",
+        "reading": "みず",
+        "kanjiNote": "水(물 수)",
+        "pos": "명사",
+        "meaning": "물"
+      },
+      {
+        "surface": "出し",
+        "baseForm": "出す",
+        "reading": "だす",
+        "kanjiNote": "出(날 출)",
+        "pos": "5단동사(1류)",
+        "meaning": "(물 등을) 내다, 틀다"
+      },
+      {
+        "surface": "混んでて",
+        "baseForm": "混む",
+        "reading": "こむ",
+        "kanjiNote": "混(섞을 혼)",
+        "pos": "5단동사(1류)",
+        "meaning": "붐비다"
+      },
+      {
+        "surface": "立ち",
+        "baseForm": "立つ",
+        "reading": "たつ",
+        "kanjiNote": "立(설 립)",
+        "pos": "5단동사(1류)",
+        "meaning": "서다"
+      },
+      {
+        "surface": "弟",
+        "baseForm": "弟",
+        "reading": "おとうと",
+        "kanjiNote": "弟(아우 제)",
+        "pos": "명사",
+        "meaning": "남동생"
+      },
+      {
+        "surface": "脱いだ",
+        "baseForm": "脱ぐ",
+        "reading": "ぬぐ",
+        "kanjiNote": "脱(벗을 탈)",
+        "pos": "5단동사(1류)",
+        "meaning": "벗다"
+      },
+      {
+        "surface": "遊び",
+        "baseForm": "遊ぶ",
+        "reading": "あそぶ",
+        "kanjiNote": "遊(놀 유)",
+        "pos": "5단동사(1류)",
+        "meaning": "놀다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-003",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜かける",
+    "meaning": "~하다 말다, 막 ~하려던 참이다",
+    "connection": "동사 ます형 어간 + かける（かけだ／かけの + 명사）",
+    "nuance": "동작을 시작했지만 끝내지 못하고 중단된 상태, 또는 동작이 막 시작되려는 직전을 나타낸다. 'かけの + 명사(먹다 만 ~)' 형태로도 자주 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜きる",
+        "difference": "'〜きる'는 끝까지 다 마치는 완료, '〜かける'는 도중에 멈춘 미완 상태를 나타내 정반대 의미다."
+      },
+      {
+        "expression": "〜ようとする",
+        "difference": "'〜ようとする'는 의지적으로 시도하는 행동 자체를 뜻하지만, '〜かける'는 동작이 중간쯤 진행되다 멈춘 상태를 객관적으로 서술한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-003-c1",
+        "sentenceWithBlank": "[読|よ]み___の[本|ほん]が[机|つくえ]の[上|うえ]に[置|お]いたままだよ。",
+        "fullSentence": "[読|よ]みかけの[本|ほん]が[机|つくえ]の[上|うえ]に[置|お]いたままだよ。",
+        "ttsText": "読みかけの本が机の上に置いたままだよ。",
+        "translation": "읽다 만 책이 책상 위에 그대로 놓여 있어.",
+        "acceptedAnswers": ["かけ"],
+        "connectionHint": "동사 ます형 어간 + ___ + の + 명사",
+        "firstCharHint": "か〇"
+      },
+      {
+        "id": "n3-state-003-c2",
+        "sentenceWithBlank": "[何|なに]か[言|い]い___たけど、やっぱりやめておいたの。",
+        "fullSentence": "[何|なに]か[言|い]いかけたけど、やっぱりやめておいたの。",
+        "ttsText": "何か言いかけたけど、やっぱりやめておいたの。",
+        "translation": "뭔가 말하려다 말았는데, 역시 그만뒀어.",
+        "acceptedAnswers": ["かけ"],
+        "connectionHint": "동사 ます형 어간 + ___ + た",
+        "firstCharHint": "か〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-003-m1",
+        "sentenceWithBlank": "[飲|の]み___のコーヒーが[冷|さ]めちゃったから、[淹|い]れ[直|なお]そうかな。",
+        "translation": "마시다 만 커피가 식어 버렸으니까 다시 내릴까.",
+        "choices": ["かけ", "っぱなし", "ばかり", "きれ"],
+        "correctIndex": 0,
+        "explanation": "'마시다 만 ~'는 '飲みかけの + 명사' 형태로 나타낸다. 'っぱなし'는 'の + 명사'로 수식하지 않고, 'きれ'는 의미가 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "読み",
+        "baseForm": "読む",
+        "reading": "よむ",
+        "kanjiNote": "読(읽을 독)",
+        "pos": "5단동사(1류)",
+        "meaning": "읽다"
+      },
+      {
+        "surface": "本",
+        "baseForm": "本",
+        "reading": "ほん",
+        "kanjiNote": "本(근본 본)",
+        "pos": "명사",
+        "meaning": "책"
+      },
+      {
+        "surface": "机",
+        "baseForm": "机",
+        "reading": "つくえ",
+        "kanjiNote": "机(책상 궤)",
+        "pos": "명사",
+        "meaning": "책상"
+      },
+      {
+        "surface": "言い",
+        "baseForm": "言う",
+        "reading": "いう",
+        "kanjiNote": "言(말씀 언)",
+        "pos": "5단동사(1류)",
+        "meaning": "말하다"
+      },
+      {
+        "surface": "冷めちゃった",
+        "baseForm": "冷める",
+        "reading": "さめる",
+        "kanjiNote": "冷(찰 냉)",
+        "pos": "1단동사(2류)",
+        "meaning": "식다"
+      },
+      {
+        "surface": "淹れ直そう",
+        "baseForm": "淹れ直す",
+        "reading": "いれなおす",
+        "kanjiNote": "淹(담글 엄)·直(곧을 직)",
+        "pos": "5단동사(1류)",
+        "meaning": "(차·커피를) 다시 내리다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-004",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜きる",
+    "meaning": "끝까지 다 ~하다, 완전히 ~하다",
+    "connection": "동사 ます형 어간 + きる",
+    "nuance": "동작을 끝까지 마치거나 남김없이 다 해냄을 나타낸다. 또 '疲れきる(녹초가 되다)', '信じきる(철석같이 믿다)'처럼 상태가 극한에 달했음을 말할 때도 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜きれない",
+        "difference": "'〜きる'의 가능 부정형으로, 양이 많거나 정도가 커서 끝까지 다 할 수 없다는 뜻이다."
+      },
+      {
+        "expression": "〜かける",
+        "difference": "'〜かける'는 하다 만 미완 상태, '〜きる'는 끝까지 마친 완료 상태로 정반대다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-004-c1",
+        "sentenceWithBlank": "この[厚|あつ]い[本|ほん]を[一日|いちにち]で[読|よ]み___なんて、すごいね！",
+        "fullSentence": "この[厚|あつ]い[本|ほん]を[一日|いちにち]で[読|よ]みきるなんて、すごいね！",
+        "ttsText": "この厚い本を一日で読みきるなんて、すごいね！",
+        "translation": "이 두꺼운 책을 하루 만에 다 읽어내다니, 대단하네!",
+        "acceptedAnswers": ["きる", "切る"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "き〇"
+      },
+      {
+        "id": "n3-state-004-c2",
+        "sentenceWithBlank": "フルマラソンを[最後|さいご]まで[走|はし]り___のが[今年|ことし]の[目標|もくひょう]だよ。",
+        "fullSentence": "フルマラソンを[最後|さいご]まで[走|はし]りきるのが[今年|ことし]の[目標|もくひょう]だよ。",
+        "ttsText": "フルマラソンを最後まで走りきるのが今年の目標だよ。",
+        "translation": "풀 마라톤을 끝까지 완주하는 게 올해 목표야.",
+        "acceptedAnswers": ["きる", "切る"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "き〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-004-m1",
+        "sentenceWithBlank": "[全力|ぜんりょく]を[出|だ]し___て、もう[一歩|いっぽ]も[動|うご]けないよ。",
+        "translation": "전력을 다 쏟아내서 이제 한 걸음도 못 움직이겠어.",
+        "choices": ["きっ", "かけ", "つつ", "っぱなし"],
+        "correctIndex": 0,
+        "explanation": "'全力を出しきって'처럼 남김없이 완전히 다 쏟아냈다는 완료의 의미는 'きる'의 て형(きって)으로 나타낸다. 'かけ'는 미완, 'つつ'는 진행, 'っぱなし'는 방치의 의미라 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "厚い",
+        "baseForm": "厚い",
+        "reading": "あつい",
+        "kanjiNote": "厚(두터울 후)",
+        "pos": "い형용사",
+        "meaning": "두껍다"
+      },
+      {
+        "surface": "一日",
+        "baseForm": "一日",
+        "reading": "いちにち",
+        "kanjiNote": "一(한 일)·日(날 일)",
+        "pos": "명사",
+        "meaning": "하루"
+      },
+      {
+        "surface": "最後",
+        "baseForm": "最後",
+        "reading": "さいご",
+        "kanjiNote": "最(가장 최)·後(뒤 후)",
+        "pos": "명사",
+        "meaning": "마지막"
+      },
+      {
+        "surface": "走り",
+        "baseForm": "走る",
+        "reading": "はしる",
+        "kanjiNote": "走(달릴 주)",
+        "pos": "5단동사(1류)",
+        "meaning": "달리다"
+      },
+      {
+        "surface": "目標",
+        "baseForm": "目標",
+        "reading": "もくひょう",
+        "kanjiNote": "目(눈 목)·標(표할 표)",
+        "pos": "명사",
+        "meaning": "목표"
+      },
+      {
+        "surface": "全力",
+        "baseForm": "全力",
+        "reading": "ぜんりょく",
+        "kanjiNote": "全(온전할 전)·力(힘 력)",
+        "pos": "명사",
+        "meaning": "전력, 온 힘"
+      },
+      {
+        "surface": "動けない",
+        "baseForm": "動く",
+        "reading": "うごく",
+        "kanjiNote": "動(움직일 동)",
+        "pos": "5단동사(1류)",
+        "meaning": "움직이다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-005",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜きれない",
+    "meaning": "다 ~할 수 없다",
+    "connection": "동사 ます형 어간 + きれない",
+    "nuance": "양이 너무 많거나 감정이 너무 커서 끝까지 다 해낼 수 없음을 나타낸다. '数えきれない(셀 수 없다)', '言い切れない(단언할 수 없다)', '諦めきれない(포기할 수 없다)' 같은 관용적 표현이 많다.",
+    "similarGrammars": [
+      {
+        "expression": "〜かねない",
+        "difference": "'〜かねない'는 좋지 않은 일이 일어날 수도 있다는 우려를 나타내고, '〜きれない'는 완전히 다 해낼 수 없다는 뜻이다."
+      },
+      {
+        "expression": "〜きる",
+        "difference": "'〜きる'의 가능 부정형으로, 끝까지 완수하지 못하는 상태를 말한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-005-c1",
+        "sentenceWithBlank": "[量|りょう]が[多|おお]すぎて、[一人|ひとり]ではとても[食|た]べ___よ。",
+        "fullSentence": "[量|りょう]が[多|おお]すぎて、[一人|ひとり]ではとても[食|た]べきれないよ。",
+        "ttsText": "量が多すぎて、一人ではとても食べきれないよ。",
+        "translation": "양이 너무 많아서 혼자서는 도저히 다 먹을 수 없어.",
+        "acceptedAnswers": ["きれない", "切れない"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "き〇〇〇"
+      },
+      {
+        "id": "n3-state-005-c2",
+        "sentenceWithBlank": "あの[人|ひと]のことが[忘|わす]れ___んだよね、[何年|なんねん]たっても。",
+        "fullSentence": "あの[人|ひと]のことが[忘|わす]れきれないんだよね、[何年|なんねん]たっても。",
+        "ttsText": "あの人のことが忘れきれないんだよね、何年たっても。",
+        "translation": "그 사람을 다 잊지 못하겠어, 몇 년이 지나도.",
+        "acceptedAnswers": ["きれない", "切れない"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "き〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-005-m1",
+        "sentenceWithBlank": "[荷物|にもつ]が[多|おお]すぎて、[一度|いちど]には[持|も]ち___よ。",
+        "translation": "짐이 너무 많아서 한 번에는 다 들 수 없어.",
+        "choices": ["きれない", "かねない", "つつある", "ずにはいられない"],
+        "correctIndex": 0,
+        "explanation": "양이 많아서 한 번에 다 들 수 없다는 뜻이므로 'きれない'가 정답이다. 'かねない'는 '~할 우려가 있다', 'つつある'는 '~하고 있는 중이다', 'ずにはいられない'는 '~하지 않고는 못 배긴다'로 의미가 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "量",
+        "baseForm": "量",
+        "reading": "りょう",
+        "kanjiNote": "量(헤아릴 량)",
+        "pos": "명사",
+        "meaning": "양"
+      },
+      {
+        "surface": "多すぎて",
+        "baseForm": "多い",
+        "reading": "おおい",
+        "kanjiNote": "多(많을 다)",
+        "pos": "い형용사",
+        "meaning": "많다"
+      },
+      {
+        "surface": "食べ",
+        "baseForm": "食べる",
+        "reading": "たべる",
+        "kanjiNote": "食(먹을 식)",
+        "pos": "1단동사(2류)",
+        "meaning": "먹다"
+      },
+      {
+        "surface": "忘れ",
+        "baseForm": "忘れる",
+        "reading": "わすれる",
+        "kanjiNote": "忘(잊을 망)",
+        "pos": "1단동사(2류)",
+        "meaning": "잊다"
+      },
+      {
+        "surface": "何年",
+        "baseForm": "何年",
+        "reading": "なんねん",
+        "kanjiNote": "何(어찌 하)·年(해 년)",
+        "pos": "명사",
+        "meaning": "몇 년"
+      },
+      {
+        "surface": "荷物",
+        "baseForm": "荷物",
+        "reading": "にもつ",
+        "kanjiNote": "荷(멜 하)·物(물건 물)",
+        "pos": "명사",
+        "meaning": "짐"
+      },
+      {
+        "surface": "持ち",
+        "baseForm": "持つ",
+        "reading": "もつ",
+        "kanjiNote": "持(가질 지)",
+        "pos": "5단동사(1류)",
+        "meaning": "들다, 가지다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-006",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜つつある",
+    "meaning": "점점 ~해 가고 있다 (문어체 진행)",
+    "connection": "동사 ます형 어간 + つつある",
+    "nuance": "어떤 변화가 지금 진행되고 있는 중임을 나타내는 딱딱한 문어체 표현이다. 뉴스나 논문처럼 사회·환경의 큰 변화를 객관적으로 설명할 때 주로 쓰이며, 일상 회화에서는 '〜ている'를 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ていく",
+        "difference": "'〜ていく'는 앞으로 점점 변해 갈 미래의 방향까지 포함하지만, '〜つつある'는 현재 진행 중인 변화에 초점을 둔다."
+      },
+      {
+        "expression": "〜てくる",
+        "difference": "'〜てくる'는 과거에서 현재까지 변화해 온 과정을 회화체로 말할 때 쓴다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-006-c1",
+        "sentenceWithBlank": "[景気|けいき]は[少|すこ]しずつ[回復|かいふく]し___ようだ。",
+        "fullSentence": "[景気|けいき]は[少|すこ]しずつ[回復|かいふく]しつつあるようだ。",
+        "ttsText": "景気は少しずつ回復しつつあるようだ。",
+        "translation": "경기는 조금씩 회복되어 가고 있는 듯하다.",
+        "acceptedAnswers": ["つつある"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "つ〇〇〇"
+      },
+      {
+        "id": "n3-state-006-c2",
+        "sentenceWithBlank": "[地球|ちきゅう]の[環境|かんきょう]は[確実|かくじつ]に[悪化|あっか]し___と[言|い]われているね。",
+        "fullSentence": "[地球|ちきゅう]の[環境|かんきょう]は[確実|かくじつ]に[悪化|あっか]しつつあると[言|い]われているね。",
+        "ttsText": "地球の環境は確実に悪化しつつあると言われているね。",
+        "translation": "지구 환경은 확실히 악화되어 가고 있다고들 하더라.",
+        "acceptedAnswers": ["つつある"],
+        "connectionHint": "동사 ます형 어간 + ___",
+        "firstCharHint": "つ〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-006-m1",
+        "sentenceWithBlank": "[技術|ぎじゅつ]の[進歩|しんぽ]によって、[社会|しゃかい]は[大|おお]きく[変|か]わり___。",
+        "translation": "기술의 진보로 사회는 크게 변해 가고 있다.",
+        "choices": ["つつある", "ずにいる", "っぱなしだ", "きれない"],
+        "correctIndex": 0,
+        "explanation": "사회가 변화하는 중이라는 문어적 진행 표현이므로 ます형 어간 뒤에 붙는 'つつある'가 정답이다. 나머지는 의미와 문체가 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "景気",
+        "baseForm": "景気",
+        "reading": "けいき",
+        "kanjiNote": "景(볕 경)·気(기운 기)",
+        "pos": "명사",
+        "meaning": "경기(경제 상황)"
+      },
+      {
+        "surface": "回復",
+        "baseForm": "回復",
+        "reading": "かいふく",
+        "kanjiNote": "回(돌 회)·復(회복할 복)",
+        "pos": "명사",
+        "meaning": "회복"
+      },
+      {
+        "surface": "環境",
+        "baseForm": "環境",
+        "reading": "かんきょう",
+        "kanjiNote": "環(고리 환)·境(지경 경)",
+        "pos": "명사",
+        "meaning": "환경"
+      },
+      {
+        "surface": "悪化",
+        "baseForm": "悪化",
+        "reading": "あっか",
+        "kanjiNote": "悪(악할 악)·化(될 화)",
+        "pos": "명사",
+        "meaning": "악화"
+      },
+      {
+        "surface": "技術",
+        "baseForm": "技術",
+        "reading": "ぎじゅつ",
+        "kanjiNote": "技(재주 기)·術(재주 술)",
+        "pos": "명사",
+        "meaning": "기술"
+      },
+      {
+        "surface": "進歩",
+        "baseForm": "進歩",
+        "reading": "しんぽ",
+        "kanjiNote": "進(나아갈 진)·歩(걸음 보)",
+        "pos": "명사",
+        "meaning": "진보"
+      },
+      {
+        "surface": "社会",
+        "baseForm": "社会",
+        "reading": "しゃかい",
+        "kanjiNote": "社(모일 사)·会(모일 회)",
+        "pos": "명사",
+        "meaning": "사회"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-007",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜ていく",
+    "meaning": "(앞으로) 점점 ~해 가다",
+    "connection": "동사 て형 + いく",
+    "nuance": "현재 시점에서 미래를 향해 점점 변화하거나 계속되어 감을 나타낸다. 또 '떠나가는' 방향의 이동(走っていく, 遠ざかっていく)에도 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜てくる",
+        "difference": "'〜ていく'는 현재에서 멀어지거나 미래로 향하는 변화, '〜てくる'는 과거에서 현재로 다가오거나 지금까지 이어져 온 변화를 나타낸다."
+      },
+      {
+        "expression": "〜つつある",
+        "difference": "'〜つつある'는 현재 진행 중인 변화만 격식 있게 서술하며 미래로의 계속 의지·전망은 직접 나타내지 않는다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-007-c1",
+        "sentenceWithBlank": "これから[日本|にほん]の[人口|じんこう]はどんどん[減|へ]っ___だろうね。",
+        "fullSentence": "これから[日本|にほん]の[人口|じんこう]はどんどん[減|へ]っていくだろうね。",
+        "ttsText": "これから日本の人口はどんどん減っていくだろうね。",
+        "translation": "앞으로 일본의 인구는 점점 줄어들어 가겠지.",
+        "acceptedAnswers": ["ていく", "て行く"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "て〇〇"
+      },
+      {
+        "id": "n3-state-007-c2",
+        "sentenceWithBlank": "つらくても、これからも[頑張|がんば]っ___つもりだよ。",
+        "fullSentence": "つらくても、これからも[頑張|がんば]っていくつもりだよ。",
+        "ttsText": "つらくても、これからも頑張っていくつもりだよ。",
+        "translation": "힘들어도 앞으로도 계속 열심히 해 나갈 생각이야.",
+        "acceptedAnswers": ["ていく", "て行く"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "て〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-007-m1",
+        "sentenceWithBlank": "[電車|でんしゃ]が[遠|とお]ざかっ___[音|おと]を、[ホーム|]でぼんやり[聞|き]いていた。",
+        "translation": "전철이 멀어져 가는 소리를 플랫폼에서 멍하니 듣고 있었다.",
+        "choices": ["ていく", "てくる", "ている", "てある"],
+        "correctIndex": 0,
+        "explanation": "화자에게서 멀어져 가는 방향의 변화·이동이므로 'ていく'가 정답이다. 'てくる'는 다가오는 방향에 쓴다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "日本",
+        "baseForm": "日本",
+        "reading": "にほん",
+        "kanjiNote": "日(날 일)·本(근본 본)",
+        "pos": "명사",
+        "meaning": "일본"
+      },
+      {
+        "surface": "人口",
+        "baseForm": "人口",
+        "reading": "じんこう",
+        "kanjiNote": "人(사람 인)·口(입 구)",
+        "pos": "명사",
+        "meaning": "인구"
+      },
+      {
+        "surface": "減って",
+        "baseForm": "減る",
+        "reading": "へる",
+        "kanjiNote": "減(덜 감)",
+        "pos": "5단동사(1류)",
+        "meaning": "줄다, 감소하다"
+      },
+      {
+        "surface": "頑張って",
+        "baseForm": "頑張る",
+        "reading": "がんばる",
+        "kanjiNote": "頑(완고할 완)·張(베풀 장)",
+        "pos": "5단동사(1류)",
+        "meaning": "열심히 하다, 힘내다"
+      },
+      {
+        "surface": "遠ざかって",
+        "baseForm": "遠ざかる",
+        "reading": "とおざかる",
+        "kanjiNote": "遠(멀 원)",
+        "pos": "5단동사(1류)",
+        "meaning": "멀어지다"
+      },
+      {
+        "surface": "音",
+        "baseForm": "音",
+        "reading": "おと",
+        "kanjiNote": "音(소리 음)",
+        "pos": "명사",
+        "meaning": "소리"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-008",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜てくる",
+    "meaning": "(지금까지) 점점 ~해 오다",
+    "connection": "동사 て형 + くる（과거형: てきた）",
+    "nuance": "어떤 상태가 변화해 현재에 이르렀음을 나타낸다. 'だんだん〜てきた(점점 ~해졌다)'처럼 변화를 막 깨달았을 때 자주 쓰며, 다가오는 방향의 동작(走ってくる)에도 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ていく",
+        "difference": "'〜ていく'가 미래·멀어지는 방향의 변화라면, '〜てくる'는 과거부터 지금까지 변화해 온 결과와 다가오는 방향을 나타낸다."
+      },
+      {
+        "expression": "〜ようになる",
+        "difference": "'〜ようになる'는 능력·습관이 달라졌다는 결과적 변화이고, '〜てくる'는 변화 과정의 진행감과 지금 막 느낀 변화를 말한다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-008-c1",
+        "sentenceWithBlank": "[最近|さいきん]、だんだん[暖|あたた]かくなっ___ね。",
+        "fullSentence": "[最近|さいきん]、だんだん[暖|あたた]かくなってきたね。",
+        "ttsText": "最近、だんだん暖かくなってきたね。",
+        "translation": "요즘 점점 따뜻해졌네.",
+        "acceptedAnswers": ["てきた", "て来た"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "て〇〇"
+      },
+      {
+        "id": "n3-state-008-c2",
+        "sentenceWithBlank": "[日本語|にほんご]の[勉強|べんきょう]、[少|すこ]しずつ[楽|たの]しくなっ___よ。",
+        "fullSentence": "[日本語|にほんご]の[勉強|べんきょう]、[少|すこ]しずつ[楽|たの]しくなってきたよ。",
+        "ttsText": "日本語の勉強、少しずつ楽しくなってきたよ。",
+        "translation": "일본어 공부, 조금씩 재미있어졌어.",
+        "acceptedAnswers": ["てきた", "て来た"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "て〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-008-m1",
+        "sentenceWithBlank": "[遠|とお]くから[大|おお]きな[犬|いぬ]がこっちに[走|はし]っ___！[逃|に]げよう！",
+        "translation": "멀리서 커다란 개가 이쪽으로 달려와! 도망가자!",
+        "choices": ["てきた", "ていった", "ている", "てしまった"],
+        "correctIndex": 0,
+        "explanation": "'こっちに(이쪽으로)'라는 단서처럼 화자 쪽으로 다가오는 방향이므로 'てきた'가 정답이다. 'ていった'는 멀어지는 방향이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "最近",
+        "baseForm": "最近",
+        "reading": "さいきん",
+        "kanjiNote": "最(가장 최)·近(가까울 근)",
+        "pos": "명사",
+        "meaning": "최근, 요즘"
+      },
+      {
+        "surface": "暖かく",
+        "baseForm": "暖かい",
+        "reading": "あたたかい",
+        "kanjiNote": "暖(따뜻할 난)",
+        "pos": "い형용사",
+        "meaning": "따뜻하다"
+      },
+      {
+        "surface": "勉強",
+        "baseForm": "勉強",
+        "reading": "べんきょう",
+        "kanjiNote": "勉(힘쓸 면)·強(강할 강)",
+        "pos": "명사",
+        "meaning": "공부"
+      },
+      {
+        "surface": "楽しく",
+        "baseForm": "楽しい",
+        "reading": "たのしい",
+        "kanjiNote": "楽(즐길 락)",
+        "pos": "い형용사",
+        "meaning": "즐겁다"
+      },
+      {
+        "surface": "犬",
+        "baseForm": "犬",
+        "reading": "いぬ",
+        "kanjiNote": "犬(개 견)",
+        "pos": "명사",
+        "meaning": "개"
+      },
+      {
+        "surface": "走って",
+        "baseForm": "走る",
+        "reading": "はしる",
+        "kanjiNote": "走(달릴 주)",
+        "pos": "5단동사(1류)",
+        "meaning": "달리다"
+      },
+      {
+        "surface": "逃げよう",
+        "baseForm": "逃げる",
+        "reading": "にげる",
+        "kanjiNote": "逃(달아날 도)",
+        "pos": "1단동사(2류)",
+        "meaning": "도망치다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-009",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜ずに",
+    "meaning": "~하지 않고 (~ないで보다 조금 격식)",
+    "connection": "동사 ない형(ない 제외) + ずに  ※する → せずに",
+    "nuance": "'~ないで'와 같은 뜻으로, 한 가지 동작을 하지 않은 상태에서 다른 동작을 함을 나타낸다. 약간 문어적이거나 격식 있는 느낌이며, 'する'는 'しずに'가 아니라 'せずに'가 된다는 점이 시험 단골이다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ないで",
+        "difference": "의미는 같지만 '〜ずに'가 약간 격식 있고 문어적이다. 일상 회화에서는 '〜ないで'가 더 흔하다."
+      },
+      {
+        "expression": "〜ないで済む",
+        "difference": "'〜ないで済む'는 하지 않아도 문제가 해결됨을 뜻하며 단순한 동작 부정 수식과는 다르다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-009-c1",
+        "sentenceWithBlank": "[朝|あさ]ごはんを[食|た]べ___[家|いえ]を[出|で]たら、お[腹|なか]が[鳴|な]っちゃったよ。",
+        "fullSentence": "[朝|あさ]ごはんを[食|た]べずに[家|いえ]を[出|で]たら、お[腹|なか]が[鳴|な]っちゃったよ。",
+        "ttsText": "朝ごはんを食べずに家を出たら、お腹が鳴っちゃったよ。",
+        "translation": "아침밥을 안 먹고 집을 나왔더니 배에서 꼬르륵 소리가 났어.",
+        "acceptedAnswers": ["ずに"],
+        "connectionHint": "동사 ない형(ない 제외) + ___",
+        "firstCharHint": "ず〇"
+      },
+      {
+        "id": "n3-state-009-c2",
+        "sentenceWithBlank": "[彼|かれ]は[何|なに]も[言|い]わ___[帰|かえ]っちゃったんだよ。",
+        "fullSentence": "[彼|かれ]は[何|なに]も[言|い]わずに[帰|かえ]っちゃったんだよ。",
+        "ttsText": "彼は何も言わずに帰っちゃったんだよ。",
+        "translation": "그 사람은 아무 말도 하지 않고 가 버렸어.",
+        "acceptedAnswers": ["ずに"],
+        "connectionHint": "동사 ない형(ない 제외) + ___",
+        "firstCharHint": "ず〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-009-m1",
+        "sentenceWithBlank": "[辞書|じしょ]を[見|み]___、[新聞|しんぶん]が[読|よ]めるようになりたいな。",
+        "translation": "사전을 보지 않고 신문을 읽을 수 있게 되고 싶어.",
+        "choices": ["ずに", "ずには", "ないことには", "なければ"],
+        "correctIndex": 0,
+        "explanation": "'사전을 보지 않고'라는 부정 수식이므로 ない형에서 ない를 뗀 어간 + 'ずに'가 정답이다. 'ずには'와 'ないことには'는 뒤에 부정이 와야 하고, 'なければ'는 조건 의미다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "朝ごはん",
+        "baseForm": "朝ごはん",
+        "reading": "あさごはん",
+        "kanjiNote": "朝(아침 조)",
+        "pos": "명사",
+        "meaning": "아침밥"
+      },
+      {
+        "surface": "出た",
+        "baseForm": "出る",
+        "reading": "でる",
+        "kanjiNote": "出(날 출)",
+        "pos": "1단동사(2류)",
+        "meaning": "나가다"
+      },
+      {
+        "surface": "お腹",
+        "baseForm": "お腹",
+        "reading": "おなか",
+        "kanjiNote": "腹(배 복)",
+        "pos": "명사",
+        "meaning": "배(신체)"
+      },
+      {
+        "surface": "鳴っちゃった",
+        "baseForm": "鳴る",
+        "reading": "なる",
+        "kanjiNote": "鳴(울 명)",
+        "pos": "5단동사(1류)",
+        "meaning": "울리다, 소리가 나다"
+      },
+      {
+        "surface": "帰っちゃった",
+        "baseForm": "帰る",
+        "reading": "かえる",
+        "kanjiNote": "帰(돌아갈 귀)",
+        "pos": "5단동사(1류)",
+        "meaning": "돌아가다"
+      },
+      {
+        "surface": "辞書",
+        "baseForm": "辞書",
+        "reading": "じしょ",
+        "kanjiNote": "辞(말씀 사)·書(글 서)",
+        "pos": "명사",
+        "meaning": "사전"
+      },
+      {
+        "surface": "新聞",
+        "baseForm": "新聞",
+        "reading": "しんぶん",
+        "kanjiNote": "新(새 신)·聞(들을 문)",
+        "pos": "명사",
+        "meaning": "신문"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-010",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜ないで済む",
+    "meaning": "~하지 않고 해결되다·넘어가다",
+    "connection": "동사 ない형 + ないで済む（ずに済む／なくて済む도 가능）",
+    "nuance": "원래는 해야 할 수도 있었던 일을 하지 않아도 무사히 끝났을 때 안도감을 담아 쓴다. 'お金を払わないで済んだ(돈을 안 내도 됐다)'처럼 번거로움·부담을 피했다는 뉘앙스다.",
+    "similarGrammars": [
+      {
+        "expression": "〜なくてもいい",
+        "difference": "'〜なくてもいい'는 '하지 않아도 된다'는 허가·불필요를 말하고, '〜ないで済む'는 결과적으로 안 해도 해결되었다는 안도감이 있다."
+      },
+      {
+        "expression": "〜ずに",
+        "difference": "'〜ずに'는 단순 동작 부정 수식이고, '〜ないで済む'는 '해결·종결'이라는 결과가 더해진 표현이다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-010-c1",
+        "sentenceWithBlank": "[傘|かさ]を[持|も]っていたから、[濡|ぬ]れ___[済|す]んだよ。",
+        "fullSentence": "[傘|かさ]を[持|も]っていたから、[濡|ぬ]れないで[済|す]んだよ。",
+        "ttsText": "傘を持っていたから、濡れないで済んだよ。",
+        "translation": "우산을 가지고 있어서 젖지 않고 넘어갔어.",
+        "acceptedAnswers": ["ないで"],
+        "connectionHint": "동사 ない형 + ___ + 済む",
+        "firstCharHint": "な〇〇"
+      },
+      {
+        "id": "n3-state-010-c2",
+        "sentenceWithBlank": "[薬|くすり]を[飲|の]ま___[済|す]むなら、そのほうがいいよね。",
+        "fullSentence": "[薬|くすり]を[飲|の]まないで[済|す]むなら、そのほうがいいよね。",
+        "ttsText": "薬を飲まないで済むなら、そのほうがいいよね。",
+        "translation": "약을 안 먹고 해결된다면 그게 더 좋겠지.",
+        "acceptedAnswers": ["ないで"],
+        "connectionHint": "동사 ない형 + ___ + 済む",
+        "firstCharHint": "な〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-010-m1",
+        "sentenceWithBlank": "[友達|ともだち]が[手伝|てつだ]ってくれたおかげで、[徹夜|てつや]し___[済|す]んだよ。",
+        "translation": "친구가 도와준 덕분에 밤을 새우지 않고 넘어갈 수 있었어.",
+        "choices": ["ないで", "ないと", "なければ", "ないことには"],
+        "correctIndex": 0,
+        "explanation": "'ないで済む(~하지 않고 해결되다)'가 하나의 관용 형태이므로 'ないで'가 정답이다. 'ないと', 'なければ', 'ないことには'는 조건 표현이라 '済んだ'와 이어지지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "傘",
+        "baseForm": "傘",
+        "reading": "かさ",
+        "kanjiNote": "傘(우산 산)",
+        "pos": "명사",
+        "meaning": "우산"
+      },
+      {
+        "surface": "濡れ",
+        "baseForm": "濡れる",
+        "reading": "ぬれる",
+        "kanjiNote": "濡(젖을 유)",
+        "pos": "1단동사(2류)",
+        "meaning": "젖다"
+      },
+      {
+        "surface": "済んだ",
+        "baseForm": "済む",
+        "reading": "すむ",
+        "kanjiNote": "済(건널 제)",
+        "pos": "5단동사(1류)",
+        "meaning": "끝나다, 해결되다"
+      },
+      {
+        "surface": "薬",
+        "baseForm": "薬",
+        "reading": "くすり",
+        "kanjiNote": "薬(약 약)",
+        "pos": "명사",
+        "meaning": "약"
+      },
+      {
+        "surface": "飲ま",
+        "baseForm": "飲む",
+        "reading": "のむ",
+        "kanjiNote": "飲(마실 음)",
+        "pos": "5단동사(1류)",
+        "meaning": "마시다, (약을) 먹다"
+      },
+      {
+        "surface": "徹夜",
+        "baseForm": "徹夜",
+        "reading": "てつや",
+        "kanjiNote": "徹(통할 철)·夜(밤 야)",
+        "pos": "명사",
+        "meaning": "철야, 밤샘"
+      },
+      {
+        "surface": "手伝って",
+        "baseForm": "手伝う",
+        "reading": "てつだう",
+        "kanjiNote": "手(손 수)·伝(전할 전)",
+        "pos": "5단동사(1류)",
+        "meaning": "돕다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-011",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜ずにはいられない",
+    "meaning": "도저히 ~하지 않고는 못 배기다",
+    "connection": "동사 ない형(ない 제외) + ずにはいられない  ※する → せずにはいられない",
+    "nuance": "하고 싶지 않아도 감정이나 충동이 너무 강해서 자연스럽게 그 행동을 하게 될 때 쓴다. 자신의 의지로 참을 수 없는 심리 상태를 나타내는 것이 핵심이다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ないではいられない",
+        "difference": "의미는 거의 같지만 '〜ずにはいられない'가 더 문어적이고 격식 있는 표현이다."
+      },
+      {
+        "expression": "〜てたまらない",
+        "difference": "'〜てたまらない'는 감정·감각이 너무 강해 견딜 수 없다는 상태를 서술하고, '〜ずにはいられない'는 그 충동 때문에 행동하게 된다는 점이 다르다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-011-c1",
+        "sentenceWithBlank": "この[曲|きょく]を[聴|き]くと、[踊|おど]ら___いられないよ。",
+        "fullSentence": "この[曲|きょく]を[聴|き]くと、[踊|おど]らずにはいられないよ。",
+        "ttsText": "この曲を聴くと、踊らずにはいられないよ。",
+        "translation": "이 곡을 들으면 춤추지 않고는 못 배겨.",
+        "acceptedAnswers": ["ずには"],
+        "connectionHint": "동사 ない형(ない 제외) + ___ + いられない",
+        "firstCharHint": "ず〇〇"
+      },
+      {
+        "id": "n3-state-011-c2",
+        "sentenceWithBlank": "[彼|かれ]の[話|はなし]があまりに[可笑|おか]しくて、[笑|わら]わ___いられなかったよ。",
+        "fullSentence": "[彼|かれ]の[話|はなし]があまりに[可笑|おか]しくて、[笑|わら]わずにはいられなかったよ。",
+        "ttsText": "彼の話があまりに可笑しくて、笑わずにはいられなかったよ。",
+        "translation": "그 사람 이야기가 너무 웃겨서 웃지 않고는 못 배겼어.",
+        "acceptedAnswers": ["ずには"],
+        "connectionHint": "동사 ない형(ない 제외) + ___ + いられない",
+        "firstCharHint": "ず〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-011-m1",
+        "sentenceWithBlank": "[面白|おもしろ]そうな[本|ほん]を[見|み]つけたら、[私|わたし]はつい___。",
+        "translation": "재미있어 보이는 책을 발견하면 나는 그만 사지 않고는 못 배겨.",
+        "choices": ["買わずにはいられない", "買わないはずだ", "買うしかない", "買ってばかりだ"],
+        "correctIndex": 0,
+        "explanation": "충동 때문에 어쩔 수 없이 그렇게 한다는 의미이므로 '買わずにはいられない'가 정답이다. '買わないはずだ'는 '사지 않을 것이다', '買うしかない'는 '사는 수밖에 없다', '買ってばかりだ'는 '사기만 한다'는 뜻이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "曲",
+        "baseForm": "曲",
+        "reading": "きょく",
+        "kanjiNote": "曲(굽을 곡)",
+        "pos": "명사",
+        "meaning": "곡, 노래"
+      },
+      {
+        "surface": "聴く",
+        "baseForm": "聴く",
+        "reading": "きく",
+        "kanjiNote": "聴(들을 청)",
+        "pos": "5단동사(1류)",
+        "meaning": "(음악 등을) 듣다"
+      },
+      {
+        "surface": "踊ら",
+        "baseForm": "踊る",
+        "reading": "おどる",
+        "kanjiNote": "踊(뛸 용)",
+        "pos": "5단동사(1류)",
+        "meaning": "춤추다"
+      },
+      {
+        "surface": "話",
+        "baseForm": "話",
+        "reading": "はなし",
+        "kanjiNote": "話(말할 화)",
+        "pos": "명사",
+        "meaning": "이야기"
+      },
+      {
+        "surface": "可笑しくて",
+        "baseForm": "可笑しい",
+        "reading": "おかしい",
+        "kanjiNote": "可(옳을 가)·笑(웃음 소)",
+        "pos": "い형용사",
+        "meaning": "우습다, 웃기다"
+      },
+      {
+        "surface": "笑わ",
+        "baseForm": "笑う",
+        "reading": "わらう",
+        "kanjiNote": "笑(웃음 소)",
+        "pos": "5단동사(1류)",
+        "meaning": "웃다"
+      },
+      {
+        "surface": "見つけたら",
+        "baseForm": "見つける",
+        "reading": "みつける",
+        "kanjiNote": "見(볼 견)",
+        "pos": "1단동사(2류)",
+        "meaning": "발견하다, 찾아내다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-012",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜てたまらない",
+    "meaning": "너무 ~해서 견딜 수가 없다",
+    "connection": "동사 て형 / い형용사 어간+くて / な형용사 어간+で + たまらない",
+    "nuance": "더위·졸음·배고픔 같은 신체 감각이나 기쁨·불안 같은 감정이 너무 강해서 참을 수 없는 상태를 나타낸다. 주로 화자 자신의 감정·감각에 쓰며 제3자에게는 '〜ようだ'를 붙인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜てしょうがない",
+        "difference": "거의 같은 뜻이나 '〜てたまらない'가 참기 힘든 감각·감정에 더 강하고, '〜てしょうがない'는 어쩔 도리가 없다는 체념이 섞인다."
+      },
+      {
+        "expression": "〜ずにはいられない",
+        "difference": "'〜ずにはいられない'는 충동 때문에 행동을 하게 된다는 점에서 상태 서술인 '〜てたまらない'와 다르다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-012-c1",
+        "sentenceWithBlank": "[暑|あつ]く___よ、[早|はや]くエアコンつけて！",
+        "fullSentence": "[暑|あつ]くてたまらないよ、[早|はや]くエアコンつけて！",
+        "ttsText": "暑くてたまらないよ、早くエアコンつけて！",
+        "translation": "더워서 못 견디겠어, 빨리 에어컨 켜 줘!",
+        "acceptedAnswers": ["てたまらない"],
+        "connectionHint": "い형용사 어간+く + ___",
+        "firstCharHint": "て〇〇〇〇〇"
+      },
+      {
+        "id": "n3-state-012-c2",
+        "sentenceWithBlank": "[試験|しけん]の[結果|けっか]が[気|き]になっ___、[夜|よる]も[眠|ねむ]れないんだ。",
+        "fullSentence": "[試験|しけん]の[結果|けっか]が[気|き]になってたまらなくて、[夜|よる]も[眠|ねむ]れないんだ。",
+        "ttsText": "試験の結果が気になってたまらなくて、夜も眠れないんだ。",
+        "translation": "시험 결과가 너무 궁금해서 견딜 수가 없어서 밤에도 잠이 안 와.",
+        "acceptedAnswers": ["てたまらなくて"],
+        "connectionHint": "동사 て형 + ___",
+        "firstCharHint": "て〇〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-012-m1",
+        "sentenceWithBlank": "[昨日|きのう]はあまり[寝|ね]ていなくて、[眠|ねむ]___、[授業|じゅぎょう]に[集中|しゅうちゅう]できなかった。",
+        "translation": "어제는 거의 못 자서 졸려서 견딜 수 없어서 수업에 집중할 수 없었다.",
+        "choices": ["ばかりで", "くてたまらなくて", "ずにいて", "きれなくて"],
+        "correctIndex": 1,
+        "explanation": "졸음이라는 신체 감각이 참을 수 없을 정도로 강하다는 뜻이므로 い형용사 어간 '眠' + 'くてたまらなくて'가 정답이다. 나머지는 의미·접속이 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "暑く",
+        "baseForm": "暑い",
+        "reading": "あつい",
+        "kanjiNote": "暑(더울 서)",
+        "pos": "い형용사",
+        "meaning": "덥다"
+      },
+      {
+        "surface": "試験",
+        "baseForm": "試験",
+        "reading": "しけん",
+        "kanjiNote": "試(시험 시)·験(시험 험)",
+        "pos": "명사",
+        "meaning": "시험"
+      },
+      {
+        "surface": "結果",
+        "baseForm": "結果",
+        "reading": "けっか",
+        "kanjiNote": "結(맺을 결)·果(열매 과)",
+        "pos": "명사",
+        "meaning": "결과"
+      },
+      {
+        "surface": "気になって",
+        "baseForm": "気になる",
+        "reading": "きになる",
+        "kanjiNote": "気(기운 기)",
+        "pos": "표현",
+        "meaning": "신경 쓰이다, 궁금하다"
+      },
+      {
+        "surface": "眠れない",
+        "baseForm": "眠れる",
+        "reading": "ねむれる",
+        "kanjiNote": "眠(잘 면)",
+        "pos": "1단동사(2류)",
+        "meaning": "잘 수 있다 (眠る의 가능형)"
+      },
+      {
+        "surface": "眠",
+        "baseForm": "眠い",
+        "reading": "ねむい",
+        "kanjiNote": "眠(잘 면)",
+        "pos": "い형용사",
+        "meaning": "졸리다"
+      },
+      {
+        "surface": "授業",
+        "baseForm": "授業",
+        "reading": "じゅぎょう",
+        "kanjiNote": "授(줄 수)·業(업 업)",
+        "pos": "명사",
+        "meaning": "수업"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-013",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜てしょうがない",
+    "meaning": "너무 ~해서 어쩔 줄 모르겠다",
+    "connection": "동사 て형 / い형용사 어간+くて / な형용사 어간+で + しょうがない（しかたがない）",
+    "nuance": "감정·감각이 너무 커서 어찌할 도리가 없다는 상태를 나타낸다. '〜てたまらない'와 거의 바꿔 쓸 수 있으며, 일상 회화에서는 'しょうがない', 격식 있게는 'しかたがない'를 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜てたまらない",
+        "difference": "의미는 거의 같지만 '〜てたまらない'가 참기 힘든 강한 느낌, '〜てしょうがない'는 어쩔 수 없는 상태라는 약간의 체념감이 있다."
+      },
+      {
+        "expression": "〜わけにはいかない",
+        "difference": "'〜わけにはいかない'는 사정상 할 수 없다는 뜻이고 감정의 강도를 나타내지 않는다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-013-c1",
+        "sentenceWithBlank": "[彼女|かのじょ]に[会|あ]いたく___よ、[明日|あした]まで[待|ま]てない！",
+        "fullSentence": "[彼女|かのじょ]に[会|あ]いたくてしょうがないよ、[明日|あした]まで[待|ま]てない！",
+        "ttsText": "彼女に会いたくてしょうがないよ、明日まで待てない！",
+        "translation": "그녀가 너무 보고 싶어서 어쩔 줄 모르겠어, 내일까지 못 기다려!",
+        "acceptedAnswers": ["てしょうがない", "てしかたがない"],
+        "connectionHint": "い형용사 어간+くて + ___",
+        "firstCharHint": "て〇〇〇〇〇〇"
+      },
+      {
+        "id": "n3-state-013-c2",
+        "sentenceWithBlank": "[来月|らいげつ]の[旅行|りょこう]が[楽|たの]しみ___。",
+        "fullSentence": "[来月|らいげつ]の[旅行|りょこう]が[楽|たの]しみでしょうがない。",
+        "ttsText": "来月の旅行が楽しみでしょうがない。",
+        "translation": "다음 달 여행이 너무 기대돼서 어쩔 줄 모르겠어.",
+        "acceptedAnswers": ["でしょうがない", "でしかたがない"],
+        "connectionHint": "な형용사 어간+で + ___",
+        "firstCharHint": "で〇〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-013-m1",
+        "sentenceWithBlank": "[最近|さいきん]、[肩|かた]が[凝|こ]っ___、[夜|よる]もよく[眠|ねむ]れないんだよね。",
+        "translation": "요즘 어깨가 너무 뭉쳐서 어쩔 줄 모르겠고, 밤에도 잘 못 자.",
+        "choices": ["てしょうがなくて", "ずにはいられなくて", "っぱなしで", "きれなくて"],
+        "correctIndex": 0,
+        "explanation": "어깨 결림이라는 신체 감각이 너무 심해서 어쩔 줄 모르겠다는 뜻이므로 'てしょうがなくて'가 정답이다. 나머지는 의미가 맞지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "彼女",
+        "baseForm": "彼女",
+        "reading": "かのじょ",
+        "kanjiNote": "彼(저 피)·女(계집 녀)",
+        "pos": "명사",
+        "meaning": "그녀, 여자친구"
+      },
+      {
+        "surface": "会いたく",
+        "baseForm": "会う",
+        "reading": "あう",
+        "kanjiNote": "会(모일 회)",
+        "pos": "5단동사(1류)",
+        "meaning": "만나다"
+      },
+      {
+        "surface": "待てない",
+        "baseForm": "待つ",
+        "reading": "まつ",
+        "kanjiNote": "待(기다릴 대)",
+        "pos": "5단동사(1류)",
+        "meaning": "기다리다"
+      },
+      {
+        "surface": "来月",
+        "baseForm": "来月",
+        "reading": "らいげつ",
+        "kanjiNote": "来(올 래)·月(달 월)",
+        "pos": "명사",
+        "meaning": "다음 달"
+      },
+      {
+        "surface": "旅行",
+        "baseForm": "旅行",
+        "reading": "りょこう",
+        "kanjiNote": "旅(나그네 려)·行(다닐 행)",
+        "pos": "명사",
+        "meaning": "여행"
+      },
+      {
+        "surface": "楽しみ",
+        "baseForm": "楽しみ",
+        "reading": "たのしみ",
+        "kanjiNote": "楽(즐길 락)",
+        "pos": "な형용사",
+        "meaning": "기대됨, 즐거움"
+      },
+      {
+        "surface": "肩",
+        "baseForm": "肩",
+        "reading": "かた",
+        "kanjiNote": "肩(어깨 견)",
+        "pos": "명사",
+        "meaning": "어깨"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-014",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜ふりをする",
+    "meaning": "~인 척하다",
+    "connection": "동사·い형용사 보통형 / な형용사+な / 명사+の + ふりをする",
+    "nuance": "실제로는 그렇지 않은데 겉으로 그렇게 보이도록 행동하는 것을 나타낸다. '知らないふり(모르는 척)', '寝たふり(자는 척)'처럼 연기하거나 가장할 때 쓴다.",
+    "similarGrammars": [
+      {
+        "expression": "〜みたいだ",
+        "difference": "'〜みたいだ'는 단순 비유나 추측이고, '〜ふりをする'는 의도적으로 가장하는 행위를 나타낸다."
+      },
+      {
+        "expression": "〜つもり",
+        "difference": "'〜つもり'는 본인의 생각이나 의도(~한 셈 치다)이고, '〜ふり'는 남에게 보이는 외견상의 행동이다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-014-c1",
+        "sentenceWithBlank": "[本当|ほんとう]は[知|し]っているのに、[知|し]らない___をしたんだ。",
+        "fullSentence": "[本当|ほんとう]は[知|し]っているのに、[知|し]らないふりをしたんだ。",
+        "ttsText": "本当は知っているのに、知らないふりをしたんだ。",
+        "translation": "사실은 알고 있는데 모르는 척했어.",
+        "acceptedAnswers": ["ふり", "振り"],
+        "connectionHint": "동사 ない형 + ___ + をする",
+        "firstCharHint": "ふ〇"
+      },
+      {
+        "id": "n3-state-014-c2",
+        "sentenceWithBlank": "[寝|ね]た___をして、[親|おや]の[話|はなし]を[聞|き]かなかった。",
+        "fullSentence": "[寝|ね]たふりをして、[親|おや]の[話|はなし]を[聞|き]かなかった。",
+        "ttsText": "寝たふりをして、親の話を聞かなかった。",
+        "translation": "자는 척을 하고 부모님의 이야기를 듣지 않았다.",
+        "acceptedAnswers": ["ふり", "振り"],
+        "connectionHint": "동사 た형 + ___ + をする",
+        "firstCharHint": "ふ〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-014-m1",
+        "sentenceWithBlank": "[忙|いそが]しい___をして、[誘|さそ]いを[断|ことわ]ったの？",
+        "translation": "바쁜 척을 하고 초대를 거절한 거야?",
+        "choices": ["ふり", "まま", "つもり", "ばかり"],
+        "correctIndex": 0,
+        "explanation": "실제로는 바쁘지 않은데 그렇게 가장했다는 뜻이므로 'ふり'가 정답이다. 'まま'는 상태 유지, 'つもり'와 'ばかり'는 'をして'와 호응하지 않는다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "本当",
+        "baseForm": "本当",
+        "reading": "ほんとう",
+        "kanjiNote": "本(근본 본)·当(마땅 당)",
+        "pos": "명사",
+        "meaning": "사실, 진짜"
+      },
+      {
+        "surface": "知って",
+        "baseForm": "知る",
+        "reading": "しる",
+        "kanjiNote": "知(알 지)",
+        "pos": "5단동사(1류)",
+        "meaning": "알다"
+      },
+      {
+        "surface": "親",
+        "baseForm": "親",
+        "reading": "おや",
+        "kanjiNote": "親(친할 친)",
+        "pos": "명사",
+        "meaning": "부모"
+      },
+      {
+        "surface": "聞かなかった",
+        "baseForm": "聞く",
+        "reading": "きく",
+        "kanjiNote": "聞(들을 문)",
+        "pos": "5단동사(1류)",
+        "meaning": "듣다"
+      },
+      {
+        "surface": "誘い",
+        "baseForm": "誘い",
+        "reading": "さそい",
+        "kanjiNote": "誘(꾈 유)",
+        "pos": "명사",
+        "meaning": "권유, 초대"
+      },
+      {
+        "surface": "断った",
+        "baseForm": "断る",
+        "reading": "ことわる",
+        "kanjiNote": "断(끊을 단)",
+        "pos": "5단동사(1류)",
+        "meaning": "거절하다"
+      }
+    ]
+  },
+  {
+    "id": "n3-state-015",
+    "level": "N3",
+    "categoryId": "state",
+    "expression": "〜最中だ",
+    "meaning": "지금 한창 ~하는 중이다",
+    "connection": "동사 ている / 명사+の + 最中だ（最中に）",
+    "nuance": "어떤 동작이나 일이 지금 한창 진행 중임을 강조한다. 흔히 그 도중에 예상치 못한 일(전화, 방해, 사고 등)이 끼어드는 상황에서 '最中に'로 많이 쓰인다.",
+    "similarGrammars": [
+      {
+        "expression": "〜ところだ",
+        "difference": "'〜ているところだ'는 동작의 단순한 진행 시점을 가리키고, '〜最中だ'는 한창 진행 중이라는 점을 더 강조하며 방해 사건과 자주 함께 쓰인다."
+      },
+      {
+        "expression": "〜うちに",
+        "difference": "'〜うちに'는 상태가 변하기 전에 무언가를 해 두라는 뜻이라 도중에 끼어드는 사건을 나타내는 '最中に'와 다르다."
+      }
+    ],
+    "clozeQuestions": [
+      {
+        "id": "n3-state-015-c1",
+        "sentenceWithBlank": "ごめん、いま[食事|しょくじ]の___なんだ。[後|あと]でかけ[直|なお]すね。",
+        "fullSentence": "ごめん、いま[食事|しょくじ]の[最中|さいちゅう]なんだ。[後|あと]でかけ[直|なお]すね。",
+        "ttsText": "ごめん、いま食事の最中なんだ。後でかけ直すね。",
+        "translation": "미안, 지금 한창 식사 중이야. 나중에 다시 걸게.",
+        "acceptedAnswers": ["さいちゅう", "最中"],
+        "connectionHint": "명사 + の + ___",
+        "firstCharHint": "さ〇〇〇〇"
+      },
+      {
+        "id": "n3-state-015-c2",
+        "sentenceWithBlank": "[今|いま][会議|かいぎ]をしている___だから、[電話|でんわ]は[出|で]られないよ。",
+        "fullSentence": "[今|いま][会議|かいぎ]をしている[最中|さいちゅう]だから、[電話|でんわ]は[出|で]られないよ。",
+        "ttsText": "今会議をしている最中だから、電話は出られないよ。",
+        "translation": "지금 한창 회의하는 중이라 전화는 못 받아.",
+        "acceptedAnswers": ["さいちゅう", "最中"],
+        "connectionHint": "동사 ている + ___",
+        "firstCharHint": "さ〇〇〇〇"
+      }
+    ],
+    "mcqQuestions": [
+      {
+        "id": "n3-state-015-m1",
+        "sentenceWithBlank": "[お風呂|ふろ]に[入|はい]っている___、[地震|じしん]が[来|き]て、びっくりした。",
+        "translation": "한창 목욕하고 있는데 지진이 와서 깜짝 놀랐다.",
+        "choices": ["最中に", "たびに", "ついでに", "あまり"],
+        "correctIndex": 0,
+        "explanation": "'한창 ~하고 있는 도중에 (예상 밖의 일이 일어났다)'는 'ている最中に'가 자연스럽다. 'たびに'는 매번, 'ついでに'는 ~하는 김에, 'あまり'는 너무 ~한 나머지라는 뜻이다."
+      }
+    ],
+    "vocab": [
+      {
+        "surface": "食事",
+        "baseForm": "食事",
+        "reading": "しょくじ",
+        "kanjiNote": "食(먹을 식)·事(일 사)",
+        "pos": "명사",
+        "meaning": "식사"
+      },
+      {
+        "surface": "かけ直す",
+        "baseForm": "かけ直す",
+        "reading": "かけなおす",
+        "kanjiNote": "直(곧을 직)",
+        "pos": "5단동사(1류)",
+        "meaning": "(전화를) 다시 걸다"
+      },
+      {
+        "surface": "会議",
+        "baseForm": "会議",
+        "reading": "かいぎ",
+        "kanjiNote": "会(모일 회)·議(의논할 의)",
+        "pos": "명사",
+        "meaning": "회의"
+      },
+      {
+        "surface": "電話",
+        "baseForm": "電話",
+        "reading": "でんわ",
+        "kanjiNote": "電(번개 전)·話(말할 화)",
+        "pos": "명사",
+        "meaning": "전화"
+      },
+      {
+        "surface": "お風呂",
+        "baseForm": "お風呂",
+        "reading": "おふろ",
+        "kanjiNote": "風(바람 풍)·呂(법칙 려)",
+        "pos": "명사",
+        "meaning": "목욕, 욕조"
+      },
+      {
+        "surface": "地震",
+        "baseForm": "地震",
+        "reading": "じしん",
+        "kanjiNote": "地(땅 지)·震(우레 진)",
+        "pos": "명사",
+        "meaning": "지진"
+      },
+      {
+        "surface": "入って",
+        "baseForm": "入る",
+        "reading": "はいる",
+        "kanjiNote": "入(들 입)",
+        "pos": "5단동사(1류)",
+        "meaning": "들어가다"
+      }
+    ]
+  }
+]
